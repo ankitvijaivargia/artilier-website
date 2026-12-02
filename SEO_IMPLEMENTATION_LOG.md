@@ -446,3 +446,18 @@ Every design page is now two clicks from the homepage (Home → Rugs → design)
 | `/llms-full.txt`: readable Markdown of 32 core pages from each page's `<main>`, nothing added; linked from `/llms.txt` | `tools/llms_full.mjs`, `llms.txt` | — |
 
 This reverses the earlier "no FAQPage schema" choice in §23 for pages whose questions are already visible. Cloudflare's "Markdown for Agents" (Accept: text/markdown) needs the Pro plan and was not enabled.
+
+## 26. Search Console-led page targeting (2 Dec 2026) — branch `seo/leads-2026-12-02`
+
+**Why:** Search Console (29 Aug – 29 Nov): 44 clicks, 2,120 impressions, average position 20. Generic rug searches ("bespoke rugs", "made to measure rugs", "tailor made carpets", "custom rugs") were landing on the UAE, Saudi and UK pages at positions 29–48, and no single page carried them.
+
+| Change | Detail |
+|---|---|
+| `/bespoke/` | Title "Bespoke & Made-to-Measure Rugs for Designers"; H1 "Bespoke rugs, made to measure."; new "Sized to the room" section naming bespoke / custom / made to measure / tailor-made; 7 visible Q&As (CAD drawings, sizing, constructions, timing, minimum, shipping, trade only) — FAQPage schema via `faq_schema.mjs` |
+| Country pages (UAE, Saudi Arabia, UK, US) | Studio section links to `/bespoke/` as "bespoke and made-to-measure rugs", so the generic intent consolidates on one page |
+| Category pages | H1s state the search: "Custom hand-knotted rugs", "Custom hand-tufted rugs", "Custom flatweave rugs" (`CAT_COPY.h1/h1it` in build.mjs) |
+| `/embroidery/fabrics/` | "Curtains and drapery" Q&A: curtain fabric to your design, widths, techniques, minimum, lead time (all restating published facts) |
+| `/guides/strike-offs-and-sampling/` | New guide from the 10 Nov draft; every [CONFIRM] item left out (no fee, size example or revision count). Linked from the guides hub, the rug guide and `/bespoke/`; in the sitemap and llms-full.txt |
+| `tools/build2.mjs` | `qaBlock` moved above `/bespoke/` so both pages can use it |
+
+`check.py`: no new errors. New R-06 warnings are the known open question B1 (is a strike-off always required?).

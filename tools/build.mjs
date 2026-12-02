@@ -456,11 +456,15 @@ ${peers.length ? `<section class="sec">
 /* Category copy — every claim restates /craft/, /materials/ or collections.json. */
 const CAT_COPY = {
   'hand-knotted': {
+    /* H1 states the search the page answers (Search Console, Dec 2026) */
+    h1: 'Custom hand-', h1it: 'knotted rugs',
     desc: n => `${n} hand-knotted rug designs, each woven to order, sized and coloured to the project, with knot count, yarn and dye lot set per design. Trade only, New Delhi.`,
     when: 'Specify hand-knotting when the artwork carries fine detail, tonal gradation or painterly marks, or when the rug is the focal piece of a formal room. It holds the finest definition of the three constructions, and it has the longest lead time — plan the programme around it.',
     yarn: 'Pile yarns are selected per design from New Zealand wool, hand-spun wool, wool-silk blends, bamboo silk and developed blends; knot count is set to the detail the artwork needs.'
   },
   'hand-tufted': {
+    /* H1 states the search the page answers (Search Console, Dec 2026) */
+    h1: 'Custom hand-', h1it: 'tufted rugs',
     desc: n => `${n} hand-tufted rug designs with carved outlines and high-low pile, woven to order, sized and coloured to the project at shorter lead times. Trade only.`,
     when: 'Specify hand-tufting for carved outlines, sculpted relief, mixed pile heights and loop-and-cut surfaces — or where the programme needs a shorter lead time than hand-knotting allows.',
     yarn: 'Pile yarns are selected per design from New Zealand wool, hand-spun wool, wool-silk blends, bamboo silk and developed blends; pile heights and carving are drawn into the specification.',
@@ -474,6 +478,8 @@ const CAT_COPY = {
     ]
   },
   'flatweave': {
+    /* H1 states the search the page answers (Search Console, Dec 2026) */
+    h1: 'Custom flat', h1it: 'weave rugs',
     title: 'Custom Flat Weave Rugs — Flatweave, Made to Size | ARTILIER',
     desc: n => `Custom flat weave rugs: ${n} flatweave designs for graphic work, layering and low-profile rooms, woven to order and sized and coloured to the project. Trade only.`,
     when: 'Flatweave — often written flat weave — is woven on the loom with no pile. Specify it for graphic and geometric work, for layering, and for rooms where a pile would sit too high. It is lower and lighter underfoot than a pile rug, and reversible in some constructions.',
@@ -520,7 +526,7 @@ function categoryPage(cat) {
 <header class="wp-hd">
   <div>
     <span class="lb">${esc(coll.eyebrow)} · The collection</span>
-    <h1 class="d1">${esc(coll.title)}<span class="it">${esc(coll.titleItalic)}</span></h1>
+    <h1 class="d1">${esc(CAT_COPY[cat.slug].h1 || coll.title)}<span class="it">${esc(CAT_COPY[cat.slug].h1it || coll.titleItalic)}</span></h1>
   </div>
   <div>
     <p class="bd">${esc(coll.intro)}</p>

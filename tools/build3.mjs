@@ -464,7 +464,7 @@ const shipSec = (dark) => sec('Production and shipping', 'From New Delhi', 'to s
   </div>
   <p class="proc-note">Prices are quoted in USD or EUR, usually ex-works; FOB or DDP can be quoted separately on request. Duties and import requirements depend on the project’s importer of record and are confirmed for each project. Installation on site is by the project’s appointed contractor.</p>`, { dark });
 const studioSec = (dark) => sec('Working with your studio', 'Your design,', 'our making.', `<div class="prose">
-    <p>We work trade only, with interior designers, architects and hospitality teams, from a single rug to a multi-room schedule. A rug can start from a design in <a href="${UP2}collection/designs/">the collection</a>, re-scaled and re-coloured to your scheme, from your own artwork, or as a <a href="${UP2}collaborations/">co-authored design</a> credited to your studio.</p>
+    <p>We work trade only, with interior designers, architects and hospitality teams, from a single rug to a multi-room schedule. A rug can start from a design in <a href="${UP2}collection/designs/">the collection</a>, re-scaled and re-coloured to your scheme, from your own artwork, or as a <a href="${UP2}collaborations/">co-authored design</a> credited to your studio. How <a href="${UP2}bespoke/">bespoke and made-to-measure rugs</a> are developed, sampled and sized is set out on one page.</p>
     <p>Orders are contracted, invoiced and exported through Art Avenue Pvt. Ltd., our manufacturing company in New Delhi, so you have one point of contact from brief to dispatch.</p>
   </div>`, { dark });
 
@@ -733,7 +733,7 @@ ${sec('Sampling', 'Approve it in the hand', 'before the loom.', list([
   '<b>Colour trials</b> — against your scheme',
   '<b>A woven strike-off</b> — ready 2–3 weeks after the design or sketch is approved. Its size depends on the design, and its cost is credited against the order',
   '<b>Then production</b> — the full rug is set on the loom only once the strike-off is approved, and every finished rug is checked against the approved strike-off before dispatch'
-]) + `<p class="bd" style="margin-top:22px">On projects with a mock-up room, give us the mock-up date and the rug types it needs; sampling is scheduled back from it.</p>`, { dark:true })}
+]) + `<p class="bd" style="margin-top:22px">On projects with a mock-up room, give us the mock-up date and the rug types it needs; sampling is scheduled back from it. More detail: <a href="${UPG}guides/strike-offs-and-sampling/">strike-offs and sampling</a>.</p>`, { dark:true })}
 ${sec('Timing and terms', 'Plan back from', 'the site date.', list([
   '<b>Strike-off</b> — 2–3 weeks after the design or sketch is approved',
   '<b>Production</b> — usually 6–12 weeks from strike-off approval, up to six months in some cases; hand-knotting takes longest, hand-tufting is shorter',
@@ -965,6 +965,62 @@ ${sec('Travailler ensemble', 'Votre dessin,', 'en fil.', `<div class="prose">
 </div>`
 });
 
+/* ── /guides/strike-offs-and-sampling/ (2 Dec 2026) ───────────────────
+   From the 10 Nov draft reviewed in the ARTILIER project. Every [CONFIRM]
+   item in that draft is left out; no fee, size example or revision count is
+   stated. Targets "how does the designer rug sampling process work?" and
+   "can i create a custom rug from cad drawings?" (Search Console). */
+const SG = 'guides/strike-offs-and-sampling/';
+const sampling = shell({
+  path:SG, up:UPG, crumbName:'Strike-offs and sampling', pageType:'WebPage',
+  title:'Rug Strike-Offs and Sampling: What You Approve | ARTILIER',
+  desc:'How a bespoke rug is sampled before production: yarn, colour and a woven strike-off — what each shows, how to judge it, and how long it takes.',
+  lb:'Guide · For designers and architects', h1:'Strike-offs<br>', h1it:'and sampling.',
+  lead:`<p class="bd">A bespoke rug is approved twice before it is made: first as yarn and colour, then as a woven piece. The woven piece — the strike-off — is where a drawing becomes a surface you can hold, and it is the reference every finished rug is checked against before it leaves the studio.</p>
+    <div class="wp-meta"><span><b>Specifier guide</b></span><span>Yarn · colour · strike-off · timing</span></div>`,
+  nodes:[{ '@type':'Article','@id':`${HOST}/${SG}#article`,'headline':'Strike-offs and sampling','inLanguage':'en',
+    'description':'What is sampled before a bespoke rug is made, what a woven strike-off shows, how to judge it and how long sampling takes.',
+    'author':{'@id':`${HOST}/#organization`},'publisher':{'@id':`${HOST}/#organization`},
+    'mainEntityOfPage':{'@id':`${HOST}/${SG}#webpage`},'datePublished':'2026-12-02','dateModified':'2026-12-02',
+    'audience':{'@type':'Audience','audienceType':'Interior designers, architects and hospitality designers'} }],
+  body:`
+${sec('In order', 'What gets', 'sampled.', list([
+  '<b>Yarn</b> — the pile and ground yarns are chosen for the construction and the room: New Zealand wool, hand-spun wool, wool-silk blends, bamboo silk, cotton, allo and hemp, jute, or a blend developed for the design. You approve the yarn in the hand against your scheme',
+  '<b>Colour</b> — every colour in the design is dyed and matched to your references, and approved in the hand, not on screen. A monitor or a printed PDF will not show how a dyed yarn reads',
+  '<b>The strike-off</b> — a woven section of the actual design, in the approved yarns and colours, on the construction the full rug will use. Only once you approve it is the full rug set on the loom'
+]))}
+${sec('The strike-off', 'What it is,', 'and what it is not.', list([
+  '<b>A section, not a miniature</b> — motifs, line weights and pile heights are woven at the size they will be in the finished rug, so you judge them at real scale',
+  '<b>A chosen section</b> — we weave the part of the design that answers the most questions, usually a section of border with the most telling area of ground, or the passage where several colours meet',
+  '<b>Its size depends on the design</b> — it is agreed with you before weaving',
+  '<b>On the real construction</b> — a hand-knotted rug is struck off hand-knotted, a flatweave as flatweave. A strike-off in a different construction would answer the wrong question'
+]) + `<p class="bd" style="margin-top:22px">What it cannot show you is how the whole rug reads in the room and against the full furniture plan. Those are resolved earlier, from the drawing and the floor plan.</p>`, { dark:true })}
+${sec('Judging it', 'How to read', 'a strike-off.', list([
+  '<b>In the room’s light</b>, or as close to it as you can — daylight and warm evening light change wool and silk differently',
+  '<b>On the floor</b>, at standing height, as well as in the hand — pile and lustre read differently from above',
+  '<b>Against your reference</b> — the painting, the drawing or the PDF, not memory',
+  '<b>At the edges</b> — border width, plain or fringed end, binding, as specified',
+  '<b>In writing</b> — mark what to change: which colour, which direction (deeper, cooler, less contrast), which line'
+]) + `<p class="bd" style="margin-top:22px">If it needs refining, the change is made in the dyeing or the weave and shown to you again before production. Once approved, the strike-off becomes the standard every finished rug is checked against before dispatch.</p>`)}
+${sec('Timing and cost', 'Plan back from', 'the site date.', list([
+  '<b>Strike-off</b> — 2–3 weeks after the design or sketch is approved',
+  '<b>Production</b> — usually 6–12 weeks from strike-off approval, up to six months in some cases',
+  '<b>Cost</b> — the strike-off is charged separately and credited against the order if you proceed; it is quoted with the rug, because it depends on the design, the materials and the number of colours'
+]) + `<p class="bd" style="margin-top:22px">To plan a programme, work back from the date the rug must be on site: design approval, 2–3 weeks for the strike-off, your review, then production and shipping. On projects with a mock-up room, give us the mock-up date and sampling is scheduled back from it.</p>`, { dark:true })}
+${sec('Beyond rugs', 'The same', 'principle.', list([
+  '<b>Hand embroidery</b> — panels, headboards and fabric are developed and approved before production. <a href="'+UPG+'guides/briefing-an-embroidery-commission/">How to brief embroidery</a>',
+  '<b>Stone and shell inlay</b> — a sample is made for your approval before production, which then usually takes 6–8 weeks. <a href="'+UPG+'guides/briefing-a-stone-commission/">How to brief stone</a>',
+  '<b>Mother-of-pearl and bone inlay furniture</b> — sampled first, then made in 6–8 weeks. <a href="'+UPG+'guides/briefing-an-inlay-commission/">How to brief inlay</a>'
+]))}
+${sec('Questions', 'Asked about', 'sampling.', qa([
+  ['Can a rug be made from our CAD drawings?', 'Yes. Send the CAD file with the finished size marked; we work from it for border and layout detail and come back to you if any measurement needs clarifying. A PDF alongside helps confirm colour intent.'],
+  ['Can we skip the strike-off?', 'For a bespoke rug, the strike-off is what makes the finished rug checkable — it is the reference used in final inspection. We recommend it on every bespoke commission, and especially on a first project together.'],
+  ['Can we commission only the strike-off first?', 'Yes. A strike-off can be commissioned on its own, so you can judge the colour and weave before committing to the full rug. Its cost is credited if you go ahead.'],
+  ['Is there a minimum order?', 'No. A single rug is made to order, and so is a full schedule.']
+]), { dark:true })}
+${ctaBlock(UPG, 'contact/?type=bespoke', 'Brief a rug for sampling', [['guides/briefing-a-bespoke-rug/','How to brief a bespoke rug'],['bespoke/','Bespoke development'],['process/','The process'],['materials/','Rug materials']])}`
+});
+
 /* ── /guides/ — hub for the six specifier guides (SEO audit, 27 Nov 2026:
    /guides/ returned 404 and three guides had only two internal links).
    Each line restates the guide's own meta description; nothing new. */
@@ -978,8 +1034,9 @@ const guidesHub = shell({
   desc:'Specifier guides for rugs, embroidery, leather, stone, inlay furniture and wall works: what to send, what gets decided and how timing runs.',
   lb:'Guides · For designers and architects', h1:'Briefing<br>', h1it:'guides.',
   lead:`<p class="bd">One guide per discipline. Each sets out what to send, what gets decided and in what order, and how long the studio’s own stages take.</p>`,
-  nodes:[{ '@type':'ItemList','@id':`${HOST}/guides/#list`,'itemListElement':GUIDES.map(([slug, , , t], i) => ({ '@type':'ListItem','position':i + 1,'name':t,'url':`${HOST}/guides/${slug}/` })) }],
+  nodes:[{ '@type':'ItemList','@id':`${HOST}/guides/#list`,'itemListElement':[...GUIDES.map(([slug, , , t]) => [slug, t]), ['strike-offs-and-sampling', 'Strike-offs and sampling']].map(([slug, t], i) => ({ '@type':'ListItem','position':i + 1,'name':t,'url':`${HOST}/guides/${slug}/` })) }],
   body:`
+${sec('Sampling', 'Before', 'production.', qa([[`<a href="../guides/strike-offs-and-sampling/">Strike-offs and sampling</a>`, 'How a bespoke rug is sampled before production: yarn, colour and a woven strike-off — what each shows, how to judge it, and how long it takes.']]), { dark:true })}
 ${sec('Six disciplines', 'What to send,', 'and when.', qa(GUIDES.map(([slug, , , t]) => [`<a href="../guides/${slug}/">${esc(t)}</a>`, `${esc(guideDesc(slug).replace(/^A guide for [^:]+: /, '').replace(/^./, c => c.toUpperCase()))}`])))}
 ${ctaBlock('../', 'contact/', 'Start a project', [['bespoke/','Bespoke development'],['process/','Process'],['trade/','Working with us']])}`
 });
@@ -989,7 +1046,7 @@ ${ctaBlock('../', 'contact/', 'Start a project', [['bespoke/','Bespoke developme
    and covered the form on phones (SEO audit, 27 Nov 2026). */
 const contactPage = contact.replace(/<a class="mcta" id="mcta"[^>]*>[\s\S]*?<\/a>\n?/, '');
 const built = { 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality,
-  'trade/uae/index.html':uae, 'trade/saudi-arabia/index.html':ksa, 'trade/uk/index.html':uk, 'trade/us/index.html':us, 'fr/index.html':fr, 'embroidery/uae/index.html':embUae, 'embroidery/saudi-arabia/index.html':embKsa, 'embroidery/uk/index.html':embUk, 'embroidery/us/index.html':embUs, 'fr/broderie/index.html':embFr, [G + 'index.html']:guide, '404.html':notFound, 'guides/index.html':guidesHub };
+  'trade/uae/index.html':uae, 'trade/saudi-arabia/index.html':ksa, 'trade/uk/index.html':uk, 'trade/us/index.html':us, 'fr/index.html':fr, 'embroidery/uae/index.html':embUae, 'embroidery/saudi-arabia/index.html':embKsa, 'embroidery/uk/index.html':embUk, 'embroidery/us/index.html':embUs, 'fr/broderie/index.html':embFr, [G + 'index.html']:guide, '404.html':notFound, 'guides/index.html':guidesHub, [SG + 'index.html']:sampling };
 for (const p of projectsData) built[`projects/${p.slug}/index.html`] = projectPage(p);
 for (const [f, html] of Object.entries(built)) write(f, html);
 console.log(`built ${Object.keys(built).length} phase-3 pages`);
@@ -1083,7 +1140,7 @@ const urls = [
   ['', '1.0'], ['collection/', '0.9'], ['collection/designs/', '0.9'], ...CATS.map(c => [`collection/${c.slug}/`, '0.8']),
   ['bespoke/', '0.9'], ['hospitality/', '0.9'], ['trade/', '0.8'], ['collaborations/', '0.8'], ['contact/', '0.8'], ['about/', '0.7'],
   ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['fr/', '0.8'],
-  ['materials/', '0.7'], ['process/', '0.7'], ['craft/', '0.7'], ['embroidery/', '0.9'], ['leather/', '0.8'], ['stone/', '0.8'], ['inlay/', '0.8'], ['wall-works/', '0.8'], ['embroidery/headboards/', '0.8'], ['embroidery/fabrics/', '0.8'], ['embroidery/uae/', '0.8'], ['embroidery/saudi-arabia/', '0.8'], ['embroidery/uk/', '0.8'], ['embroidery/us/', '0.8'], ['fr/broderie/', '0.8'], ['guides/', '0.6'], ...GUIDES.map(([slug]) => [`guides/${slug}/`, '0.7']),
+  ['materials/', '0.7'], ['process/', '0.7'], ['craft/', '0.7'], ['embroidery/', '0.9'], ['leather/', '0.8'], ['stone/', '0.8'], ['inlay/', '0.8'], ['wall-works/', '0.8'], ['embroidery/headboards/', '0.8'], ['embroidery/fabrics/', '0.8'], ['embroidery/uae/', '0.8'], ['embroidery/saudi-arabia/', '0.8'], ['embroidery/uk/', '0.8'], ['embroidery/us/', '0.8'], ['fr/broderie/', '0.8'], ['guides/', '0.6'], ['guides/strike-offs-and-sampling/', '0.7'], ...GUIDES.map(([slug]) => [`guides/${slug}/`, '0.7']),
   ...(indexProjects ? [['projects/', '0.8']] : []), ...projectsData.map(p => [`projects/${p.slug}/`, '0.7']),
   ...indexable.slice().sort(by).map(d => [`collection/${d.slug}/`, '0.6'])
 ];

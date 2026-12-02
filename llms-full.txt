@@ -1,6 +1,6 @@
 # ARTILIER — full site text
 
-> Readable text of 32 core pages of https://artilier.co, generated from the live HTML. Summary and contact: https://artilier.co/llms.txt
+> Readable text of 33 core pages of https://artilier.co, generated from the live HTML. Summary and contact: https://artilier.co/llms.txt
 
 ---
 
@@ -400,10 +400,10 @@ Working with us Bespoke development The collection
 
 Source: https://artilier.co/bespoke/
 
-Bespoke rug development
+Bespoke & made-to-measure rugs
 
-# Your artwork. Our development.
-Send artwork, a painting, a CAD file, a colour scheme, a reference image or a floor plan, and we develop it into a finished rug — construction, yarn, colour, scale and finish worked out with you, then proved in a sample before production.
+# Bespoke rugs, made to measure.
+Your artwork, our development. Send artwork, a painting, a CAD file, a colour scheme, a reference image or a floor plan, and we develop it into a finished rug — construction, yarn, colour, scale and finish worked out with you, then proved in a sample before production.
 
 Made to order Made to size Custom colourways
 
@@ -417,6 +417,11 @@ Custom dimensions are not an add-on here — every rug is made to order. Custom 
 02 Our development Construction, yarn, knot count, pile, colour separation and scale. Strike-offs and colour trials until it reads right.
 
 03 Your rug Woven to your dimensions, checked against the approved sample, finished and packed in Delhi.
+
+Made to measure
+
+## Sized to the room, every time.
+Bespoke, custom, made to measure, tailor-made: whichever word your studio uses, the process is the same. The rug is drawn to the floor plan and the furniture rather than to a standard range, approved in a woven strike-off and made to the dimensions you give us. Any size limit for the chosen construction is confirmed before sampling, and a single rug is made as carefully as a full schedule.
 
 What you can send
 
@@ -471,6 +476,30 @@ Attach what you have — artwork, CAD, a scheme or a floor plan — with rug siz
 Brief a bespoke rug →
 studio@artilier.co
 WhatsApp the studio
+
+Questions
+
+## Bespoke rugs, answered.
+**Can I create a custom rug from CAD drawings?**
+Yes. Send the CAD file, vector or scanned, with the finished size marked. We work from it for border and layout detail and come back to you if any measurement needs clarifying. Our guide to strike-offs and sampling explains what you approve before production.
+
+**How is the size of a made-to-measure rug set?**
+Every rug is made to the size of the project. Very large or unusually shaped pieces are confirmed against the chosen construction before sampling.
+
+**Which constructions can a bespoke rug be made in?**
+Hand-knotted for fine detail and painterly artwork, hand-tufted for carving and mixed pile heights at a shorter lead time, and flatweave for low, graphic rugs. See custom hand-knotted , custom hand-tufted and custom flat weave rugs .
+
+**How long does a bespoke rug take?**
+A woven strike-off is ready 2–3 weeks after the design is approved. Production usually runs 6–12 weeks from strike-off approval, up to six months in some cases.
+
+**Is there a minimum order?**
+No. A single rug is welcome, and so is a multi-room schedule.
+
+**Do you ship internationally?**
+Yes. Rugs usually travel rolled. Quotes are in USD or EUR, usually ex-works; FOB or DDP is quoted separately on request. Practice notes for the UAE , Saudi Arabia , the UK and the US .
+
+**Do you work with private clients?**
+No. ARTILIER works trade only — with interior designers, architects, design practices and galleries.
 
 Start a project →
 The full process Material selection Hospitality & contract The collection Working with us
@@ -949,7 +978,7 @@ Source: https://artilier.co/collection/hand-knotted/
 
 Collection 01 · The collection
 
-# Hand- knotted
+# Custom hand- knotted rugs
 The finest definition we can offer, and the construction that carries painterly artwork best. Knot count, yarn and dye lot are set per design.
 
 Knot by knot on the loom. Every design here is made to order: re-coloured, re-scaled and re-proportioned for the project. Nothing is stock.
@@ -1007,7 +1036,7 @@ Source: https://artilier.co/collection/hand-tufted/
 
 Collection 02 · The collection
 
-# Hand- tufted
+# Custom hand- tufted rugs
 Carved outlines, loop-and-cut surfaces and high-low relief, at a shorter lead time than knotting.
 
 Texture, carving and pile height. Every design here is made to order: re-coloured, re-scaled and re-proportioned for the project. Nothing is stock.
@@ -1077,7 +1106,7 @@ Source: https://artilier.co/collection/flatweave/
 
 Collection 03 · The collection
 
-# Flat weave
+# Custom flat weave rugs
 Graphic and geometric work, layering, and rooms where a pile would sit too high.
 
 Woven flat, low underfoot. Every design here is made to order: re-coloured, re-scaled and re-proportioned for the project. Nothing is stock.
@@ -1494,6 +1523,24 @@ Specification and documentation
 
 ## Agreed before the order.
 Project-specific documentation and testing requirements can be discussed during specification. Any required standards and supporting evidence must be assessed and agreed before the order is accepted. Embroidered fabric is not supplied as tested or certified unless that has been agreed in writing for the project.
+
+Curtains and drapery
+
+## Embroidered curtain fabric.
+**Can you make embroidered curtain fabric to our design?**
+Yes. Embroidered curtain fabric is developed from your drawing, or from an embroidery you would like adapted, with scale, colour, density and placement set for the project — across the full drop or on the leading edge only.
+
+**How wide can embroidered curtain fabric be?**
+Usual widths are up to 60 inches (approximately 152 cm); wider can sometimes be made, depending on the design and technique.
+
+**Which embroidery techniques can be used on curtains?**
+The technique is chosen with the ground and the way the curtain hangs — from hand embroidery and aari to zari, zardozi and raffia work. Where a ground will not carry the technique, we say so at the brief.
+
+**Is there a minimum quantity?**
+No fixed minimum order quantity. Pricing depends on the design, density and quantity.
+
+**How long does embroidered curtain fabric take?**
+Typically 6–8 weeks, depending on the design, ground and quantity; complex work may take up to 6 months. Repeat and placement are agreed with you before production.
 
 What to send us
 
@@ -1957,7 +2004,7 @@ Designs to start from: Vartul , Kalp and Reth , re-scaled and re-coloured to the
 Working with your studio
 
 ## Your design, our making.
-We work trade only, with interior designers, architects and hospitality teams, from a single rug to a multi-room schedule. A rug can start from a design in the collection , re-scaled and re-coloured to your scheme, from your own artwork, or as a co-authored design credited to your studio.
+We work trade only, with interior designers, architects and hospitality teams, from a single rug to a multi-room schedule. A rug can start from a design in the collection , re-scaled and re-coloured to your scheme, from your own artwork, or as a co-authored design credited to your studio. How bespoke and made-to-measure rugs are developed, sampled and sized is set out on one page.
 
 Orders are contracted, invoiced and exported through Art Avenue Pvt. Ltd., our manufacturing company in New Delhi, so you have one point of contact from brief to dispatch.
 
@@ -2058,7 +2105,7 @@ Designs to start from: Vartul , Kalp and Reth , re-scaled and re-coloured to the
 Working with your studio
 
 ## Your design, our making.
-We work trade only, with interior designers, architects and hospitality teams, from a single rug to a multi-room schedule. A rug can start from a design in the collection , re-scaled and re-coloured to your scheme, from your own artwork, or as a co-authored design credited to your studio.
+We work trade only, with interior designers, architects and hospitality teams, from a single rug to a multi-room schedule. A rug can start from a design in the collection , re-scaled and re-coloured to your scheme, from your own artwork, or as a co-authored design credited to your studio. How bespoke and made-to-measure rugs are developed, sampled and sized is set out on one page.
 
 Orders are contracted, invoiced and exported through Art Avenue Pvt. Ltd., our manufacturing company in New Delhi, so you have one point of contact from brief to dispatch.
 
@@ -2251,6 +2298,12 @@ Guides · For designers and architects
 # Briefing guides.
 One guide per discipline. Each sets out what to send, what gets decided and in what order, and how long the studio’s own stages take.
 
+Sampling
+
+## Before production.
+**Strike-offs and sampling**
+How a bespoke rug is sampled before production: yarn, colour and a woven strike-off — what each shows, how to judge it, and how long it takes.
+
 Six disciplines
 
 ## What to send, and when.
@@ -2337,7 +2390,7 @@ Sampling
 - A woven strike-off — ready 2–3 weeks after the design or sketch is approved. Its size depends on the design, and its cost is credited against the order
 - Then production — the full rug is set on the loom only once the strike-off is approved, and every finished rug is checked against the approved strike-off before dispatch
 
-On projects with a mock-up room, give us the mock-up date and the rug types it needs; sampling is scheduled back from it.
+On projects with a mock-up room, give us the mock-up date and the rug types it needs; sampling is scheduled back from it. More detail: strike-offs and sampling .
 
 Timing and terms
 
@@ -2378,6 +2431,79 @@ The full rug is not set on the loom until the strike-off is approved. If it is n
 
 Send a brief →
 Bespoke development The process Hospitality Trade
+
+---
+
+Source: https://artilier.co/guides/strike-offs-and-sampling/
+
+Guide · For designers and architects
+
+# Strike-offs and sampling.
+A bespoke rug is approved twice before it is made: first as yarn and colour, then as a woven piece. The woven piece — the strike-off — is where a drawing becomes a surface you can hold, and it is the reference every finished rug is checked against before it leaves the studio.
+
+Specifier guide Yarn · colour · strike-off · timing
+
+In order
+
+## What gets sampled.
+- Yarn — the pile and ground yarns are chosen for the construction and the room: New Zealand wool, hand-spun wool, wool-silk blends, bamboo silk, cotton, allo and hemp, jute, or a blend developed for the design. You approve the yarn in the hand against your scheme
+- Colour — every colour in the design is dyed and matched to your references, and approved in the hand, not on screen. A monitor or a printed PDF will not show how a dyed yarn reads
+- The strike-off — a woven section of the actual design, in the approved yarns and colours, on the construction the full rug will use. Only once you approve it is the full rug set on the loom
+
+The strike-off
+
+## What it is, and what it is not.
+- A section, not a miniature — motifs, line weights and pile heights are woven at the size they will be in the finished rug, so you judge them at real scale
+- A chosen section — we weave the part of the design that answers the most questions, usually a section of border with the most telling area of ground, or the passage where several colours meet
+- Its size depends on the design — it is agreed with you before weaving
+- On the real construction — a hand-knotted rug is struck off hand-knotted, a flatweave as flatweave. A strike-off in a different construction would answer the wrong question
+
+What it cannot show you is how the whole rug reads in the room and against the full furniture plan. Those are resolved earlier, from the drawing and the floor plan.
+
+Judging it
+
+## How to read a strike-off.
+- In the room’s light , or as close to it as you can — daylight and warm evening light change wool and silk differently
+- On the floor , at standing height, as well as in the hand — pile and lustre read differently from above
+- Against your reference — the painting, the drawing or the PDF, not memory
+- At the edges — border width, plain or fringed end, binding, as specified
+- In writing — mark what to change: which colour, which direction (deeper, cooler, less contrast), which line
+
+If it needs refining, the change is made in the dyeing or the weave and shown to you again before production. Once approved, the strike-off becomes the standard every finished rug is checked against before dispatch.
+
+Timing and cost
+
+## Plan back from the site date.
+- Strike-off — 2–3 weeks after the design or sketch is approved
+- Production — usually 6–12 weeks from strike-off approval, up to six months in some cases
+- Cost — the strike-off is charged separately and credited against the order if you proceed; it is quoted with the rug, because it depends on the design, the materials and the number of colours
+
+To plan a programme, work back from the date the rug must be on site: design approval, 2–3 weeks for the strike-off, your review, then production and shipping. On projects with a mock-up room, give us the mock-up date and sampling is scheduled back from it.
+
+Beyond rugs
+
+## The same principle.
+- Hand embroidery — panels, headboards and fabric are developed and approved before production. How to brief embroidery
+- Stone and shell inlay — a sample is made for your approval before production, which then usually takes 6–8 weeks. How to brief stone
+- Mother-of-pearl and bone inlay furniture — sampled first, then made in 6–8 weeks. How to brief inlay
+
+Questions
+
+## Asked about sampling.
+**Can a rug be made from our CAD drawings?**
+Yes. Send the CAD file with the finished size marked; we work from it for border and layout detail and come back to you if any measurement needs clarifying. A PDF alongside helps confirm colour intent.
+
+**Can we skip the strike-off?**
+For a bespoke rug, the strike-off is what makes the finished rug checkable — it is the reference used in final inspection. We recommend it on every bespoke commission, and especially on a first project together.
+
+**Can we commission only the strike-off first?**
+Yes. A strike-off can be commissioned on its own, so you can judge the colour and weave before committing to the full rug. Its cost is credited if you go ahead.
+
+**Is there a minimum order?**
+No. A single rug is made to order, and so is a full schedule.
+
+Brief a rug for sampling →
+How to brief a bespoke rug Bespoke development The process Rug materials
 
 ---
 
