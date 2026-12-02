@@ -437,3 +437,12 @@ Every design page is now two clicks from the homepage (Home → Rugs → design)
 **Not done here (owner input or Cloudflare dashboard):** AI crawler 403s for PerplexityBot/YouBot (Cloudflare AI Crawl Control); MP4 byte-range (206) responses (needs a Worker or R2; the blob fallback in slots.js keeps iOS playback working meanwhile); 21 thin design pages; proof (case studies, bylines); directory listings; terms-of-trade page and registration details.
 
 `check.py`: no new warnings; the `images.py --check` error exists on main before this change.
+
+## 24. AI visibility: FAQPage schema and llms-full.txt (2 Dec 2026) — branch `geo/faq-schema-llms-full`
+
+| Change | Where | Check |
+|---|---|---|
+| FAQPage node added to the existing JSON-LD `@graph` on the 20 pages that show a `dl.qa` Questions section (123 questions). Built only from the visible `<dt>`/`<dd>` text; entries not phrased as questions are skipped, so the guides hub list is not marked up. Re-runnable: the node's `@id` ends in `#faq` and is replaced each run | `tools/faq_schema.mjs` | `check.py`: no new errors; every other JSON-LD node unchanged |
+| `/llms-full.txt`: readable Markdown of 32 core pages from each page's `<main>`, nothing added; linked from `/llms.txt` | `tools/llms_full.mjs`, `llms.txt` | — |
+
+This reverses the earlier "no FAQPage schema" choice in §23 for pages whose questions are already visible. Cloudflare's "Markdown for Agents" (Accept: text/markdown) needs the Pro plan and was not enabled.

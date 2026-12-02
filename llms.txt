@@ -39,3 +39,6 @@ Enquiries: https://artilier.co/contact/
 - Embroidery: https://artilier.co/embroidery/
 - Briefing guides: https://artilier.co/guides/
 - About the studio: https://artilier.co/about/
+
+## Full text
+- Readable text of the core pages in one file: https://artilier.co/llms-full.txt
