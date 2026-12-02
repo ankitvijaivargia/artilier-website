@@ -461,3 +461,8 @@ This reverses the earlier "no FAQPage schema" choice in §23 for pages whose que
 | `tools/build2.mjs` | `qaBlock` moved above `/bespoke/` so both pages can use it |
 
 `check.py`: no new errors. New R-06 warnings are the known open question B1 (is a strike-off always required?).
+
+## 27. Facebook added to Organization sameAs (2 Dec 2026)
+
+- `tools/build.mjs`: Organization `sameAs` now lists https://www.facebook.com/artilier.co alongside LinkedIn, Instagram and Pinterest, so search engines tie the Facebook page to the brand entity. Regenerated pages carry the change.
+- `check.py`: one error remains, `images.py --check` (responsive variants stale). It is present on `main` before this change and is not caused by it.
