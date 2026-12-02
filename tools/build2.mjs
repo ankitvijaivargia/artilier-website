@@ -51,13 +51,22 @@ const relatedBlock = (links, { u = up, href = 'contact/', label = 'Start a proje
   <div class="backhome-l">${links.map(([h,t])=>`<a href="${u}${h}">${esc(t)}</a>`).join('')}</div>
 </div>`;
 
+/* Q&A section (moved up from the embroidery block so /bespoke/ can use it). */
+const qaBlock = (rows, lb = 'Practicalities', h2 = 'Before you<br>', h2it = 'brief us.') => `<section class="sec">
+  <div class="sec-hd"><div><span class="lb">${esc(lb)}</span><h2 class="d2">${h2}<span class="it">${h2it}</span></h2></div></div>
+  <dl class="qa">${rows.map(([q, a]) => `<div><dt>${q}</dt><dd>${a}</dd></div>`).join('')}</dl>
+</section>`;
+
 /* ── /bespoke/ ─────────────────────────────────────────────────────── */
 const bespoke = page({
-  slug:'bespoke', lb:'Bespoke rug development',
-  title:'Bespoke Rugs from Your Artwork | ARTILIER Trade Studio',
-  desc:'Custom and made-to-measure rugs developed from your artwork, CAD file or palette: construction, yarn, colour and scale resolved in sampling. Trade only.',
-  h1:'Your artwork.<br>Our ', h1it:'development.',
-  lead:`<p class="bd">Send artwork, a painting, a CAD file, a colour scheme, a reference image or a floor plan, and we develop it into a finished rug — construction, yarn, colour, scale and finish worked out with you, then proved in a sample before production.</p>
+  slug:'bespoke', lb:'Bespoke & made-to-measure rugs',
+  /* Search Console (Dec 2026): "bespoke rugs", "made to measure rugs", "tailor made
+     carpets/rugs" and "custom rugs" were landing on the UAE, Saudi and UK pages at
+     positions 29–48. This page now carries the generic intent; country pages link here. */
+  title:'Bespoke & Made-to-Measure Rugs for Designers | ARTILIER',
+  desc:'Bespoke, made-to-measure and tailor-made rugs from your artwork or CAD: hand-knotted, hand-tufted or flatweave, developed with you and made to size. Trade only.',
+  h1:'Bespoke rugs,<br>made to ', h1it:'measure.',
+  lead:`<p class="bd">Your artwork, our development. Send artwork, a painting, a CAD file, a colour scheme, a reference image or a floor plan, and we develop it into a finished rug — construction, yarn, colour, scale and finish worked out with you, then proved in a sample before production.</p>
     <div class="wp-meta"><span><b>Made to order</b></span><span>Made to size</span><span>Custom colourways</span></div>`,
   service:{ name:'Bespoke rug development', serviceType:'Custom rug design and manufacture',
     description:'Development of bespoke hand-knotted, hand-tufted and flatweave rugs from a designer’s own artwork, drawing, CAD file, reference image or colour scheme, including construction, yarn and colour development, sampling and production.' },
@@ -70,6 +79,10 @@ const bespoke = page({
     <div class="pstep"><span class="pn">02</span><span class="pt">Our development</span><span class="pd">Construction, yarn, knot count, pile, colour separation and scale. Strike-offs and colour trials until it reads right.</span></div>
     <div class="pstep"><span class="pn">03</span><span class="pt">Your rug</span><span class="pd">Woven to your dimensions, checked against the approved sample, finished and packed in Delhi.</span></div>
   </div>
+</section>
+<section class="sec">
+  <div class="sec-hd"><div><span class="lb">Made to measure</span><h2 class="d2">Sized to the room,<br>every <span class="it">time.</span></h2></div>
+  <p class="bd">Bespoke, custom, made to measure, tailor-made: whichever word your studio uses, the process is the same. The rug is drawn to the floor plan and the furniture rather than to a standard range, approved in a woven strike-off and made to the dimensions you give us. Any size limit for the chosen construction is confirmed before sampling, and a single rug is made as carefully as a full schedule.</p></div>
 </section>
 <section class="sec dark">
   <div class="sec-hd"><div><span class="lb">What you can send</span><h2 class="d2">Whatever stage<br>you are <span class="it">at.</span></h2></div>
@@ -111,6 +124,15 @@ const bespoke = page({
     <a href="https://wa.me/919828030095" class="cta ol" target="_blank" rel="noopener">WhatsApp the studio</a>
   </div>
 </section>
+${qaBlock([
+  ['Can I create a custom rug from CAD drawings?', 'Yes. Send the CAD file, vector or scanned, with the finished size marked. We work from it for border and layout detail and come back to you if any measurement needs clarifying. Our guide to <a href="'+up+'guides/strike-offs-and-sampling/">strike-offs and sampling</a> explains what you approve before production.'],
+  ['How is the size of a made-to-measure rug set?', 'Every rug is made to the size of the project. Very large or unusually shaped pieces are confirmed against the chosen construction before sampling.'],
+  ['Which constructions can a bespoke rug be made in?', 'Hand-knotted for fine detail and painterly artwork, hand-tufted for carving and mixed pile heights at a shorter lead time, and flatweave for low, graphic rugs. See <a href="'+up+'collection/hand-knotted/">custom hand-knotted</a>, <a href="'+up+'collection/hand-tufted/">custom hand-tufted</a> and <a href="'+up+'collection/flatweave/">custom flat weave rugs</a>.'],
+  ['How long does a bespoke rug take?', 'A woven strike-off is ready 2–3 weeks after the design is approved. Production usually runs 6–12 weeks from strike-off approval, up to six months in some cases.'],
+  ['Is there a minimum order?', 'No. A single rug is welcome, and so is a multi-room schedule.'],
+  ['Do you ship internationally?', 'Yes. Rugs usually travel rolled. Quotes are in USD or EUR, usually ex-works; FOB or DDP is quoted separately on request. Practice notes for the <a href="'+up+'trade/uae/">UAE</a>, <a href="'+up+'trade/saudi-arabia/">Saudi Arabia</a>, the <a href="'+up+'trade/uk/">UK</a> and the <a href="'+up+'trade/us/">US</a>.'],
+  ['Do you work with private clients?', 'No. ARTILIER works trade only — with interior designers, architects, design practices and galleries.']
+], 'Questions', 'Bespoke rugs,<br>', 'answered.')}
 ${relatedBlock([['process/','The full process'],['materials/','Material selection'],['hospitality/','Hospitality & contract'],['collection/designs/','The collection'],['trade/','Working with us']])}`
 });
 
@@ -331,10 +353,6 @@ const gallery = (slots, lb, h2, h2it, intro) => `
   <p class="bd">${intro}</p>` : ''}</div>
   <div class="gal">${slots.map(([id, ph, w]) => `<figure${w ? ` class="${w}"` : ''}>${slotImg(id, ph, up, false, w === 'full' ? 'full' : w === 'w' ? 'wide' : w === 'q' ? 'quarter' : 'gal')}<figcaption data-mf="${esc(id)}"></figcaption></figure>`).join('')}</div>
 </section>`;
-const qaBlock = (rows, lb = 'Practicalities', h2 = 'Before you<br>', h2it = 'brief us.') => `<section class="sec">
-  <div class="sec-hd"><div><span class="lb">${esc(lb)}</span><h2 class="d2">${h2}<span class="it">${h2it}</span></h2></div></div>
-  <dl class="qa">${rows.map(([q, a]) => `<div><dt>${q}</dt><dd>${a}</dd></div>`).join('')}</dl>
-</section>`;
 
 /* approved sentences, reused verbatim so the pages cannot drift apart */
 const TXT = {
@@ -547,6 +565,13 @@ const fabrics = page({
   <div class="sec-hd"><div><span class="lb">Specification and documentation</span><h2 class="d2">Agreed before<br>the <span class="it">order.</span></h2></div>
   <p class="bd">${TXT.spec} Embroidered fabric is not supplied as tested or certified unless that has been agreed in writing for the project.</p></div>
 </section>
+${qaBlock([
+  ['Can you make embroidered curtain fabric to our design?', 'Yes. Embroidered curtain fabric is developed from your drawing, or from an embroidery you would like adapted, with scale, colour, density and placement set for the project — across the full drop or on the leading edge only.'],
+  ['How wide can embroidered curtain fabric be?', 'Usual widths are up to 60 inches (approximately 152 cm); wider can sometimes be made, depending on the design and technique.'],
+  ['Which embroidery techniques can be used on curtains?', 'The technique is chosen with the ground and the way the curtain hangs — from hand embroidery and aari to zari, zardozi and raffia work. Where a ground will not carry the technique, we say so at the brief.'],
+  ['Is there a minimum quantity?', 'No fixed minimum order quantity. Pricing depends on the design, density and quantity.'],
+  ['How long does embroidered curtain fabric take?', 'Typically 6–8 weeks, depending on the design, ground and quantity; complex work may take up to 6 months. Repeat and placement are agreed with you before production.']
+], 'Curtains and drapery', 'Embroidered curtain<br>', 'fabric.')}
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">What to send us</span><h2 class="d2">A useful<br>first <span class="it">brief.</span></h2></div></div>
   <div class="prose"><ul>

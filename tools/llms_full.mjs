@@ -13,7 +13,7 @@ const PAGES = ['', 'about/', 'bespoke/', 'process/', 'trade/', 'hospitality/', '
   'collection/hand-knotted/', 'collection/hand-tufted/', 'collection/flatweave/', 'materials/', 'craft/',
   'embroidery/', 'embroidery/headboards/', 'embroidery/fabrics/', 'leather/', 'stone/', 'inlay/', 'wall-works/',
   'trade/uae/', 'trade/saudi-arabia/', 'trade/uk/', 'trade/us/', 'guides/',
-  'guides/briefing-a-bespoke-rug/', 'guides/briefing-an-embroidery-commission/', 'guides/briefing-a-leather-commission/',
+  'guides/briefing-a-bespoke-rug/', 'guides/strike-offs-and-sampling/', 'guides/briefing-an-embroidery-commission/', 'guides/briefing-a-leather-commission/',
   'guides/briefing-a-stone-commission/', 'guides/briefing-an-inlay-commission/', 'guides/briefing-a-wall-works-commission/',
   'contact/'];
 
