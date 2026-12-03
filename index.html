@@ -126,7 +126,8 @@
       <h2 class="d2">One piece,<br>or a <span class="it">collection.</span></h2>
     </div>
     <div><p class="bd">ARTILIER makes rugs, hand embroidery, leather, stone, inlay furniture and wall works to commission. Some briefs are a single piece for one room; others are a collection, developed as a set and made to the same standard from the first piece to the last.</p>
-    <p class="bd" style="margin-top:14px">What we bring is the step between the drawing and the finished piece: the construction or technique, the yarn or thread, the colour and the scale — proved in a strike-off you approve in the hand, made through established workshops across India, and checked in Delhi against that approval before it leaves.</p></div>
+    <p class="bd" style="margin-top:14px">What we bring is the step between the drawing and the finished piece: the construction or technique, the yarn or thread, the colour and the scale — proved in a strike-off you approve in the hand, made through established workshops across India, and checked in Delhi against that approval before it leaves.</p>
+    <p class="bd" style="margin-top:14px">For hotels and branded residences, the same disciplines work as one programme: headboards for each room type, embroidered or hide walls for the suites, rugs and textile art for the public areas, made to the room schedule. <a href="hospitality/">Hospitality programmes</a>.</p></div>
   </div>
   <div class="wwd rv">
     <div class="wwd-c">
@@ -490,6 +491,14 @@
         <div class="f"><label for="lo">Where you are</label><input id="lo" name="based" type="text" placeholder="London, Dubai, New York…"></div>
       </div>
       <div class="row">
+        <div class="f"><label for="cy">Company type</label>
+          <select id="cy" name="company_type">
+            <option value="">Select (optional)</option><option>Interior design studio</option><option>Architecture practice</option><option>Hospitality design</option><option>FF&amp;E or procurement</option><option>Developer</option><option>Art consultancy or gallery</option><option>Other</option>
+          </select>
+        </div>
+        <div class="f"><label for="dc">Delivery country</label><input id="dc" name="delivery_country" type="text" autocomplete="country-name" placeholder="Where the goods ship to"></div>
+      </div>
+      <div class="row">
         <div class="f"><label for="ct">What do you need?</label>
           <select id="ct" name="enquiry">
             <option>Bespoke rug from my own artwork</option><option>Embroidery — panels, framed art, upholstery or soft furnishings</option><option>Leather — wall panels, headboards or trims</option><option>Stone — inlay, table tops or furniture</option><option>Inlay furniture — mother-of-pearl or bone</option><option>Wall works — wall art or relief panels</option><option>A design from the collection, re-sized</option>
@@ -505,7 +514,7 @@
       </div>
       <div class="f"><label for="ms">The piece *</label><textarea id="ms" name="brief" required placeholder="Describe the piece, the room and the look you're after — or tell us you're attaching artwork."></textarea></div>
       <div class="row">
-        <div class="f"><label for="qt">Quantity</label><input id="qt" name="quantity" type="text" placeholder="One-off, 4, 20…"></div>
+        <div class="f"><label for="qt">Quantity (pieces, rooms or m²)</label><input id="qt" name="quantity" type="text" placeholder="One-off, 4 rugs, 120 m²…"></div>
         <div class="f"><label for="dm">Dimensions</label><input id="dm" name="dimensions" type="text" placeholder="e.g. 4.2 × 3.0 m — or send the floor plan"></div>
       </div>
       <div class="row">

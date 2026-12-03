@@ -125,11 +125,20 @@
     <div class="f"><label for="c-lo">Where you are based</label><input id="c-lo" name="based" type="text" autocomplete="address-level2" maxlength="120" placeholder="Dubai, Riyadh, London, Paris, New York…"></div>
   </div>
   <div class="row">
+    <div class="f"><label for="c-cy">Company type</label>
+      <select id="c-cy" name="company_type">
+        <option value="">Select (optional)</option><option>Interior design studio</option><option>Architecture practice</option><option>Hospitality design</option><option>FF&amp;E or procurement</option><option>Developer</option><option>Art consultancy or gallery</option><option>Other</option>
+      </select>
+    </div>
+    <div class="f"><label for="c-dc">Delivery country</label><input id="c-dc" name="delivery_country" type="text" autocomplete="country-name" maxlength="80" placeholder="Where the goods ship to"></div>
+  </div>
+  <div class="row">
     <div class="f"><label for="c-ct">What do you need?</label>
       <select id="c-ct" name="enquiry">
         <option>Bespoke rug from my own artwork</option><option>A design from the collection, re-sized</option>
         <option>A design from the collection, re-coloured</option><option>Several rugs for one project</option>
         <option>Embroidery — wall panels or framed art</option><option>Embroidered headboards</option><option>Embroidered fabric by the metre</option><option>Embroidery — upholstery panels or soft furnishings</option><option>Leather — wall panels, headboards or trims</option><option>Stone — inlay, table tops or furniture</option><option>Inlay furniture — mother-of-pearl or bone</option><option>Wall works — wall art or relief panels</option>
+        <option>Hotel headboard programme</option><option>Suite or villa package</option><option>Commissioned textile art</option>
         <option>Samples</option><option>Trade terms</option><option>Not sure yet</option>
       </select>
     </div>
@@ -141,14 +150,22 @@
   </div>
   <div class="f"><label for="c-ms">The project *</label><textarea id="c-ms" name="brief" required maxlength="5000" placeholder="The rug or rugs, the rooms, the look you are after — or tell us you are emailing artwork."></textarea></div>
   <div class="row">
-    <div class="f"><label for="c-qt">Number of rugs</label><input id="c-qt" name="quantity" type="text" maxlength="60" placeholder="One-off, 4, 20…"></div>
+    <div class="f"><label for="c-qt">Quantity (pieces, rooms or m²)</label><input id="c-qt" name="quantity" type="text" maxlength="60" placeholder="One-off, 4 rugs, 120 m²…"></div>
     <div class="f"><label for="c-dm">Dimensions</label><input id="c-dm" name="dimensions" type="text" maxlength="200" placeholder="e.g. 4.2 × 3.0 m or 14 × 10 ft"></div>
   </div>
   <div class="row">
     <div class="f"><label for="c-td">Target date on site</label><input id="c-td" name="target_date" type="text" maxlength="60" placeholder="Month or quarter is enough"></div>
     <div class="f"><label for="c-pl">Project location</label><input id="c-pl" name="project_location" type="text" maxlength="120" placeholder="City and country"></div>
   </div>
-  <div class="f"><label>Artwork, drawings or floor plans</label><span class="f-hint">Email them to <a href="mailto:studio@artilier.co">studio@artilier.co</a> with your name in the subject and we will match them to this enquiry.</span></div>
+  <div class="row">
+    <div class="f"><label for="c-ru">Rooms or units</label><input id="c-ru" name="rooms_units" type="text" maxlength="60" placeholder="e.g. 140 keys, 6 suites, 12 villas"></div>
+    <div class="f"><label for="c-bb">Budget range</label>
+      <select id="c-bb" name="budget_band">
+        <option>Prefer not to say</option><option>Under USD 10,000</option><option>USD 10,000–50,000</option><option>USD 50,000–150,000</option><option>Over USD 150,000</option>
+      </select>
+    </div>
+  </div>
+  <div class="f"><label for="c-fl">Link to drawings, BOQ or moodboard</label><input id="c-fl" name="files_link" type="text" inputmode="url" maxlength="500" placeholder="WeTransfer, Dropbox or Google Drive link"><span class="f-hint">Or email files to <a href="mailto:studio@artilier.co">studio@artilier.co</a> with your name in the subject and we will match them to this enquiry.</span></div>
   <button type="submit" class="cta" style="justify-content:center">Send the enquiry <span>→</span></button>
   <p class="f-status" id="contactFormStatus" role="status" aria-live="polite"></p>
   <p class="f-note">Trade only, no fixed minimum order. We read every enquiry ourselves and reply individually. Rug lead times usually run 6–12 weeks from strike-off approval; embroidered wall panels and headboards typically take 3–4 months, embroidered fabric 6–8 weeks. Costing follows once construction, materials, dimensions and sampling are understood. Your details are used only to reply to this enquiry.</p>

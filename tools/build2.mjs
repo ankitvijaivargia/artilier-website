@@ -399,7 +399,7 @@ const embroidery = page({
 ${gallery(EMB_SLOTS, 'On the frame', 'Stitch by ', 'stitch.', 'Work in progress from our embroidery tables.')}
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Wall to wall</span><h2 class="d2">Wallcoverings and<br>whole-wall <span class="it">schemes.</span></h2></div>
-  <p class="bd">Embroidery can cover a whole wall, not only a panel on it. Send the elevations with doors, windows and switches marked. We plan the panel layout and the position of the joins with you so the design reads across the wall; depending on the construction, panels are supplied as single pieces or in sections planned for discreet joins. Installation is carried out by your appointed installer or contractor.</p></div>
+  <p class="bd">Embroidery can cover a whole wall, not only a panel on it — a hand-embroidered wallcovering, sometimes specified as wall upholstery. Send the elevations with doors, windows and switches marked. We plan the panel layout and the position of the joins with you so the design reads across the wall; depending on the construction, panels are supplied as single pieces or in sections planned for discreet joins. Installation is carried out by your appointed installer or contractor.</p></div>
   <div class="facts">
     <div><b>Made to the elevation</b><span>Panel layout planned on your wall drawings</span></div>
     <div><b>Design across the joins</b><span>Layout and join positions agreed with you before production</span></div>
@@ -424,6 +424,11 @@ ${gallery(EMB_SLOTS, 'On the frame', 'Stitch by ', 'stitch.', 'Work in progress 
     <div><b>Fabric by the metre</b><span><a href="${up}embroidery/fabrics/">For upholstery and curtains</a></span></div>
     <div><b>Cushions and drapery</b><span>Embroidered fronts, leading edges and borders</span></div>
   </div>
+</section>
+<section class="sec dark">
+  <div class="sec-hd"><div><span class="lb">For hotels and residences</span><h2 class="d2">Suites, corridors<br>and public <span class="it">areas.</span></h2></div>
+  <p class="bd">For hospitality, embroidered wall panels are usually specified against a room schedule: a feature wall for each suite type, a run of panels for a corridor or restaurant, a single framed piece for a lobby. One approved design can be repeated across rooms of the same type, with sizes and quantities taken from your schedule.</p></div>
+  <div class="prose"><p>Panels can be developed with the <a href="${up}embroidery/headboards/">headboards</a>, rugs and furnishing fabric for the same rooms. See <a href="${up}hospitality/">hospitality programmes</a> for guestrooms, suites and public areas, and the metallic-thread wall panels we made for <a href="../projects/hotel-suite-germany/">a hotel suite in Germany</a>.</p></div>
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">From drawing to dispatch</span><h2 class="d2">Your drawing,<br>in <span class="it">thread.</span></h2></div>
@@ -493,7 +498,8 @@ const headboards = page({
 <section class="sec dark">
   <div class="sec-hd"><div><span class="lb">Hotel room schedules</span><h2 class="d2">One room,<br>or every <span class="it">room.</span></h2></div>
   <p class="bd">${TXT.moq} This applies to complete headboards and to embroidered panels.</p></div>
-  <div class="prose"><p>Hotel headboards are usually specified against a room schedule, and we can produce repeat headboards for it. Quantities, room types and the production sequence are agreed against the schedule at quotation; where a strike-off is part of the project, it is approved before production begins.</p></div>
+  <div class="prose"><p>Hotel headboards are usually specified against a room schedule, and we can produce repeat headboards for it. Quantities, room types and the production sequence are agreed against the schedule at quotation; where a strike-off is part of the project, it is approved before production begins.</p>
+  <p>Each room type is resolved once — drawing, ground and thread, and the strike-off where one is part of the project — and the repeat headboards for that room type are made to that approval. Where a scheme pairs embroidered headboards with <a href="${U2}leather/">leather-clad headboards</a>, or with rugs and wall panels for the same rooms, see <a href="${U2}hospitality/">hospitality programmes</a>.</p></div>
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Sizing and timing</span><h2 class="d2">Made to the<br><span class="it">drawing.</span></h2></div>
