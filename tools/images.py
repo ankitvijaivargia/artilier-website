@@ -49,11 +49,21 @@ for key, entry in manifest.items():
         variants = [x for x in WIDTHS if x < w]
         for x in variants:
             out = os.path.join(OUT, f"{stem}-{x}.webp")
-            stale = not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(src)
+            want_size = (x, round(h * x / w))
+            if not os.path.exists(out):
+                stale = True
+            else:
+                with Image.open(out) as v:
+                    stale = v.size != want_size
+                # A git clone or checkout gives every file the same arbitrary
+                # mtime, so --check judges a variant by its size only. Writing
+                # still refreshes a variant whose original was edited locally.
+                if not check and os.path.getmtime(out) < os.path.getmtime(src):
+                    stale = True
             if stale:
                 if check:
                     problems.append(f"{key}: variant {x} missing or stale"); continue
-                im.convert("RGB").resize((x, round(h * x / w)), Image.LANCZOS).save(out, "WEBP", quality=QUALITY, method=6)
+                im.convert("RGB").resize(want_size, Image.LANCZOS).save(out, "WEBP", quality=QUALITY, method=6)
                 written += 1
     want = {"w": w, "h": h, "variants": variants}
     if any(entry.get(k) != v for k, v in want.items()):
