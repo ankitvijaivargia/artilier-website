@@ -372,8 +372,8 @@ const EMB_FAMILY = [['embroidery/','Embroidered wall panels'],['embroidery/headb
 /* ── /embroidery/ — Brief A + C-05 ─────────────────────────────────── */
 const embroidery = page({
   slug:'embroidery', lb:'Embroidery · Drawn in thread', crumbName:'Embroidery',
-  title:'Embroidered Wall Panels & Wallcoverings | ARTILIER',
-  desc:'Bespoke hand-embroidered wall panels for residential and hospitality interiors, developed from your drawing or ours and supplied to your installer.',
+  title:'Embroidered Wall Panels, Wallpaper & Wallcoverings | ARTILIER',
+  desc:'Hand-embroidered wall panels, on board or for upholstered walls, plus embroidered wallpaper and wallcoverings, made from your drawing or ours. Trade only.',
   h1:'Embroidered wall panels,<br>made for the ', h1it:'room.',
   lead:`<p class="bd">ARTILIER develops, makes and supplies bespoke embroidered wall panels for interior designers and architects working on residential and hospitality interiors — a single framed piece, a run of panels set into joinery, or panels planned across a room from wall to wall. Each design starts from a drawing, ours or yours. ${TXT.supply}</p>
     <div class="wp-meta"><span><b>Worked on the frame</b></span><span>From your drawing or ours</span><span>No fixed minimum</span></div>`,
@@ -398,8 +398,9 @@ const embroidery = page({
 </section>
 ${gallery(EMB_SLOTS, 'On the frame', 'Stitch by ', 'stitch.', 'Work in progress from our embroidery tables.')}
 <section class="sec">
-  <div class="sec-hd"><div><span class="lb">Wall to wall</span><h2 class="d2">Wallcoverings and<br>whole-wall <span class="it">schemes.</span></h2></div>
-  <p class="bd">Embroidery can cover a whole wall, not only a panel on it — a hand-embroidered wallcovering, sometimes specified as wall upholstery. Send the elevations with doors, windows and switches marked. We plan the panel layout and the position of the joins with you so the design reads across the wall; depending on the construction, panels are supplied as single pieces or in sections planned for discreet joins. Installation is carried out by your appointed installer or contractor.</p></div>
+  <div class="sec-hd"><div><span class="lb">Wall to wall</span><h2 class="d2">Wallcoverings, wallpaper<br>and whole-wall <span class="it">schemes.</span></h2></div>
+  <div><p class="bd">Embroidery can cover a whole wall, not only a panel on it — a hand-embroidered wallcovering, sometimes specified as wall upholstery. Send the elevations with doors, windows and switches marked. We plan the panel layout and the position of the joins with you so the design reads across the wall; depending on the construction, panels are supplied as single pieces or in sections planned for discreet joins. Installation is carried out by your appointed installer or contractor.</p>
+  <p class="bd" style="margin-top:16px">We also make embroidered wallpaper: hand embroidery on a wallpaper ground, made for the specific wall and hung by your decorator or installer. Width, ground and backing are confirmed before production, with a strike-off where one is required.</p></div></div>
   <div class="facts">
     <div><b>Made to the elevation</b><span>Panel layout planned on your wall drawings</span></div>
     <div><b>Design across the joins</b><span>Layout and join positions agreed with you before production</span></div>
@@ -464,6 +465,7 @@ ${gallery(EMB_SLOTS, 'On the frame', 'Stitch by ', 'stitch.', 'Work in progress 
 ${qaBlock([
   ['Do you install the panels?', 'No. We make and supply the panels; installation is carried out by your appointed installer or contractor.'],
   ['Can you embroider a whole wall?', 'Yes. Embroidered wallcoverings are supplied as panels laid out to your elevations, ready for your installer to fit edge to edge. Mark doors, windows and switches on the drawings; the layout and joins are agreed with you before production.'],
+  ['Do you make embroidered wallpaper?', 'Yes. Embroidered wallpaper is made for the specific wall from your elevations and hung by your decorator or installer. Width, ground, backing and hanging method are confirmed before production, with a strike-off where one is required.'],
   ['How visible are the joins?', 'Joins are planned to sit discreetly within the design. How visible they are depends on the construction, the ground and the embroidery, so we discuss it with you before production rather than promise it.'],
   ['How large can a panel be?', 'For panels mounted on MDF or timber board, the standard maximum we currently confirm is 8 ft × 4 ft (approximately 244 × 122 cm) per panel; larger boards need a feasibility check with our supplier. Fabric-only panels are not bound by that board size, and final dimensions are agreed once the design, construction and shipping requirements have been reviewed.'],
   ['How long does it take?', `${TXT.leadPanel} Where a strike-off is part of the project, it typically takes 2–3 weeks once the design is approved.`],
@@ -478,7 +480,7 @@ ${relatedBlock([['embroidery/headboards/','Embroidered headboards'],['embroidery
 const U2 = '../../';
 const headboards = page({
   slug:'embroidery/headboards', lb:'Embroidery · Headboards', crumbName:'Headboards', parents:[['Embroidery','embroidery']],
-  title:'Embroidered Headboards for Hotels & Residences | ARTILIER',
+  title:'Custom Embroidered Headboards for Hotels & Residences | ARTILIER',
   desc:'Embroidered headboards made to your design: complete upholstered headboards, or embroidered panels for your upholsterer. Repeat production for hotels.',
   h1:'Embroidered<br>', h1it:'headboards.',
   lead:`<p class="bd">Bespoke headboards developed from your drawing or from our embroidery, for hotel rooms and private residences. We work with interior designers and hospitality design teams from first drawing to the finished piece.</p>

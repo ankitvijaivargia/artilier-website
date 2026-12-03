@@ -12,6 +12,7 @@ if [ -n "$stated" ] && [ "$stated" != "$today" ]; then
 fi
 python3 tools/images.py --check
 node tools/build.mjs >/dev/null && node tools/build2.mjs >/dev/null && node tools/build3.mjs >/dev/null
+node tools/faq_schema.mjs >/dev/null && node tools/llms_full.mjs >/dev/null
 python3 tools/check.py | tail -3
 rm -rf tools/__pycache__
 if [ -n "$(git status --porcelain)" ]; then echo "BLOCK: rebuild changed committed files:" >&2; git status --porcelain >&2; exit 1; fi
