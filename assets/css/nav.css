@@ -81,3 +81,20 @@ nav .dd-l a[aria-current="page"] b,.mnav .mn-g a[aria-current="page"]{color:var(
 
 /* menu button sits beside the CTA, not floating mid-bar */
 @media(max-width:1040px){nav .burger{margin-left:auto}}
+
+/* ── project quote drawer (assets/js/quote.js) ───────────────────── */
+.qd{position:fixed;inset:0 0 0 auto;margin:0;height:100%;max-height:100%;width:min(520px,100%);max-width:100%;padding:0;border:0;background:var(--paper,#F7F3EB);color:var(--tx,#151110);box-shadow:-24px 0 60px rgba(21,17,16,.18);overflow-y:auto}
+.qd::backdrop{background:rgba(21,17,16,.45)}
+.qd[open]{animation:qd-in .28s ease-out}
+@keyframes qd-in{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+.qd-in{padding:34px 32px 40px;display:grid;gap:20px}
+.qd-hd{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.qd-hd h2{font-family:var(--d,'Cormorant Garamond',serif);font-weight:300;font-size:32px;line-height:1.1;margin:6px 0 0}
+.qd-x{background:none;border:1px solid var(--sand,#D9CDB8);width:40px;height:40px;font-size:20px;line-height:1;cursor:pointer;color:inherit;flex:none}
+.qd-x:hover{border-color:var(--rust,#A04A29)}
+.qd .bd-s{font-size:14px;line-height:1.6;color:var(--tx-2,#4a423d);margin:0}
+.qd-alt{font-size:13px;color:var(--tx-3,#6f665f)}
+.qd-alt a{color:inherit}
+body.qd-open{overflow:hidden}
+@media (max-width:560px){.qd-in{padding:26px 20px 34px}.qd .fx .row{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.qd[open]{animation:none}}
