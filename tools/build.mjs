@@ -140,7 +140,7 @@ const crumb = items => `
     ? `<span aria-current="page">${esc(it.name)}</span>`
     : `<a href="${it.href}">${esc(it.name)}</a><span aria-hidden="true">/</span>`).join('')}</div>`;
 
-const FOOT_FR = {'Collection': 'Collection',
+const FOOT_FR = {'Collection': 'Collection', 'Europe': 'Europe', 'Samples and specification': 'Échantillons et spécifications',
   'Wall works': 'Œuvres murales',
   'Hand-knotted rugs': 'Tapis noués main',
   'Hand-tufted rugs': 'Tapis tuftés main',
@@ -175,6 +175,52 @@ const FOOT_FR = {'Collection': 'Collection',
   '© 2026 ARTILIER — a studio of Art Avenue Pvt. Ltd.': '© 2026 ARTILIER — un studio d’Art Avenue Pvt. Ltd.',
   'New Delhi · Made by hand across India': 'New Delhi · Fait main en Inde',
   'Trade only · Made to order, sized to each project': 'Réservé aux professionnels · Sur mesure, aux dimensions de chaque projet'};
+
+/* Site-wide "Request a project quote" drawer (English pages). Opened by
+   assets/js/quote.js from the nav and sticky "Start a project" links and any
+   [data-quote] element; sent by enquiry.js like every other enquiry form. The
+   short form asks what a procurement lead knows on day one: what, how much,
+   when, where to. The full brief stays on /contact/. */
+const QUOTE_ENDPOINT = 'https://formspree.io/f/myklqvgp';
+const quoteDrawer = up => `
+<!-- quote-drawer -->
+<dialog class="qd" id="quoteDrawer" aria-labelledby="qdTitle">
+<div class="qd-in">
+  <div class="qd-hd"><div><span class="lb">Trade enquiry</span><h2 id="qdTitle">Request a project quote</h2></div><button type="button" class="qd-x" data-qd-close aria-label="Close">×</button></div>
+  <p class="bd-s">Your name, email, what you need and a line of brief are enough to start. We reply individually with questions on construction and material and, where there is enough to go on, an initial cost range. No fixed minimum order.</p>
+  <form class="fx" id="quoteForm" action="${QUOTE_ENDPOINT}" method="post" data-enquiry data-endpoint="${QUOTE_ENDPOINT}" data-confirm novalidate>
+    <input type="hidden" name="form_type" value="quote_drawer">
+    <div class="row">
+      <div class="f"><label for="q-n">Name *</label><input id="q-n" name="name" type="text" required autocomplete="name" maxlength="120"></div>
+      <div class="f"><label for="q-em">Email *</label><input id="q-em" name="email" type="email" required autocomplete="email" maxlength="160"></div>
+    </div>
+    <div class="row">
+      <div class="f"><label for="q-st">Studio or company</label><input id="q-st" name="studio" type="text" autocomplete="organization" maxlength="160"></div>
+      <div class="f"><label for="q-pt">Project</label>
+        <select id="q-pt" name="project_type"><option value="">Select</option><option>Hotel or resort</option><option>Villa or residence</option><option>Restaurant, bar or club</option><option>Serviced apartments</option><option>Office, retail or yacht</option><option>Other</option></select></div>
+    </div>
+    <div class="row">
+      <div class="f"><label for="q-se">What you need *</label>
+        <select id="q-se" name="sector" required><option value="">Select</option><option value="rug">Rugs</option><option value="wall-panels">Wall panels</option><option value="headboards">Headboards</option><option value="embroidery">Embroidered fabric</option><option value="leather">Leather or hide</option><option value="stone">Stone inlay</option><option value="inlay">Inlay furniture</option><option value="wall-works">Wall works or wall art</option><option value="several">Several of these</option></select></div>
+      <div class="f"><label for="q-qt">Scale</label><input id="q-qt" name="quantity" type="text" maxlength="80" placeholder="140 keys, 60 m² of wall, 12 rugs"></div>
+    </div>
+    <div class="row">
+      <div class="f"><label for="q-tl">On site by</label>
+        <select id="q-tl" name="timeline"><option value="">Select</option><option>Within 3 months</option><option>3–6 months</option><option>6–12 months</option><option>Over 12 months</option><option>Budgeting or concept stage</option></select></div>
+      <div class="f"><label for="q-dp">Destination</label><input id="q-dp" name="destination" type="text" maxlength="120" placeholder="City, country or port"></div>
+    </div>
+    <div class="f"><label for="q-ms">The brief *</label><textarea id="q-ms" name="brief" required maxlength="3000" rows="3" placeholder="One or two lines is enough. Add a link to drawings below if you have them."></textarea></div>
+    <div class="f"><label for="q-fl">Link to drawings or BOQ</label><input id="q-fl" name="files_link" type="text" inputmode="url" maxlength="500" placeholder="WeTransfer, Dropbox or Google Drive"></div>
+    <button type="submit" class="cta" style="justify-content:center">Request the quote <span>→</span></button>
+    <p class="f-status" id="quoteFormStatus" role="status" aria-live="polite"></p>
+  </form>
+  <p class="qd-alt">Prefer the full brief? <a href="${up}contact/">Open the project form</a>. Need samples or technical sheets? <a href="${up}samples/">Samples and specification</a>.</p>
+</div>
+</dialog>
+<script defer src="${up}assets/js/enquiry.js?v=9"></script>
+<script defer src="${up}assets/js/quote.js?v=1"></script>
+<!-- /quote-drawer -->`;
+
 const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (FOOT_FR[k] || k) : k; return `
 <footer>
   <div class="f-top">
@@ -214,6 +260,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="${up}trade/saudi-arabia/">${T('Saudi Arabia')}</a></li>
       <li><a href="${up}trade/uk/">${T('United Kingdom')}</a></li>
       <li><a href="${up}trade/us/">${T('United States')}</a></li>
+      <li><a href="${up}trade/europe/">${T('Europe')}</a></li>
       <li><a href="${up}fr/" hreflang="fr" lang="fr">Français</a></li>
     </ul></div>
     <div class="f-col"><h5 aria-level="3">${T('Contact')}</h5><ul>
@@ -221,6 +268,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="https://wa.me/919828030095" target="_blank" rel="noopener">WhatsApp</a></li>
       <li><a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="${up}contact/">${lang === 'fr' ? 'Démarrer un projet' : 'Start a project'}</a></li>
+      <li><a href="${up}samples/">${T('Samples and specification')}</a></li>
       <li><a href="${up}about/">${T('New Delhi, India')}</a></li>
     </ul></div>
   </div>
@@ -232,7 +280,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
   </div>
 </footer>
 
-<a class="mcta" id="mcta" href="${up}contact/">${lang === 'fr' ? 'Démarrer un projet' : 'Start a project'} <span aria-hidden="true">→</span></a>
+<a class="mcta" id="mcta" href="${up}contact/">${lang === 'fr' ? 'Démarrer un projet' : 'Start a project'} <span aria-hidden="true">→</span></a>${lang === 'fr' ? '' : quoteDrawer(up)}
 <script>
 const bg=document.getElementById('burger'),mn=document.getElementById('mnav');
 if(bg&&mn){
@@ -569,4 +617,4 @@ for (const c of CATS) built.push(write(`collection/${c.slug}/index.html`, catego
 console.log(`built ${built.length} pages`);
 console.log(`  designs:    ${indexable.length}`);
 console.log(`  categories: ${CATS.length}`);
-export { MV, indexable, CATS, HOST, esc, head, nav, footer, crumb, slotImg, graph, breadcrumb, write, collections, designs, manifest, site, n2, by, home, ORG, WEBSITE, ROOT, CONSTRUCTION, titleCaseC };
+export { quoteDrawer, MV, indexable, CATS, HOST, esc, head, nav, footer, crumb, slotImg, graph, breadcrumb, write, collections, designs, manifest, site, n2, by, home, ORG, WEBSITE, ROOT, CONSTRUCTION, titleCaseC };

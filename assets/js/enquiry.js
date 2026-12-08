@@ -16,6 +16,9 @@
  * Without an endpoint the form falls back to composing an email — and says so.
  */
 (() => {
+  /* Loaded by the page and again by the site-wide quote drawer (footer):
+     bind each form once only, or a submission would be sent twice. */
+  if (window.__artilierEnquiry) return; window.__artilierEnquiry = true;
   const EMAIL = 'studio@artilier.co';
   const forms = document.querySelectorAll('form[data-enquiry]');
   if (!forms.length) return;

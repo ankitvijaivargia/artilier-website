@@ -16,7 +16,7 @@
  */
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { MV, HOST, esc, head, nav, footer, crumb, graph, breadcrumb, write, home, ORG, WEBSITE, ROOT, indexable, CATS, by, slotImg, collections } from './build.mjs';
+import { quoteDrawer, MV, HOST, esc, head, nav, footer, crumb, graph, breadcrumb, write, home, ORG, WEBSITE, ROOT, indexable, CATS, by, slotImg, collections } from './build.mjs';
 
 const FORM_ENDPOINT = 'https://formspree.io/f/myklqvgp';   // the endpoint the live homepage form already uses
 const rd = f => readFileSync(join(ROOT, f), 'utf8');
@@ -167,7 +167,7 @@ const contact = shell({
       <span class="lb" id="guides-h" style="display:block;margin-bottom:14px">Before you brief us · Specifier guides</span>
       <div class="backhome-l">${GUIDES.map(([slug, key, , t]) => `<a href="../guides/${slug}/" data-guide="${key}">${t} →</a>`).join('')}</div>
     </div>`,
-  scripts:`\n<script defer src="../assets/js/enquiry.js?v=8"></script>`,
+  scripts:`\n<script defer src="../assets/js/enquiry.js?v=9"></script>`,
   body:`
 <section class="sec">
   <div class="about">
@@ -1269,11 +1269,91 @@ ${sec('Questions', 'From European', 'practices.', qa([
 ${ctaBlock('../../', 'contact/', 'Start a European project', [...marketLinks('europe'), ['fr/','Français'], ['wall-panels/','Wall panels'], ['headboards/','Headboards']])}`
 });
 
+/* ── /samples/: sample requests and technical documents (8 Dec 2026) ──
+   Two short forms, both sent by enquiry.js to the same Formspree endpoint and
+   told apart by form_type. Studio sample set only (decided 4 Dec 2026): we
+   promise to confirm what can be sent for a named project, not a box on
+   request. Technical sheets are issued per product once the specification is
+   confirmed; fire, acoustic and CAD items are asked as requirements, never
+   offered as data we hold. */
+const checks = (name, items) => `<div class="chips">${items.map(v => `<label><input type="checkbox" name="${name}" value="${esc(v)}"> ${esc(v)}</label>`).join('')}</div>`;
+const CRAFT_LIST = ['Rugs: construction and yarn', 'Hand embroidery', 'Leather and hide', 'Stone and shell inlay', 'Mother-of-pearl and bone inlay', 'Wall works'];
+const sampleForm = `
+<form class="fx" id="sampleForm" action="${FORM_ENDPOINT}" method="post" data-enquiry data-endpoint="${FORM_ENDPOINT}" data-confirm novalidate>
+  <input type="hidden" name="form_type" value="sample_request"><input type="hidden" name="sector" value="samples">
+  <div class="row">
+    <div class="f"><label for="s-n">Name *</label><input id="s-n" name="name" type="text" required autocomplete="name" maxlength="120"></div>
+    <div class="f"><label for="s-em">Email *</label><input id="s-em" name="email" type="email" required autocomplete="email" maxlength="160"></div>
+  </div>
+  <div class="row">
+    <div class="f"><label for="s-st">Studio or company *</label><input id="s-st" name="studio" type="text" required autocomplete="organization" maxlength="160"></div>
+    <div class="f"><label for="s-sg">Project stage</label><select id="s-sg" name="project_stage"><option value="">Select</option><option>Concept</option><option>Design development</option><option>Specification or tender</option><option>Procurement</option></select></div>
+  </div>
+  <fieldset><legend>Samples you want to see</legend>${checks('samples_wanted', CRAFT_LIST)}</fieldset>
+  <div class="row">
+    <div class="f"><label for="s-pj">Project and location</label><input id="s-pj" name="project_location" type="text" maxlength="160" placeholder="e.g. 120-key hotel, Dubai"></div>
+    <div class="f"><label for="s-dc">Send samples to (city, country)</label><input id="s-dc" name="delivery_country" type="text" maxlength="120"></div>
+  </div>
+  <div class="f"><label for="s-ms">What the samples are for *</label><textarea id="s-ms" name="brief" required maxlength="3000" rows="3" placeholder="The rooms, the scheme, colours or a reference you want us to match."></textarea></div>
+  <button type="submit" class="cta" style="justify-content:center">Request samples <span>→</span></button>
+  <p class="f-status" id="sampleFormStatus" role="status" aria-live="polite"></p>
+</form>`;
+const specForm = `
+<form class="fx" id="specForm" action="${FORM_ENDPOINT}" method="post" data-enquiry data-endpoint="${FORM_ENDPOINT}" data-confirm novalidate>
+  <input type="hidden" name="form_type" value="spec_request"><input type="hidden" name="sector" value="specification">
+  <div class="row">
+    <div class="f"><label for="p-n">Name *</label><input id="p-n" name="name" type="text" required autocomplete="name" maxlength="120"></div>
+    <div class="f"><label for="p-em">Email *</label><input id="p-em" name="email" type="email" required autocomplete="email" maxlength="160"></div>
+  </div>
+  <div class="row">
+    <div class="f"><label for="p-st">Studio or company *</label><input id="p-st" name="studio" type="text" required autocomplete="organization" maxlength="160"></div>
+    <div class="f"><label for="p-ro">Your role</label><select id="p-ro" name="role"><option value="">Select</option><option>Interior designer</option><option>Architect</option><option>FF&amp;E or procurement</option><option>Purchasing agent</option><option>Developer or operator</option><option>Other</option></select></div>
+  </div>
+  <fieldset><legend>Products</legend>${checks('products', ['Rugs', 'Embroidered wall panels', 'Embroidered headboards', 'Embroidered fabric', 'Leather and hide panels', 'Stone inlay', 'Inlay furniture', 'Wall works'])}</fieldset>
+  <fieldset><legend>What the project needs</legend>${checks('documents_needed', ['Dimensions and construction', 'Lead times and sampling', 'Materials and care', 'Packing and shipping', 'Fire-testing requirement', 'Acoustic requirement', 'CAD or shop drawings'])}</fieldset>
+  <div class="f"><label for="p-ms">Standards, quantities or notes *</label><textarea id="p-ms" name="brief" required maxlength="3000" rows="3" placeholder="Name any standard the project specifies, the quantities, and the date you need the documents by."></textarea></div>
+  <button type="submit" class="cta" style="justify-content:center">Request the documents <span>→</span></button>
+  <p class="f-status" id="specFormStatus" role="status" aria-live="polite"></p>
+</form>`;
+const samples = shell({
+  path:'samples/', up:'../', crumbName:'Samples and specification',
+  title:'Trade Samples & Specification Requests | ARTILIER',
+  desc:'Request samples for a live project, or the technical details your specification needs: dimensions, construction, lead times and sampling. Trade only.',
+  lb:'Trade · Samples and specification', h1:'Samples and', h1it:' specification.',
+  lead:`<p class="bd">For interior designers, architects and procurement teams with a live project. Ask for samples of the crafts you are considering, or for the technical details your specification needs. Both go straight to the studio in New Delhi and are answered individually.</p>
+    <div class="wp-meta"><span><b>For live projects</b></span><span>Answered individually</span><span>No fixed minimum</span></div>`,
+  nodes:[],
+  scripts:`\n<script defer src="../assets/js/enquiry.js?v=9"></script>`,
+  body:`
+${sec('Samples', 'See it', 'in the hand.', `<div class="cols2">
+    <div class="prose">
+      <p>Tell us the project and what you want to see. We confirm which samples we can send for it, and when, before anything is dispatched.</p>
+      <p>A sample of your own design is a separate step: a strike-off for rugs and, where one is required, for embroidery, or a sample for leather, stone, inlay and wall works. It is made for your approval before production. How each is made and judged is set out in <a href="../guides/strike-offs-and-sampling/">strike-offs and sampling</a>.</p>
+    </div>
+    <div>${sampleForm}</div>
+  </div>`)}
+${sec('Specification', 'The details', 'your spec needs.', `<div class="cols2">
+    <div class="prose">
+      <p>Technical details are issued per product once the specification is confirmed: dimensions and construction, materials, lead times and sampling, packing and dispatch.</p>
+      <p>We do not hold product certifications. If the project specifies fire or acoustic testing, or needs shop drawings, tick it and name the standard. We confirm before the order is accepted whether it can be arranged for that product and within the programme.</p>
+      <p>Already published: lead times and briefing notes for each craft in the <a href="../guides/">briefing guides</a>, and trade terms on <a href="../trade/">working with us</a>.</p>
+    </div>
+    <div>${specForm}</div>
+  </div>`)}
+${sec('Questions', 'Before you', 'ask.', qa([
+  ['Is there a minimum order?', 'No fixed minimum order quantity. A single piece is welcome; each project is assessed on its design, technical requirements and production specification.'],
+  ['Who are samples for?', 'Interior designers, architects and procurement teams working on a project. ARTILIER is trade only and does not sell to the public.'],
+  ['Can you match a colour or a reference?', 'Yes. Send the reference with the request. Colour is matched during development and shown on the strike-off or sample for approval before production.'],
+  ['Who contracts and invoices?', 'Art Avenue Pvt. Ltd., New Delhi. ARTILIER is its trade studio; orders are contracted, invoiced and exported through that company.']
+]), { dark:true })}
+${ctaBlock('../', 'contact/', 'Send a full project brief', [['wall-panels/','Wall panels'],['headboards/','Headboards'],['hospitality/','Hospitality'],['trade/','Trade terms'],['guides/','Briefing guides']])}`
+});
+
 /* ── write ─────────────────────────────────────────────────────────── */
 /* /contact/: no sticky "Start a project" bar — it linked to the page itself
    and covered the form on phones (SEO audit, 27 Nov 2026). */
 const contactPage = contact.replace(/<a class="mcta" id="mcta"[^>]*>[\s\S]*?<\/a>\n?/, '');
-const built = { 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality, 'wall-panels/index.html':wallPanels, 'headboards/index.html':headboards, 'trade/europe/index.html':europe,
+const built = { 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality, 'wall-panels/index.html':wallPanels, 'headboards/index.html':headboards, 'trade/europe/index.html':europe, 'samples/index.html':samples,
   'trade/uae/index.html':uae, 'trade/saudi-arabia/index.html':ksa, 'trade/uk/index.html':uk, 'trade/us/index.html':us, 'fr/index.html':fr, 'embroidery/uae/index.html':embUae, 'embroidery/saudi-arabia/index.html':embKsa, 'embroidery/uk/index.html':embUk, 'embroidery/us/index.html':embUs, 'fr/broderie/index.html':embFr, [G + 'index.html']:guide, '404.html':notFound, 'guides/index.html':guidesHub, [SG + 'index.html']:sampling };
 for (const p of projectsData) built[`projects/${p.slug}/index.html`] = projectPage(p);
 for (const [f, html] of Object.entries(built)) write(f, html);
@@ -1283,6 +1363,12 @@ console.log(`built ${Object.keys(built).length} phase-3 pages`);
 /* nav + mobile sheet: the new sheet ends with <!-- /mnav --> (it nests divs);
    the old flat sheet ended at its first </div>. */
 const NAV_RE = /<nav id="nav"[\s\S]*?<\/nav>\s*<div class="mnav" id="mnav" hidden>(?:[\s\S]*?<!-- \/mnav -->|(?:(?!<div)[\s\S])*?<\/div>)/;
+/* Site-wide quote drawer on hand-maintained pages and the homepage: the
+   marked block is replaced on every run, or added before </body>. */
+const withDrawer = (s, up) => {
+  s = s.replace(/\n?<!-- quote-drawer -->[\s\S]*?<!-- \/quote-drawer -->/, '');
+  return s.replace('</body>', quoteDrawer(up).replace(/^\n/, '') + '\n</body>');
+};
 const syncShell = (file, up, { ctaLabel } = {}) => {
   let s = rd(file);
   const navRe = NAV_RE;
@@ -1305,7 +1391,7 @@ const syncShell = (file, up, { ctaLabel } = {}) => {
     if (Array.isArray(data['@graph'])) data['@graph'] = data['@graph'].map(n => n['@type'] === 'Organization' ? ORG : n);
     return `<script type="application/ld+json">${JSON.stringify(data)}</script>`;
   });
-  wr(file, s);
+  wr(file, withDrawer(s, up));
 };
 syncShell('collaborations/index.html', '../', { ctaLabel:'Start a collaboration ' });
 
@@ -1367,7 +1453,7 @@ console.log('synced shell: collaborations, rugs page, designs page, leather, sto
 const urls = [
   ['', '1.0'], ['collection/', '0.9'], ['collection/designs/', '0.9'], ...CATS.map(c => [`collection/${c.slug}/`, '0.8']),
   ['bespoke/', '0.9'], ['hospitality/', '0.9'], ['trade/', '0.8'], ['collaborations/', '0.8'], ['contact/', '0.8'], ['about/', '0.7'],
-  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'],
+  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['samples/', '0.7'],
   ['materials/', '0.7'], ['process/', '0.7'], ['craft/', '0.7'], ['embroidery/', '0.9'], ['leather/', '0.8'], ['stone/', '0.8'], ['inlay/', '0.8'], ['wall-works/', '0.8'], ['embroidery/headboards/', '0.8'], ['embroidery/fabrics/', '0.8'], ['embroidery/uae/', '0.8'], ['embroidery/saudi-arabia/', '0.8'], ['embroidery/uk/', '0.8'], ['embroidery/us/', '0.8'], ['fr/broderie/', '0.8'], ['guides/', '0.6'], ['guides/strike-offs-and-sampling/', '0.7'], ...GUIDES.map(([slug]) => [`guides/${slug}/`, '0.7']),
   ...(indexProjects ? [['projects/', '0.8']] : []), ...projectsData.map(p => [`projects/${p.slug}/`, '0.7']),
   ...indexable.slice().sort(by).map(d => [`collection/${d.slug}/`, '0.6'])
@@ -1416,7 +1502,7 @@ for (const f of ['index.html', 'collection/design.html']) {
       'isPartOf':{'@id':`${HOST}/#website`},'about':{'@id':`${HOST}/#organization`},'inLanguage':'en',
       'primaryImageOfPage':{ '@type':'ImageObject','url':`${HOST}/assets/media/e7-poster.webp` } } ] };
   s = s.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(g)}</script>`);
-  wr('index.html', s);
+  wr('index.html', withDrawer(s, ''));
   console.log('synced homepage footer and schema');
 }
 
