@@ -88,7 +88,7 @@ const head = ({ title, desc, canonical, ogTitle, ogDesc, up, schema, robots, lan
 
 const home = up => up || './';
 const NAV_FR = { 'Collection':'Collection','Rugs':'Tapis','Embroidery':'Broderie','Leather':'Cuir','Stone':'Pierre','Wall works':'Œuvres murales','Rug designs':'Modèles de tapis','Projects':'Projets','The rug collection':'La collection de tapis','Bespoke':'Sur mesure','Collaborations':'Collaborations','Hospitality':'Hôtellerie','Process':'Processus','Trade':'Professionnels','About':'Le studio',
-  'Home':'Accueil','The collection':'La collection','Bespoke development':'Développement sur mesure','Hospitality &amp; contract':'Hôtellerie &amp; contract','Materials':'Matières','The craft':'Le savoir-faire','About the studio':'Le studio','Contact':'Contact','Start a project':'Démarrer un projet','Crafts':'Métiers','What we make':'Nos métiers','Studio':'Studio','Inlay furniture':'Mobilier incrusté' };
+  'Home':'Accueil','The collection':'La collection','Bespoke development':'Développement sur mesure','Hospitality &amp; contract':'Hôtellerie &amp; contract','Materials':'Matières','The craft':'Le savoir-faire','About the studio':'Le studio','Contact':'Contact','Start a project':'Démarrer un projet','Crafts':'Métiers','What we make':'Nos métiers','Studio':'Studio','Inlay furniture':'Mobilier incrusté','Wall panels':'Panneaux muraux','Headboards':'Têtes de lit' };
 /* Navigation. Desktop: six top-level items, all six disciplines (rugs first,
    no longer a separate top-level link) grouped under one "What we make" panel (assets/css/nav.css, assets/js/nav.js). The panel
    opens on hover and keyboard focus with CSS alone; nav.js adds click/tap,
@@ -115,7 +115,7 @@ const nav = (up, lang = 'en') => {
     <li class="dd"><button type="button" class="dd-t" aria-expanded="false" aria-controls="dd-crafts">${t('What we make')}<span aria-hidden="true"></span></button>
       <div class="dd-p" id="dd-crafts"><div class="dd-in">
         <ul class="dd-l">${CRAFTS.map(([h, k, s]) => `<li><a href="${up}${h}"${hl}><b>${t(k)}</b><span>${d(s)}</span></a></li>`).join('')}</ul>
-        <p class="dd-f">${l('craft/','The craft')}${l('materials/','Materials')}${l('process/','Process')}</p>
+        <p class="dd-f">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${l('craft/','The craft')}${l('materials/','Materials')}${l('process/','Process')}</p>
       </div></div></li>
     <li>${l('bespoke/','Bespoke')}</li>
     <li>${l('hospitality/','Hospitality')}</li>
@@ -129,7 +129,7 @@ const nav = (up, lang = 'en') => {
 <div class="mnav" id="mnav" hidden>
   <div class="mn-g"><span class="mn-h">${t('What we make')}</span>${CRAFTS.map(([h, k]) => l(h, k)).join('')}${lang === 'fr' ? '' : l('collection/designs/','Rug designs')}</div>
   <div class="mn-g"><span class="mn-h">${t('Studio')}</span>${l('bespoke/','Bespoke development')}${l('hospitality/','Hospitality &amp; contract')}${l('collaborations/','Collaborations')}${l('projects/','Projects')}${l('trade/','Trade')}${l('about/','About the studio')}</div>
-  <p class="mn-s">${l('craft/','The craft')}${l('materials/','Materials')}${l('process/','Process')}${l('contact/','Contact')}<a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener">Instagram</a></p>
+  <p class="mn-s">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${l('craft/','The craft')}${l('materials/','Materials')}${l('process/','Process')}${l('contact/','Contact')}<a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener">Instagram</a></p>
   <a href="${up}contact/" class="cta">${t('Start a project')} <span>→</span></a>
 </div><!-- /mnav -->`;
 };

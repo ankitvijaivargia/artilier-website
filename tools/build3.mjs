@@ -456,7 +456,7 @@ ${sec('What to send', 'A useful', 'first brief.', list([
   '<b>Programme</b> — mock-up room date, target delivery date and project location'
 ]), { dark:true })}
 ${sec('Contracting', 'One supplier,', 'one point of contact.', `<div class="prose"><p>ARTILIER is the trade studio of Art Avenue Pvt. Ltd., our manufacturing company in New Delhi. Orders are contracted, invoiced and exported through that entity, with established export documentation, and you have one point of contact from brief to dispatch. Costing and lead times are given per project once construction, materials, sizes and sampling are understood.</p></div>`)}
-${ctaBlock('../', 'contact/?type=hospitality', 'Send a hospitality brief', [['embroidery/headboards/','Embroidered headboards'],['embroidery/','Embroidered wall panels'],['leather/','Leather and hide'],['embroidery/fabrics/','Embroidered fabric'],['wall-works/','Wall works'],['inlay/','Inlay furniture'],['bespoke/','Bespoke rugs'],['materials/','Materials'],['process/','The process'],['trade/','Trade']])}`
+${ctaBlock('../', 'contact/?type=hospitality', 'Send a hospitality brief', [['wall-panels/','Wall panels'],['headboards/','Headboards'],['embroidery/headboards/','Embroidered headboards'],['embroidery/','Embroidered wall panels'],['leather/','Leather and hide'],['embroidery/fabrics/','Embroidered fabric'],['wall-works/','Wall works'],['inlay/','Inlay furniture'],['bespoke/','Bespoke rugs'],['materials/','Materials'],['process/','The process'],['trade/','Trade']])}`
 });
 
 /* ── market pages ──────────────────────────────────────────────────── */
@@ -482,7 +482,7 @@ const WW_LINK = `
   <p class="bd">Sculptural wall pieces and relief panels in ceramic, metal, plaster, carved and assembled wood, and natural fibre — made to your drawing, sized to the room, and developed alongside your rugs and embroidery. <a href="../../wall-works/">Wall works</a>.</p></div>
 </section>
 `;
-const marketLinks = self => [['trade/uae/','UAE'],['trade/saudi-arabia/','Saudi Arabia'],['trade/uk/','United Kingdom'],['trade/us/','United States']].filter(([h]) => !h.includes(self));
+const marketLinks = self => [['trade/uae/','UAE'],['trade/saudi-arabia/','Saudi Arabia'],['trade/uk/','United Kingdom'],['trade/us/','United States'],['trade/europe/','Europe']].filter(([h]) => !h.includes(self));
 /* UK–India CETA and Saudi import notes (verified 3 Dec 2026).
    UK: GOV.UK Appendix 2A-b lists chapters 41–43, 57, 58, 63, 68 and 94 in staging
    category A; Annex 2A defines A as duty eliminated on entry into force (15 Jul 2026).
@@ -1105,11 +1105,175 @@ ${sec('Six disciplines', 'What to send,', 'and when.', qa(GUIDES.map(([slug, , ,
 ${ctaBlock('../', 'contact/', 'Start a project', [['bespoke/','Bespoke development'],['process/','Process'],['trade/','Working with us']])}`
 });
 
+/* ── application hubs and Europe (lead-generation push, 8 Dec 2026) ──
+   /wall-panels/ and /headboards/ gather the crafts by where the work goes,
+   for buyers who search by application ("bespoke wall panels", "hotel
+   headboards") rather than by craft. /trade/europe/ covers EU and EFTA
+   practices. Every fact restates an existing craft page; the crafts Ankit
+   confirmed on 8 Dec 2026 without lead times or photographs are named only,
+   with timing confirmed per project. No fire, acoustic or certification
+   claims (claims.py R-07). */
+const facts = rows => `<div class="facts">${rows.map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('')}</div>`;
+const offerCatalog = (path, name, items) => ({
+  '@type':'OfferCatalog','@id':`${HOST}/${path}#catalog`,'name':name,
+  'itemListElement':items.map(([n, d, url]) => ({ '@type':'Offer','itemOffered':{ '@type':'Product','name':n,'description':d,'url':`${HOST}/${url}`,'brand':{'@id':`${HOST}/#organization`},'manufacturer':{'@id':`${HOST}/#organization`} } }))
+});
+const hubService = (path, name, type, desc, catalog) => ({ ...service(path, name, type, desc, 'Interior designers, architects, hospitality designers, FF&E and procurement teams'), 'hasOfferCatalog':{'@id':`${HOST}/${path}#catalog`} });
+
+const WP_ITEMS = [
+  ['Hand-embroidered wall panels', 'Framed pieces, panels set into joinery or panels planned across a wall, in zardozi, zari, aari, raffia, hand embroidery and appliqué. Typically 3–4 months.', 'embroidery/'],
+  ['Embroidered wallcoverings and wallpaper', 'Hand embroidery on a wallpaper ground or as wall-to-wall panels, planned on the elevations. Width, ground and backing confirmed before production.', 'embroidery/'],
+  ['Hair-on hide wall panels', 'Cowhide cut by CNC and by hand, laid piece by piece onto a non-woven backing. Panels up to 54 in (about 137 cm) wide. Typically 2–4 months.', 'leather/'],
+  ['Leather-clad wall panels', 'Leather applied to engineered wood, MDF or plywood to the client’s specification.', 'leather/'],
+  ['Stone and shell inlay wall panels', 'Semi-precious stone, marble, mother-of-pearl and abalone inlaid for walls, doors and joinery. Usually 6–8 weeks after sample approval.', 'stone/'],
+  ['Relief wall panels and wall pieces', 'Ceramic, porcelain, metal, plaster, carved and assembled wood, rattan and raffia. Usually 4–12 weeks from sample approval.', 'wall-works/']
+];
+const wallPanels = shell({
+  path:'wall-panels/', up:'../', crumbName:'Wall panels',
+  title:'Bespoke Wall Panels for Hotels & Residences | ARTILIER',
+  desc:'Bespoke wall panels in hand embroidery, hide and leather, stone and shell inlay, and relief, made to your elevations for hotels and residences. Trade only.',
+  lb:'Wall panels · Made to the elevation', h1:'Wall panels,<br>', h1it:'made to the drawing.',
+  lead:`<p class="bd">ARTILIER develops, makes and supplies bespoke wall panels for interior designers, architects and hospitality teams: hand-embroidered panels and wallcoverings, hair-on hide and leather-clad panels, stone and shell inlay, and relief wall pieces. One studio in New Delhi, one drawing set and one quotation for every surface in the room. Installation is carried out by the client’s appointed installer or contractor.</p>
+    <div class="wp-meta"><span><b>Six wall crafts</b></span><span>From your elevations</span><span>No fixed minimum</span></div>`,
+  nodes:[ hubService('wall-panels/', 'Bespoke wall panels for interior projects', 'Bespoke wall panel development and manufacture', 'Hand-embroidered, hide, leather-clad, stone and shell inlay, and relief wall panels made to the designer’s elevations for hotels, residences and restaurants, developed and sampled in New Delhi and supplied for installation by the client’s contractor.'),
+    offerCatalog('wall-panels/', 'Wall panels', WP_ITEMS) ],
+  body:`
+${sec('At a glance', 'Six ways', 'to dress a wall.', `<div class="cols2">
+    <div class="prose">
+      <h3><a href="../embroidery/">Hand embroidery</a></h3>
+      ${facts([['Forms','Framed panels, panels in joinery, wall-to-wall wallcoverings, embroidered wallpaper'],['Techniques','Zardozi, zari, aari, raffia, hand embroidery, appliqué'],['Construction','Fabric-only or on board, set per project'],['Timing','Typically 3–4 months; complex projects up to 6']])}
+    </div>
+    <div class="prose">
+      <h3><a href="../leather/">Hide and leather</a></h3>
+      ${facts([['Forms','Hair-on hide panels, leather-clad board, wall pieces with hand-set nails'],['Panel width','Up to 54 in (about 137 cm); two widths can be stitched'],['Backing','Hide on non-woven backing; leather on engineered wood, MDF or plywood'],['Timing','Typically 2–4 months; complex designs up to 6']])}
+    </div>
+  </div>
+  <div class="cols2">
+    <div class="prose">
+      <h3><a href="../stone/">Stone and shell inlay</a></h3>
+      ${facts([['Forms','Feature-wall panels, door leaves, joinery panels, relief'],['Materials','Malachite, lapis lazuli, rose quartz, crystal quartz, selenite, onyx, marble, mother-of-pearl, abalone'],['Size','Confirmed once the drawing is seen'],['Timing','Usually 6–8 weeks after sample approval']])}
+    </div>
+    <div class="prose">
+      <h3><a href="../wall-works/">Relief and wall works</a></h3>
+      ${facts([['Forms','Relief panels, wall sculpture, repeat pieces across a room schedule'],['Materials','Ceramic, porcelain, metal, plaster, carved and assembled wood, rattan, raffia'],['Size','Large walls divided into sections, joins agreed'],['Timing','Usually 4–12 weeks from sample approval']])}
+    </div>
+  </div>`)}
+${sec('In the making', 'Panels', 'on the bench.', `<div class="gal">${[['e8','Embroidered wall panel'],['e10','Embroidered wall panel'],['l1','Hide wall panel'],['l2','Hide wall panel']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, '../', false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div>`, { dark:true })}
+${sec('Also made to commission', 'Surfaces', 'and cladding.', `<div class="prose">
+    <p>The studio also makes mother-of-pearl cladding, metal cladding, straw and bamboo marquetry, stone mosaic, carved stone and wood, selenite, parchment and papier-mâché surfaces. These are developed to the drawing in the same way; sampling, sizes and lead time are confirmed for each project once the specification has been reviewed.</p>
+  </div>`)}
+${sec('Hotels, villas, restaurants', 'One wall,', 'or every room.', list([
+  '<b>Hotel guest rooms and suites</b>: a panel behind the bed repeated by room type, resolved once in sample and made to that approval. See <a href="../headboards/">headboards</a> and <a href="../hospitality/">hospitality</a>',
+  '<b>Lobbies, lounges and restaurants</b>: a feature wall planned across the elevation, with the layout and joins agreed before production',
+  '<b>Villas and private residences</b>: single commissions for dining rooms, majlis, dressing rooms and stair halls',
+  '<b>Joinery and doors</b>: panels made to fit cabinetry, wardrobe fronts and door leaves drawn by your joiner'
+]), { dark:true })}
+${sec('What to send', 'A useful', 'wall-panel brief.', list([
+  '<b>Elevations</b> with dimensions, and doors, windows and switches marked',
+  '<b>Design intent</b>: artwork, CAD file or reference, and the material you have in mind, or ask us to recommend one',
+  '<b>Quantities</b> by room type, if for a hotel',
+  '<b>Fixing and installer</b>: who will install, and any board or fixing detail already specified',
+  '<b>Specification requirements</b>: any documentation or testing the project needs, so we can confirm before the order is accepted whether it can be arranged',
+  '<b>Delivery country</b> and the target date on site'
+]))}
+${sec('Questions', 'Before you', 'brief us.', qa([
+  ['Do you make bespoke wall panels for hotels?', 'Yes. Embroidered, hide, leather-clad, stone inlay and relief panels are made to the elevations and quantities in a hotel’s room schedule. Each room type is approved in sample, and the repeat panels are made to that approval.'],
+  ['Can one supplier make several kinds of wall panel for the same project?', 'Yes. Embroidery, hide and leather, stone and shell inlay and wall works are developed in one New Delhi studio, so colour and motif can be carried across a scheme with one point of contact and one quotation.'],
+  ['Do you install the panels?', 'No. We make and supply the panels; installation is carried out by your appointed installer or contractor, who should be named in the brief so fixing and finishing can be agreed before production.'],
+  ['Is there a minimum order?', 'No fixed minimum order quantity. A single panel is welcome; each project is assessed on its design, technical requirements and production specification.'],
+  ['Do the panels carry fire or acoustic ratings?', 'We do not hold product certifications. If the project needs testing or documentation, put it in the brief; we will confirm before the order is accepted whether it can be arranged for that construction and within the programme.'],
+  ['Who contracts and invoices?', 'Art Avenue Pvt. Ltd., New Delhi. ARTILIER is its trade studio; orders are contracted, invoiced and exported through that company.']
+]), { dark:true })}
+${ctaBlock('../', 'contact/?type=wall-panels', 'Send a wall-panel brief', [['embroidery/','Embroidered wall panels'],['leather/','Hide and leather'],['stone/','Stone inlay'],['wall-works/','Wall works'],['headboards/','Headboards'],['hospitality/','Hospitality'],['guides/strike-offs-and-sampling/','Sampling']])}`
+});
+
+const HB_ITEMS = [
+  ['Embroidered headboards, complete', 'Upholstered headboards with the embroidery built in, made to the drawing and the room schedule. Typically 3–4 months.', 'embroidery/headboards/'],
+  ['Embroidered headboard panels', 'The embroidered panel supplied to your upholsterer, who builds the finished headboard.', 'embroidery/headboards/'],
+  ['Leather and hide headboards', 'Headboards wrapped in leather or hair-on hide, with cut, layered and stitched trims. Typically 2–4 months.', 'leather/']
+];
+const headboards = shell({
+  path:'headboards/', up:'../', crumbName:'Headboards',
+  title:'Custom Hotel Headboards: Embroidered & Leather | ARTILIER',
+  desc:'Custom headboards for hotels and residences: hand-embroidered or wrapped in leather and hide, made to your drawing and room schedule. Trade only.',
+  lb:'Headboards · Made to the room schedule', h1:'Headboards,<br>', h1it:'one room or every room.',
+  lead:`<p class="bd">Custom headboards for hotel rooms and private residences, made to the designer’s drawing: hand-embroidered, or wrapped in leather or hair-on hide. Complete headboards, or the embroidered panel for your upholsterer. Each room type is resolved once in sample and the repeat headboards are made to that approval.</p>
+    <div class="wp-meta"><span><b>Embroidery · leather · hide</b></span><span>Hotel room schedules</span><span>No fixed minimum</span></div>`,
+  nodes:[ hubService('headboards/', 'Custom headboards for hotels and residences', 'Custom headboard development and manufacture', 'Hand-embroidered and leather or hide headboards made to the designer’s drawing and a hotel’s room schedule, developed and sampled in New Delhi.'),
+    offerCatalog('headboards/', 'Headboards', HB_ITEMS) ],
+  body:`
+${sec('Three routes', 'Choose how', 'it is specified.', `<div class="cols2">
+    <div class="prose">
+      <h3><a href="../embroidery/headboards/">Embroidered headboards</a></h3>
+      ${facts([['Complete','We make the upholstered headboard with the embroidery built in'],['Panel only','We supply the embroidered panel; your upholsterer builds the headboard'],['Techniques','Zardozi, zari, aari, raffia, hand embroidery, appliqué'],['Timing','Typically 3–4 months; complex projects up to 6'],['Strike-off','Where part of the project: typically 2–3 weeks once the design is approved']])}
+    </div>
+    <div class="prose">
+      <h3><a href="../leather/">Leather and hide headboards</a></h3>
+      ${facts([['Forms','Wrapped in leather or hair-on hide'],['Trims','Cut, layered and stitched leather'],['Leathers','Hair-on cowhide, smooth and metallic leathers'],['Timing','Typically 2–4 months; complex designs up to 6'],['Sample','Approved before production']])}
+    </div>
+  </div>`)}
+${sec('In the making', 'Worked', 'by hand.', `<div class="gal">${[['e6','Embroidery on the frame'],['e8','Embroidered panel'],['l6','Layered leather trim'],['l3','Hide, top-stitched']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, '../', false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div>`, { dark:true })}
+${sec('Hotel room schedules', 'Resolved once,', 'made to approval.', `<div class="prose">
+    <p>Hotel headboards are specified against a room schedule. Quantities, room types and the production sequence are agreed against it at quotation. Each room type is resolved once, with the drawing, materials and the sample or strike-off, and the repeat headboards for that room type are made to that approval.</p>
+    <p>Where the scheme pairs headboards with <a href="../wall-panels/">wall panels</a>, rugs or <a href="../inlay/">inlay bedside tables</a> for the same rooms, they are developed together so colour and motif carry across. See <a href="../hospitality/">hospitality programmes</a>.</p>
+  </div>`)}
+${sec('What to send', 'A useful', 'headboard brief.', list([
+  '<b>Elevation or drawing</b> of the headboard, with dimensions',
+  '<b>Route</b>: complete headboard, or embroidered panel for your upholsterer',
+  '<b>Material</b>: embroidery, leather or hide, or ask us to recommend one',
+  '<b>Quantities by room type</b>, if for a hotel',
+  '<b>Specification requirements</b>: any documentation or testing the project needs',
+  '<b>Delivery country</b> and the target date on site'
+]), { dark:true })}
+${sec('Questions', 'Before you', 'brief us.', qa([
+  ['Do you make custom headboards for hotels?', 'Yes. Embroidered and leather or hide headboards are made to the designer’s drawing and the hotel’s room schedule. Each room type is approved in sample before the repeat headboards are made.'],
+  ['Can you supply only the embroidered panel?', 'Yes. We supply the embroidered panel and your upholsterer builds the finished headboard. This suits projects where the frame, foam or fixing detail is already specified by your joinery or upholstery partner.'],
+  ['Do you make leather headboards?', 'Yes. Headboards wrapped in leather or hair-on hide, with cut, layered and stitched trims, made to the drawing. Production typically takes 2–4 months, depending on the design.'],
+  ['Is there a minimum order?', 'No fixed minimum order quantity. One headboard or a full room schedule; each project is assessed on its design, technical requirements and production specification.'],
+  ['Can headboards be tested to a project’s requirements?', 'We do not hold product certifications. Project-specific testing and documentation can be discussed during specification and must be agreed before the order is accepted.']
+]))}
+${ctaBlock('../', 'contact/?type=hospitality', 'Send a headboard brief', [['embroidery/headboards/','Embroidered headboards'],['leather/','Leather and hide'],['wall-panels/','Wall panels'],['hospitality/','Hospitality'],['guides/briefing-an-embroidery-commission/','Briefing embroidery']])}`
+});
+
+const europe = shell({
+  path:'trade/europe/', up:'../../', crumbName:'Europe',
+  title:'Bespoke Rugs, Embroidery & Wall Panels for Europe | ARTILIER',
+  desc:'Bespoke rugs, hand embroidery, hide and leather, stone inlay and inlay furniture for interior designers in Europe. Quoted in EUR. Trade only.',
+  lb:'Trade · Europe', h1:'Made in New Delhi,<br>', h1it:'for European studios.',
+  lead:`<p class="bd">For interior designers, architects and hospitality teams in Paris, Milan, Berlin, Amsterdam, Madrid and across Europe: rugs, hand embroidery, hide and leather, stone and shell inlay, inlay furniture and wall works, developed from your drawing in our New Delhi studio and approved in sample before production. Quotes in EUR or USD.</p>
+    <div class="wp-meta"><span><b>Quoted in EUR</b></span><span>From your drawing</span><span>No fixed minimum</span></div>`,
+  nodes:[ { ...service('trade/europe/', 'Bespoke interior craft for European design studios', 'Bespoke rugs, embroidery, leather, stone and inlay furniture for design practices',
+    'Custom rugs, hand-embroidered wall panels and headboards, hide and leather panels, stone and shell inlay, mother-of-pearl and bone inlay furniture and wall works for interior designers and architects in Europe, developed and sampled in New Delhi.',
+    'Interior designers, architects, hospitality designers and design practices'), 'areaServed':[{'@type':'Place','name':'Europe'}, country('France','FR'), country('Germany','DE'), country('Italy','IT'), country('Netherlands','NL'), country('Spain','ES'), country('Switzerland','CH')] } ],
+  body:`
+${sec('What we make', 'Every surface', 'in the room.', list([
+  '<b><a href="../../collection/">Rugs</a></b>: hand-knotted, hand-tufted and flatweave, from the collection or your artwork, made to size',
+  '<b><a href="../../wall-panels/">Wall panels</a></b>: hand embroidery, hide and leather, stone and shell inlay, and relief',
+  '<b><a href="../../headboards/">Headboards</a></b>: embroidered, or wrapped in leather or hide',
+  '<b><a href="../../embroidery/fabrics/">Embroidered fabric</a></b> by the metre, for upholstery and curtains',
+  '<b><a href="../../inlay/">Inlay furniture</a></b>: mother-of-pearl and bone tables, consoles and chests',
+  '<b><a href="../../stone/">Stone</a></b>: inlaid table tops, panels and joinery'
+]))}
+${sec('Working together', 'Hours apart,', 'not days.', `<div class="prose">
+    <p>New Delhi (IST, UTC+5:30) is four and a half hours ahead of Central European Time in winter and three and a half hours ahead in summer, so a European morning overlaps with our afternoon. Briefs, drawings and approvals move by email, and for a quick question you can also <a href="https://wa.me/919828030095" target="_blank" rel="noopener">WhatsApp the studio</a>. Samples and strike-offs are approved in the hand before production. For French-speaking studios: <a href="../../fr/">ARTILIER en français</a>.</p>
+  </div>`, { dark:true })}
+${sec('Terms', 'Quoted', 'per project.', `<div class="prose">
+    <p>Prices are quoted in EUR or USD, usually ex-works; FOB or DDP can be quoted separately on request. Duties and import requirements depend on the project’s importer of record and are confirmed for each project. Orders are contracted, invoiced and exported by Art Avenue Pvt. Ltd., New Delhi. Installation is carried out by the project’s appointed contractor.</p>
+  </div>`)}
+${sec('Questions', 'From European', 'practices.', qa([
+  ['Do you quote in euros?', 'Yes. Prices are quoted in EUR or USD, usually ex-works; FOB or DDP can be quoted separately on request.'],
+  ['Is there a minimum order?', 'No fixed minimum order quantity. A single rug, panel or piece is welcome.'],
+  ['Can we approve samples before production?', 'Yes. Rugs are proved in a strike-off; embroidery has a strike-off where one is required; leather, stone, inlay and wall works have a sample. Each is approved before production.'],
+  ['What are the lead times?', 'Rugs usually take 6–12 weeks from strike-off approval. Embroidered wall panels and headboards typically take 3–4 months, embroidered fabric 6–8 weeks, leather 2–4 months, stone and inlay furniture 6–8 weeks after sample approval, and wall works 4–12 weeks from sample approval.']
+]), { dark:true })}
+${ctaBlock('../../', 'contact/', 'Start a European project', [...marketLinks('europe'), ['fr/','Français'], ['wall-panels/','Wall panels'], ['headboards/','Headboards']])}`
+});
+
 /* ── write ─────────────────────────────────────────────────────────── */
 /* /contact/: no sticky "Start a project" bar — it linked to the page itself
    and covered the form on phones (SEO audit, 27 Nov 2026). */
 const contactPage = contact.replace(/<a class="mcta" id="mcta"[^>]*>[\s\S]*?<\/a>\n?/, '');
-const built = { 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality,
+const built = { 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality, 'wall-panels/index.html':wallPanels, 'headboards/index.html':headboards, 'trade/europe/index.html':europe,
   'trade/uae/index.html':uae, 'trade/saudi-arabia/index.html':ksa, 'trade/uk/index.html':uk, 'trade/us/index.html':us, 'fr/index.html':fr, 'embroidery/uae/index.html':embUae, 'embroidery/saudi-arabia/index.html':embKsa, 'embroidery/uk/index.html':embUk, 'embroidery/us/index.html':embUs, 'fr/broderie/index.html':embFr, [G + 'index.html']:guide, '404.html':notFound, 'guides/index.html':guidesHub, [SG + 'index.html']:sampling };
 for (const p of projectsData) built[`projects/${p.slug}/index.html`] = projectPage(p);
 for (const [f, html] of Object.entries(built)) write(f, html);
@@ -1203,7 +1367,7 @@ console.log('synced shell: collaborations, rugs page, designs page, leather, sto
 const urls = [
   ['', '1.0'], ['collection/', '0.9'], ['collection/designs/', '0.9'], ...CATS.map(c => [`collection/${c.slug}/`, '0.8']),
   ['bespoke/', '0.9'], ['hospitality/', '0.9'], ['trade/', '0.8'], ['collaborations/', '0.8'], ['contact/', '0.8'], ['about/', '0.7'],
-  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['fr/', '0.8'],
+  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'],
   ['materials/', '0.7'], ['process/', '0.7'], ['craft/', '0.7'], ['embroidery/', '0.9'], ['leather/', '0.8'], ['stone/', '0.8'], ['inlay/', '0.8'], ['wall-works/', '0.8'], ['embroidery/headboards/', '0.8'], ['embroidery/fabrics/', '0.8'], ['embroidery/uae/', '0.8'], ['embroidery/saudi-arabia/', '0.8'], ['embroidery/uk/', '0.8'], ['embroidery/us/', '0.8'], ['fr/broderie/', '0.8'], ['guides/', '0.6'], ['guides/strike-offs-and-sampling/', '0.7'], ...GUIDES.map(([slug]) => [`guides/${slug}/`, '0.7']),
   ...(indexProjects ? [['projects/', '0.8']] : []), ...projectsData.map(p => [`projects/${p.slug}/`, '0.7']),
   ...indexable.slice().sort(by).map(d => [`collection/${d.slug}/`, '0.6'])
