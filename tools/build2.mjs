@@ -529,7 +529,16 @@ const headboards = page({
     <li><b>Specification requirements</b> — any documentation or testing the project needs</li>
   </ul></div>
 </section>
-${relatedBlock([['embroidery/','Embroidered wall panels'],['embroidery/fabrics/','Embroidered fabric by the metre'],['hospitality/','Hospitality']], { u:U2, href:'contact/?type=headboard', label:'Send a headboard brief' })}`
+<section class="sec gal-sec"><div class="gal">${['e6','e8','e3','e2'].map(id => `<figure class="q">${slotImg(id, 'Embroidery on the frame', U2, false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div></section>
+${qaBlock([
+  ['Do you make custom embroidered headboards for hotels?', 'Yes. Embroidered headboards are made to the designer’s drawing and the hotel’s room schedule. Each room type is resolved once, with the strike-off where one is part of the project, and the repeat headboards for that room type are made to that approval.'],
+  ['Can you supply only the embroidered panel for our upholsterer?', 'Yes. We supply the embroidered headboard panel and your upholsterer builds the finished headboard. This suits projects where the frame and foam are already specified by your joinery or upholstery partner.'],
+  ['How long do embroidered headboards take?', 'Production typically takes 3–4 months, depending on the design and specification; complex projects may take up to 6 months. Where a strike-off is part of the project, it typically takes 2–3 weeks once the design is approved.'],
+  ['Which embroidery techniques suit a headboard?', 'Zardozi, zari, aari, raffia, hand embroidery and appliqué, often combined on one ground. We recommend the technique once we have seen the design, the scale and how the headboard will be used.'],
+  ['Is there a minimum order?', 'No fixed minimum order quantity. One headboard or a full room schedule; each project is assessed on its design, technical requirements and production specification.'],
+  ['Can the headboards match wall panels and rugs in the same room?', 'Yes. Embroidered headboards, <a href="'+U2+'wall-panels/">wall panels</a> and rugs are developed in the same New Delhi studio, so colour and motif can carry across the room. See <a href="'+U2+'headboards/">all headboards</a>, including leather and hide.']
+], 'Questions', 'Embroidered headboards,<br>', 'answered.')}
+${relatedBlock([['headboards/','All headboards'],['embroidery/','Embroidered wall panels'],['embroidery/fabrics/','Embroidered fabric by the metre'],['hospitality/','Hospitality']], { u:U2, href:'contact/?type=headboard', label:'Send a headboard brief' })}`
 });
 
 /* ── /embroidery/fabrics/ — Brief C ────────────────────────────────── */

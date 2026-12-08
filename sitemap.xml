@@ -155,7 +155,10 @@
   <url><loc>https://artilier.co/contact/</loc></url>
   <url><loc>https://artilier.co/about/</loc></url>
   <url><loc>https://artilier.co/trade/uae/</loc></url>
-  <url><loc>https://artilier.co/trade/saudi-arabia/</loc></url>
+  <url><loc>https://artilier.co/trade/saudi-arabia/</loc>
+    <image:image><image:loc>https://artilier.co/assets/media/w13.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/w8.webp?v=2</image:loc></image:image>
+  </url>
   <url><loc>https://artilier.co/trade/uk/</loc></url>
   <url><loc>https://artilier.co/trade/us/</loc></url>
   <url><loc>https://artilier.co/trade/europe/</loc></url>
@@ -251,7 +254,9 @@
     <image:image><image:loc>https://artilier.co/assets/media/ww15.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ww8.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/embroidery/headboards/</loc></url>
+  <url><loc>https://artilier.co/embroidery/headboards/</loc>
+    <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
+  </url>
   <url><loc>https://artilier.co/embroidery/fabrics/</loc></url>
   <url><loc>https://artilier.co/embroidery/uae/</loc>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
