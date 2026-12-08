@@ -1,4 +1,48 @@
+# ARTILIER robots.txt
+# Search engines, AI search and AI assistants may crawl the whole site.
+# Training is allowed for the four crawlers named below so that future AI
+# models know the brand; other training and bulk-data crawlers are refused.
+
+# AI training crawlers allowed (decision 8 Dec 2026)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+
+# Other training and bulk-data crawlers refused
+User-agent: Amazonbot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: Diffbot
+User-agent: omgili
+User-agent: anthropic-ai
+User-agent: Claude-Web
+User-agent: cohere-ai
+User-agent: MistralAI-Training
+User-agent: meta-externalagent
+User-agent: GoogleOther
+User-agent: Google-CloudVertexBot
+User-agent: Baiduspider
+User-agent: PetalBot
+User-agent: AwarioSmartBot
+User-agent: AwarioRssBot
+User-agent: QualifiedBot
+User-agent: Cotoyogi
+User-agent: ICC-Crawler
+User-agent: atlassian-bot
+User-agent: FishBot
+User-agent: BorderxBot
+User-agent: NavuBot
+User-agent: WARDBot
+User-agent: magpie-crawler
+User-agent: KimiBot
+User-agent: CitibotSiteCrawler
+Disallow: /
+
+# Everyone else, including search engines, AI search and AI assistants
 User-agent: *
+Content-Signal: search=yes, ai-input=yes
 Allow: /
 
 Sitemap: https://artilier.co/sitemap.xml
