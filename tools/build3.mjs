@@ -1250,7 +1250,7 @@ for (const f of ['index.html', 'collection/design.html']) {
   const g = { '@context':'https://schema.org','@graph':[ORG, WEBSITE,
     { '@type':'WebPage','@id':`${url}#webpage`,'url':url,'name':'Bespoke Rugs, Embroidery, Leather & Inlay | ARTILIER',
       'isPartOf':{'@id':`${HOST}/#website`},'about':{'@id':`${HOST}/#organization`},'inLanguage':'en',
-      'primaryImageOfPage':{ '@type':'ImageObject','url':`${HOST}/assets/media/hero-main-poster.webp` } } ] };
+      'primaryImageOfPage':{ '@type':'ImageObject','url':`${HOST}/assets/media/e7-poster.webp` } } ] };
   s = s.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(g)}</script>`);
   wr('index.html', s);
   console.log('synced homepage footer and schema');
