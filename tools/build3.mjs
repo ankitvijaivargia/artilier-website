@@ -583,6 +583,7 @@ ${sec('Project types', 'Residences,', 'hospitality, destinations.', list([
   '<b>Hospitality</b> — hotels and resorts, including destination projects such as AlUla, usually briefed as a schedule of rug types across many rooms. See <a href="'+UP2+'hospitality/">hospitality</a>',
   '<b>Rugs from your own artwork</b> — a pattern, painting or CAD file developed into a finished rug. See <a href="'+UP2+'bespoke/">bespoke development</a>'
 ]))}
+<section class="sec gal-sec"><div class="gal">${[['w3','Knotting row by row'],['w13','A rug on the loom'],['w20','Tufting a design'],['w8','Finishing a large rug']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, UP2, false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div></section>
 ${sec('Planning', 'Long programmes,', 'early schedules.', `<div class="prose">
     <p>Larger Saudi projects often run on long programmes with several rug types per building. Send the full rug schedule as early as you can: sampling can then be planned against the programme — including any mock-up room — and each rug type approved in the hand before production begins.</p>
     ${gulfTermsPara}
