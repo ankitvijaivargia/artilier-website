@@ -1248,7 +1248,7 @@ for (const f of ['index.html', 'collection/design.html']) {
   s = s.replace(/<footer>[\s\S]*?<\/footer>/, foot.slice(foot.indexOf('<footer>'), foot.indexOf('</footer>') + 9));
   const url = `${HOST}/`;
   const g = { '@context':'https://schema.org','@graph':[ORG, WEBSITE,
-    { '@type':'WebPage','@id':`${url}#webpage`,'url':url,'name':'Bespoke Rugs & Embroidery for Interior Designers | ARTILIER',
+    { '@type':'WebPage','@id':`${url}#webpage`,'url':url,'name':'Bespoke Rugs, Embroidery, Leather & Inlay | ARTILIER',
       'isPartOf':{'@id':`${HOST}/#website`},'about':{'@id':`${HOST}/#organization`},'inLanguage':'en',
       'primaryImageOfPage':{ '@type':'ImageObject','url':`${HOST}/assets/media/hero-main-poster.webp` } } ] };
   s = s.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(g)}</script>`);
