@@ -140,7 +140,7 @@ const crumb = items => `
     ? `<span aria-current="page">${esc(it.name)}</span>`
     : `<a href="${it.href}">${esc(it.name)}</a><span aria-hidden="true">/</span>`).join('')}</div>`;
 
-const FOOT_FR = {'Collection': 'Collection', 'Europe': 'Europe', 'Samples and specification': 'Échantillons et spécifications',
+const FOOT_FR = {'Collection': 'Collection', 'Europe': 'Europe', 'India': 'Inde', 'Samples and specification': 'Échantillons et spécifications',
   'Wall works': 'Œuvres murales',
   'Hand-knotted rugs': 'Tapis noués main',
   'Hand-tufted rugs': 'Tapis tuftés main',
@@ -261,6 +261,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="${up}trade/uk/">${T('United Kingdom')}</a></li>
       <li><a href="${up}trade/us/">${T('United States')}</a></li>
       <li><a href="${up}trade/europe/">${T('Europe')}</a></li>
+      <li><a href="${up}trade/india/">${T('India')}</a></li>
       <li><a href="${up}fr/" hreflang="fr" lang="fr">Français</a></li>
     </ul></div>
     <div class="f-col"><h5 aria-level="3">${T('Contact')}</h5><ul>

@@ -1160,7 +1160,7 @@ ${sec('At a glance', 'Six ways', 'to dress a wall.', `<div class="cols2">
   </div>`)}
 ${sec('In the making', 'Panels', 'on the bench.', `<div class="gal">${[['e8','Embroidered wall panel'],['e10','Embroidered wall panel'],['l1','Hide wall panel'],['l2','Hide wall panel']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, '../', false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div>`, { dark:true })}
 ${sec('Also made to commission', 'Surfaces', 'and cladding.', `<div class="prose">
-    <p>The studio also makes mother-of-pearl cladding, metal cladding, straw and bamboo marquetry, stone mosaic, carved stone and wood, selenite, parchment and papier-mâché surfaces. These are developed to the drawing in the same way; sampling, sizes and lead time are confirmed for each project once the specification has been reviewed.</p>
+    <p>The studio also makes mother-of-pearl cladding, metal cladding, straw and bamboo marquetry, stone mosaic, carved stone and wood, selenite, parchment and papier-mâché surfaces. These are developed to the drawing in the same way. Production typically takes 6–8 weeks and can run longer, depending on the project; sampling and sizes are confirmed once the specification has been reviewed.</p>
   </div>`)}
 ${sec('Hotels, villas, restaurants', 'One wall,', 'or every room.', list([
   '<b>Hotel guest rooms and suites</b>: a panel behind the bed repeated by room type, resolved once in sample and made to that approval. See <a href="../headboards/">headboards</a> and <a href="../hospitality/">hospitality</a>',
@@ -1327,7 +1327,7 @@ const samples = shell({
   body:`
 ${sec('Samples', 'See it', 'in the hand.', `<div class="cols2">
     <div class="prose">
-      <p>Tell us the project and what you want to see. We confirm which samples we can send for it, and when, before anything is dispatched.</p>
+      <p>Tell us the project and what you want to see. We confirm which samples we can send for it, the sample fee and the timing before anything is dispatched. Samples are charged, and the quoted fee includes courier.</p>
       <p>A sample of your own design is a separate step: a strike-off for rugs and, where one is required, for embroidery, or a sample for leather, stone, inlay and wall works. It is made for your approval before production. How each is made and judged is set out in <a href="../guides/strike-offs-and-sampling/">strike-offs and sampling</a>.</p>
     </div>
     <div>${sampleForm}</div>
@@ -1342,6 +1342,7 @@ ${sec('Specification', 'The details', 'your spec needs.', `<div class="cols2">
   </div>`)}
 ${sec('Questions', 'Before you', 'ask.', qa([
   ['Is there a minimum order?', 'No fixed minimum order quantity. A single piece is welcome; each project is assessed on its design, technical requirements and production specification.'],
+  ['Are samples free?', 'No. Samples are charged, and the quoted sample fee includes courier. We confirm the fee for your project before anything is made or sent.'],
   ['Who are samples for?', 'Interior designers, architects and procurement teams working on a project. ARTILIER is trade only and does not sell to the public.'],
   ['Can you match a colour or a reference?', 'Yes. Send the reference with the request. Colour is matched during development and shown on the strike-off or sample for approval before production.'],
   ['Who contracts and invoices?', 'Art Avenue Pvt. Ltd., New Delhi. ARTILIER is its trade studio; orders are contracted, invoiced and exported through that company.']
@@ -1349,11 +1350,42 @@ ${sec('Questions', 'Before you', 'ask.', qa([
 ${ctaBlock('../', 'contact/', 'Send a full project brief', [['wall-panels/','Wall panels'],['headboards/','Headboards'],['hospitality/','Hospitality'],['trade/','Trade terms'],['guides/','Briefing guides']])}`
 });
 
+
+const india = shell({
+  path:'trade/india/', up:'../../', crumbName:'India',
+  title:'Bespoke Rugs, Embroidery & Wall Panels in India | ARTILIER',
+  desc:'Bespoke rugs, hand embroidery, leather, stone inlay and inlay furniture for architects and designers in India. Quoted in INR with GST invoice. Trade only.',
+  lb:'Trade · India', h1:'From the New Delhi studio,<br>', h1it:'for projects in India.',
+  lead:`<p class="bd">For architects, interior designers and hospitality teams working in India: rugs, hand embroidery, hide and leather, stone and shell inlay, inlay furniture and wall works, developed from your drawing in our New Delhi studio and approved in sample before production. Quoted in INR, with a GST invoice, and delivered within India.</p>
+    <div class="wp-meta"><span><b>Quoted in INR</b></span><span>GST invoice</span><span>No fixed minimum</span></div>`,
+  nodes:[ { ...service('trade/india/', 'Bespoke interior craft for design practices in India', 'Bespoke rugs, embroidery, leather, stone and inlay furniture for design practices',
+    'Custom rugs, hand-embroidered wall panels and headboards, hide and leather panels, stone and shell inlay, mother-of-pearl and bone inlay furniture and wall works for architects and interior designers in India, developed and sampled in New Delhi.',
+    'Architects, interior designers, hospitality designers and design practices'), 'areaServed':[country('India','IN')] } ],
+  body:`
+${sec('What we make', 'Every surface', 'in the room.', list([
+  '<b><a href="../../collection/">Rugs</a></b>: hand-knotted, hand-tufted and flatweave, from the collection or your artwork, made to size',
+  '<b><a href="../../wall-panels/">Wall panels</a></b>: hand embroidery, hide and leather, stone and shell inlay, and relief',
+  '<b><a href="../../headboards/">Headboards</a></b>: embroidered, or wrapped in leather or hide',
+  '<b><a href="../../inlay/">Inlay furniture</a></b>: mother-of-pearl and bone tables, consoles and chests',
+  '<b><a href="../../stone/">Stone</a></b>: inlaid table tops, panels and joinery'
+]))}
+${sec('Terms', 'Quoted', 'per project.', `<div class="prose">
+    <p>Prices are quoted in INR, and orders are invoiced with GST by Art Avenue Pvt. Ltd., New Delhi. Delivery within India is arranged as agreed in the quote. Installation is carried out by the project’s appointed contractor. Samples are charged, and the quoted sample fee includes courier.</p>
+  </div>`, { dark:true })}
+${sec('Questions', 'From practices', 'in India.', qa([
+  ['Do you quote in rupees and issue a GST invoice?', 'Yes. Projects in India are quoted in INR and invoiced with GST by Art Avenue Pvt. Ltd., New Delhi.'],
+  ['Do you deliver within India?', 'Yes. Delivery within India is arranged as agreed in the quote.'],
+  ['Is there a minimum order?', 'No fixed minimum order quantity. A single piece is welcome.'],
+  ['Do you sell to homeowners?', 'No. ARTILIER works trade only, with architects, interior designers and hospitality teams.']
+]))}
+${ctaBlock('../../', 'contact/', 'Start a project in India', [['samples/','Samples and specification'], ['wall-panels/','Wall panels'], ['headboards/','Headboards'], ['trade/','Trade terms']])}`
+});
+
 /* ── write ─────────────────────────────────────────────────────────── */
 /* /contact/: no sticky "Start a project" bar — it linked to the page itself
    and covered the form on phones (SEO audit, 27 Nov 2026). */
 const contactPage = contact.replace(/<a class="mcta" id="mcta"[^>]*>[\s\S]*?<\/a>\n?/, '');
-const built = { 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality, 'wall-panels/index.html':wallPanels, 'headboards/index.html':headboards, 'trade/europe/index.html':europe, 'samples/index.html':samples,
+const built = { 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality, 'wall-panels/index.html':wallPanels, 'headboards/index.html':headboards, 'trade/europe/index.html':europe, 'samples/index.html':samples, 'trade/india/index.html':india,
   'trade/uae/index.html':uae, 'trade/saudi-arabia/index.html':ksa, 'trade/uk/index.html':uk, 'trade/us/index.html':us, 'fr/index.html':fr, 'embroidery/uae/index.html':embUae, 'embroidery/saudi-arabia/index.html':embKsa, 'embroidery/uk/index.html':embUk, 'embroidery/us/index.html':embUs, 'fr/broderie/index.html':embFr, [G + 'index.html']:guide, '404.html':notFound, 'guides/index.html':guidesHub, [SG + 'index.html']:sampling };
 for (const p of projectsData) built[`projects/${p.slug}/index.html`] = projectPage(p);
 for (const [f, html] of Object.entries(built)) write(f, html);
@@ -1453,7 +1485,7 @@ console.log('synced shell: collaborations, rugs page, designs page, leather, sto
 const urls = [
   ['', '1.0'], ['collection/', '0.9'], ['collection/designs/', '0.9'], ...CATS.map(c => [`collection/${c.slug}/`, '0.8']),
   ['bespoke/', '0.9'], ['hospitality/', '0.9'], ['trade/', '0.8'], ['collaborations/', '0.8'], ['contact/', '0.8'], ['about/', '0.7'],
-  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['samples/', '0.7'],
+  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['samples/', '0.7'], ['trade/india/', '0.5'],
   ['materials/', '0.7'], ['process/', '0.7'], ['craft/', '0.7'], ['embroidery/', '0.9'], ['leather/', '0.8'], ['stone/', '0.8'], ['inlay/', '0.8'], ['wall-works/', '0.8'], ['embroidery/headboards/', '0.8'], ['embroidery/fabrics/', '0.8'], ['embroidery/uae/', '0.8'], ['embroidery/saudi-arabia/', '0.8'], ['embroidery/uk/', '0.8'], ['embroidery/us/', '0.8'], ['fr/broderie/', '0.8'], ['guides/', '0.6'], ['guides/strike-offs-and-sampling/', '0.7'], ...GUIDES.map(([slug]) => [`guides/${slug}/`, '0.7']),
   ...(indexProjects ? [['projects/', '0.8']] : []), ...projectsData.map(p => [`projects/${p.slug}/`, '0.7']),
   ...indexable.slice().sort(by).map(d => [`collection/${d.slug}/`, '0.6'])
