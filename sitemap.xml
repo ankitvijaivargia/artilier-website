@@ -158,7 +158,17 @@
   <url><loc>https://artilier.co/trade/saudi-arabia/</loc></url>
   <url><loc>https://artilier.co/trade/uk/</loc></url>
   <url><loc>https://artilier.co/trade/us/</loc></url>
+  <url><loc>https://artilier.co/trade/europe/</loc></url>
   <url><loc>https://artilier.co/fr/</loc></url>
+  <url><loc>https://artilier.co/wall-panels/</loc>
+    <image:image><image:loc>https://artilier.co/assets/media/e10.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/l1.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/l2.webp?v=1</image:loc></image:image>
+  </url>
+  <url><loc>https://artilier.co/headboards/</loc>
+    <image:image><image:loc>https://artilier.co/assets/media/l6.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/l3.webp?v=1</image:loc></image:image>
+  </url>
   <url><loc>https://artilier.co/materials/</loc></url>
   <url><loc>https://artilier.co/process/</loc></url>
   <url><loc>https://artilier.co/craft/</loc>
