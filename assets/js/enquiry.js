@@ -44,7 +44,7 @@
     box.innerHTML =
       '<span class="lb">Enquiry received</span>' +
       '<h2>Thank you — <span class="it">we have your brief.</span></h2>' +
-      '<p>We read every enquiry ourselves and reply individually, usually within a few working days. The reply covers our thoughts on construction and material, any questions we need answered, and where there is enough information, an initial cost range.</p>' +
+      '<p>We read every enquiry ourselves and reply individually. Where you have sent drawings and sizes, a written make-ability review follows within five working days: technique and material, the questions we need answered, what we would sample first and, where there is enough information, an indicative range.</p>' +
       '<span class="lb">While you wait</span>' +
       '<ul>' + (guide ? link('/guides/' + guide[0] + '/', guide[1]) : '') +
         link('/process/', 'Our process') + link('/collection/designs/', 'Browse all designs') +
@@ -130,7 +130,7 @@
         if (!r.ok) throw new Error('http_' + r.status);
         form.reset(); sentAt = Date.now();
         status.classList.add('ok');
-        status.textContent = 'Received. We read every enquiry ourselves and reply individually — usually within a few working days.';
+        status.textContent = 'Received. We read every enquiry ourselves and reply individually; a make-ability review follows within five working days of receiving drawings and sizes.';
         if (form.hasAttribute('data-confirm')) showConfirmation(form, String(sector));
         if (window.artilierTrack) window.artilierTrack('generate_lead', evt({ enquiry_type: String(sector) }), 'lead|' + Date.now());
       } catch (err) {
@@ -174,6 +174,11 @@
           if (need) [...need.options].forEach(o => { if (PRODUCT[type].test(o.text)) need.value = o.value || o.text; });
           const cons = form.querySelector('select[name=construction]');
           if (cons) [...cons.options].forEach(o => { if (/^Hand embroidery$/i.test(o.text)) cons.value = o.value || o.text; });
+        }
+        if (type === 'review') {
+          hidden('cta_type', type);
+          const need = form.querySelector('select[name=enquiry]');
+          if (need) [...need.options].forEach(o => { if (/^Make-ability review/i.test(o.text)) need.value = o.value || o.text; });
         }
         if (type === 'stone') {
           hidden('cta_type', type);
