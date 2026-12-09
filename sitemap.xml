@@ -2,22 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://artilier.co/</loc>
     <image:image><image:loc>https://artilier.co/assets/media/hero-leather.webp?v=1</image:loc></image:image>
-    <image:image><image:loc>https://artilier.co/assets/media/st6.webp?v=1</image:loc></image:image>
-    <image:image><image:loc>https://artilier.co/assets/media/ww11.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/pj-germany-6.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/pj-germany-2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/hero-inlay.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/wd1.webp?v=2</image:loc></image:image>
-    <image:image><image:loc>https://artilier.co/assets/media/ck2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/e9.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/ck2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l2.webp?v=1</image:loc></image:image>
-    <image:image><image:loc>https://artilier.co/assets/media/st2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/in12.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/st2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ww20.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/fo1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/fo2.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cn1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cn2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cn3.webp?v=2</image:loc></image:image>
-    <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l1.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l3.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l5.webp?v=1</image:loc></image:image>
@@ -178,6 +178,13 @@
   </url>
   <url><loc>https://artilier.co/samples/</loc></url>
   <url><loc>https://artilier.co/trade/india/</loc></url>
+  <url><loc>https://artilier.co/development/</loc>
+    <image:image><image:loc>https://artilier.co/assets/media/pj-germany-6.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/pj-germany-4.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/pj-germany-3.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/pj-germany-8.webp?v=1</image:loc></image:image>
+  </url>
+  <url><loc>https://artilier.co/quality/</loc></url>
   <url><loc>https://artilier.co/materials/</loc></url>
   <url><loc>https://artilier.co/process/</loc></url>
   <url><loc>https://artilier.co/craft/</loc>

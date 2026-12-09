@@ -187,7 +187,7 @@ const trade = page({
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Working internationally</span><h2 class="d2">Briefed from<br>anywhere, made in <span class="it">Delhi.</span></h2></div>
-  <p class="bd">We work with trade clients in Europe, the Gulf and the United States. Market notes cover time zones, terminology and what to include in a brief: <a href="${up}trade/uae/">UAE</a> · <a href="${up}trade/saudi-arabia/">Saudi Arabia</a> · <a href="${up}trade/uk/">United Kingdom</a> · <a href="${up}trade/us/">United States</a> · <a href="${up}fr/" hreflang="fr" lang="fr">en français</a>.</p></div>
+  <p class="bd">We work with design studios internationally; recent enquiries have come from the UK, the Gulf and Europe. Market notes cover time zones, terminology and what to include in a brief: <a href="${up}trade/uae/">UAE</a> · <a href="${up}trade/saudi-arabia/">Saudi Arabia</a> · <a href="${up}trade/uk/">United Kingdom</a> · <a href="${up}trade/us/">United States</a> · <a href="${up}fr/" hreflang="fr" lang="fr">en français</a>.</p></div>
 </section>
 ${relatedBlock([['bespoke/','Bespoke development'],['hospitality/','Hospitality & contract'],['process/','The process'],['materials/','Materials'],['collection/designs/','The collection']])}`
 });
@@ -228,22 +228,24 @@ ${relatedBlock([['collection/hand-knotted/','Hand-knotted designs'],['collection
 /* Six stages for every discipline. Step and lead-time wording restates the
    homepage process section (#process) so the two cannot drift apart. */
 const PROC = [
-  ['01','Understand','Artwork, dimensions, colour scheme and application. We read it properly, then come back with our thoughts, our questions and what still needs resolving.'],
-  ['02','Develop','Construction or technique, materials, colour and scale worked through with the workshop suited to the piece. Where there is enough information, an initial cost range follows.'],
-  ['03','Sample','Material samples, colour trials and a strike-off or sample — approved in the hand before full production begins.'],
-  ['04','Make','Weaving, embroidery, cutting or inlay to your dimensions, in the workshop suited to the work. Progress photography at agreed points.'],
-  ['05','Check','Quality control against the specification and approved sample — dimensions, colour, construction and finishing, reviewed in Delhi.'],
-  ['06','Deliver','Rolling, crating, export documentation and freight coordinated through our logistics partners. Installation is carried out by your appointed contractor; we remain available to answer questions until the piece is in place.']
+  ['01','Drawings','You send the drawing, artwork or reference with sizes. A mutual NDA first, if you ask for one.'],
+  ['02','Make-ability review','Free, within five working days: whether it can be made by hand, the technique and materials we recommend, the risks, what we would sample first and, where there is enough information, an indicative range.'],
+  ['03','Strike-off','A paid strike-off or development sample in the real technique and materials, typically 2–3 weeks. The fee includes courier and is credited against the order.'],
+  ['04','Approval','You approve the sample in the hand and sign a short approval form, with any changes listed.'],
+  ['05','Reference sample','The approved sample is kept in two matching pieces, one with you and one in our studio. Production is judged against it and the signed specification.'],
+  ['06','Pilot','One piece or one room’s set, made to the approved sample before a full schedule.'],
+  ['07','Production','Made in the workshop suited to the work, with first-article approval on repeat orders, weekly progress photographs and checks in New Delhi.'],
+  ['08','Inspection and dispatch','Final inspection, with an independent inspection at your option; export documents and freight through Art Avenue Pvt. Ltd. Installation is by your appointed contractor.']
 ];
 const process = page({
   slug:'process', lb:'Process',
-  title:'How we make: six stages from brief to delivery | ARTILIER',
-  desc:'Six stages from drawing to delivery — understand, develop, sample, make, check, deliver — for rugs, embroidery, leather, stone, inlay and wall works.',
+  title:'Our Process: Drawing, Strike-Off, Production | ARTILIER',
+  desc:'Eight steps from drawing to dispatch: a free make-ability review in five working days, a paid strike-off, a reference sample, a pilot, production, inspection.',
   h1:'From drawing<br>to ', h1it:'delivery.',
-  lead:`<p class="bd">Six stages, adapted to the piece. Some commissions move quickly; others need more development. We keep the process transparent, with approvals and progress updates at the stages that matter.</p>
-    <div class="wp-meta"><span><b>Six stages</b></span><span>Approvals throughout</span><span>Reviewed in Delhi</span></div>`,
+  lead:`<p class="bd">Eight steps, each one a small decision for you. The first is free; the second is a paid sample credited against the order; nothing is made in quantity until you have approved a sample in the hand and a pilot has been made to it. See <a href="${up}development/">from drawing to strike-off</a> and <a href="${up}quality/">quality and sign-off</a>.</p>
+    <div class="wp-meta"><span><b>Eight steps</b></span><span>Free review first</span><span>Reviewed in New Delhi</span></div>`,
   service:{ name:'Commissioned development and production', serviceType:'Development, sampling, manufacture and export coordination of rugs, embroidery, leather, stone, inlay furniture and wall works',
-    description:'A six-stage process from artwork through development, sampling, manufacture, quality control and delivery, with approvals at each stage.' },
+    description:'An eight-step process: drawings, free make-ability review, paid strike-off, approval, reference sample, pilot, production with checks, inspection and dispatch.' },
   body:`
 <section class="sec">
   <div class="proc">
@@ -496,6 +498,7 @@ const headboards = page({
     <div class="prose"><h3>Complete headboards</h3><p>We make the upholstered headboard with the embroidery built in.</p></div>
     <div class="prose"><h3>Embroidered headboard panels for your upholsterer</h3><p>We supply the embroidered panel; your upholsterer builds the finished headboard. Useful when the frame, foam or fixing detail is already specified by your joinery or upholstery partner.</p></div>
   </div>
+  <p class="proc-note">For UK contract interiors we supply the embroidered panel to your upholsterer, who completes the headboard to the tested construction the project requires. We do not hold fire-test reports for complete headboards.</p>
 </section>
 <section class="sec dark">
   <div class="sec-hd"><div><span class="lb">Hotel room schedules</span><h2 class="d2">One room,<br>or every <span class="it">room.</span></h2></div>
