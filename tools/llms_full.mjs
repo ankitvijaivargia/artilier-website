@@ -11,7 +11,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const HOST = 'https://artilier.co';
 const PAGES = ['', 'about/', 'bespoke/', 'process/', 'trade/', 'hospitality/', 'collaborations/', 'collection/',
   'collection/hand-knotted/', 'collection/hand-tufted/', 'collection/flatweave/', 'materials/', 'craft/',
-  'wall-panels/', 'headboards/', 'embroidery/', 'embroidery/headboards/', 'embroidery/fabrics/', 'leather/', 'stone/', 'inlay/', 'wall-works/',
+  'wall-panels/', 'headboards/', 'headboards/uae-gulf/', 'embroidery/', 'embroidery/headboards/', 'embroidery/fabrics/', 'leather/', 'stone/', 'inlay/', 'wall-works/',
   'trade/uae/', 'trade/saudi-arabia/', 'trade/uk/', 'trade/us/', 'trade/europe/', 'guides/',
   'guides/briefing-a-bespoke-rug/', 'guides/strike-offs-and-sampling/', 'guides/briefing-an-embroidery-commission/', 'guides/briefing-a-leather-commission/',
   'guides/briefing-a-stone-commission/', 'guides/briefing-an-inlay-commission/', 'guides/briefing-a-wall-works-commission/',

@@ -172,6 +172,10 @@
     <image:image><image:loc>https://artilier.co/assets/media/l6.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l3.webp?v=1</image:loc></image:image>
   </url>
+  <url><loc>https://artilier.co/headboards/uae-gulf/</loc>
+    <image:image><image:loc>https://artilier.co/assets/media/l6.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/l3.webp?v=1</image:loc></image:image>
+  </url>
   <url><loc>https://artilier.co/samples/</loc></url>
   <url><loc>https://artilier.co/trade/india/</loc></url>
   <url><loc>https://artilier.co/materials/</loc></url>

@@ -28,6 +28,7 @@ const shell = ({ path, up, title, desc, lb, h1, h1it, lead, body, nodes = [], la
   const crumbs = [{ name:'ARTILIER', href:home(up), abs:`${HOST}/` }];
   if (path.startsWith('trade/') && path !== 'trade/') crumbs.push({ name:'Trade', href:`${up}trade/`, abs:`${HOST}/trade/` });
   if (path.startsWith('embroidery/') && path !== 'embroidery/') crumbs.push({ name:'Embroidery', href:`${up}embroidery/`, abs:`${HOST}/embroidery/` });
+  if (path.startsWith('headboards/') && path !== 'headboards/') crumbs.push({ name:'Headboards', href:`${up}headboards/`, abs:`${HOST}/headboards/` });
   if (path.startsWith('guides/') && path !== 'guides/') crumbs.push({ name:'Guides', href:`${up}guides/`, abs:`${HOST}/guides/` });
   if (path.startsWith('fr/') && path !== 'fr/') crumbs.push({ name:'Français', href:`${up}fr/`, abs:`${HOST}/fr/` });
   crumbs.push({ name:crumbName || lb, href:url, abs:url });
@@ -880,7 +881,7 @@ const embUae = embMarket({
   body:`
 ${sec('Where it is used', 'From the majlis', 'to the suite.', list([
   '<b>Majlis and reception rooms</b> — hand-embroidered wallcoverings made wall to wall, or wall panels and framed pieces sized to the wall',
-  '<b>Bedrooms and suites</b> — <a href="'+UP2+'embroidery/headboards/">embroidered headboard panels</a>, cushion fronts and drapery borders',
+  '<b>Bedrooms and suites</b> — <a href="'+UP2+'embroidery/headboards/">embroidered headboard panels</a>, cushion fronts and drapery borders. For hotels, see <a href="'+UP2+'headboards/uae-gulf/">headboards for Gulf hotel projects</a>',
   '<b>Furniture</b> — seat, back and side panels for upholstered pieces made by your joinery or upholstery workshop',
   '<b>Hospitality</b> — lobbies, suites and restaurants, usually briefed as a set of panels across several rooms. See <a href="'+UP2+'hospitality/">hospitality</a>',
   '<b>Galleries and collectors</b> — single works and series, through the galleries that represent them'
@@ -1115,9 +1116,12 @@ ${ctaBlock('../', 'contact/', 'Start a project', [['bespoke/','Bespoke developme
    with timing confirmed per project. No fire, acoustic or certification
    claims (claims.py R-07). */
 const facts = rows => `<div class="facts">${rows.map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('')}</div>`;
+/* Catalog items are commissions, not priced stock: typed Service, not Product,
+   so Google does not test them for Product snippets (offers / review /
+   aggregateRating), which a quote-only studio cannot honestly supply (9 Dec 2026). */
 const offerCatalog = (path, name, items) => ({
   '@type':'OfferCatalog','@id':`${HOST}/${path}#catalog`,'name':name,
-  'itemListElement':items.map(([n, d, url]) => ({ '@type':'Offer','itemOffered':{ '@type':'Product','name':n,'description':d,'url':`${HOST}/${url}`,'brand':{'@id':`${HOST}/#organization`},'manufacturer':{'@id':`${HOST}/#organization`} } }))
+  'itemListElement':items.map(([n, d, url]) => ({ '@type':'Offer','itemOffered':{ '@type':'Service','name':n,'description':d,'url':`${HOST}/${url}`,'provider':{'@id':`${HOST}/#organization`} } }))
 });
 const hubService = (path, name, type, desc, catalog) => ({ ...service(path, name, type, desc, 'Interior designers, architects, hospitality designers, FF&E and procurement teams'), 'hasOfferCatalog':{'@id':`${HOST}/${path}#catalog`} });
 
@@ -1216,7 +1220,7 @@ ${sec('Three routes', 'Choose how', 'it is specified.', `<div class="cols2">
 ${sec('In the making', 'Worked', 'by hand.', `<div class="gal">${[['e6','Embroidery on the frame'],['e8','Embroidered panel'],['l6','Layered leather trim'],['l3','Hide, top-stitched']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, '../', false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div>`, { dark:true })}
 ${sec('Hotel room schedules', 'Resolved once,', 'made to approval.', `<div class="prose">
     <p>Hotel headboards are specified against a room schedule. Quantities, room types and the production sequence are agreed against it at quotation. Each room type is resolved once, with the drawing, materials and the sample or strike-off, and the repeat headboards for that room type are made to that approval.</p>
-    <p>Where the scheme pairs headboards with <a href="../wall-panels/">wall panels</a>, rugs or <a href="../inlay/">inlay bedside tables</a> for the same rooms, they are developed together so colour and motif carry across. See <a href="../hospitality/">hospitality programmes</a>.</p>
+    <p>Where the scheme pairs headboards with <a href="../wall-panels/">wall panels</a>, rugs or <a href="../inlay/">inlay bedside tables</a> for the same rooms, they are developed together so colour and motif carry across. See <a href="../hospitality/">hospitality programmes</a>, and <a href="uae-gulf/">headboards for hotels in Dubai and the Gulf</a>.</p>
   </div>`)}
 ${sec('What to send', 'A useful', 'headboard brief.', list([
   '<b>Elevation or drawing</b> of the headboard, with dimensions',
@@ -1233,7 +1237,65 @@ ${sec('Questions', 'Before you', 'brief us.', qa([
   ['Is there a minimum order?', 'No fixed minimum order quantity. One headboard or a full room schedule; each project is assessed on its design, technical requirements and production specification.'],
   ['Can headboards be tested to a project’s requirements?', 'We do not hold product certifications. Project-specific testing and documentation can be discussed during specification and must be agreed before the order is accepted.']
 ]))}
-${ctaBlock('../', 'contact/?type=hospitality', 'Send a headboard brief', [['embroidery/headboards/','Embroidered headboards'],['leather/','Leather and hide'],['wall-panels/','Wall panels'],['hospitality/','Hospitality'],['guides/briefing-an-embroidery-commission/','Briefing embroidery']])}`
+${ctaBlock('../', 'contact/?type=hospitality', 'Send a headboard brief', [['embroidery/headboards/','Embroidered headboards'],['leather/','Leather and hide'],['headboards/uae-gulf/','UAE & Gulf hotels'],['wall-panels/','Wall panels'],['hospitality/','Hospitality'],['guides/briefing-an-embroidery-commission/','Briefing embroidery']])}`
+});
+
+/* ── /headboards/uae-gulf/ (9 Dec 2026) ──
+   For the buyer query "custom embroidered or leather headboards supplier for a
+   hotel project in Dubai": Perplexity named only Dubai-local workshops. Every
+   fact restates /headboards/, /trade/uae/, /embroidery/uae/ or the Saudi
+   import note. No certification, fire, delivery-date or installation claims. */
+const headboardsGulf = shell({
+  path:'headboards/uae-gulf/', up:'../../', crumbName:'UAE & Gulf',
+  title:'Custom Hotel Headboards for Dubai, UAE & the Gulf | ARTILIER',
+  desc:'Custom embroidered and leather or hide headboards for hotel projects in Dubai, Abu Dhabi, Riyadh and the Gulf, made to your room schedule. Trade only.',
+  lb:'Headboards · UAE & Gulf', h1:'Hotel headboards for<br>', h1it:'Dubai and the Gulf.',
+  lead:`<p class="bd">For hospitality designers, architects and FF&amp;E and procurement teams working on hotels in Dubai, Abu Dhabi, Riyadh, Jeddah, Doha and across the Gulf: custom headboards made to the designer’s drawing and the hotel’s room schedule, hand-embroidered or wrapped in leather or hair-on hide. Complete headboards, or the embroidered panel for your upholsterer. Each room type is resolved once in sample, and the repeat headboards are made to that approval in our New Delhi studio.</p>
+    <div class="wp-meta"><span><b>UAE &amp; Gulf hotel projects</b></span><span>Embroidery · leather · hide</span><span>No fixed minimum</span></div>`,
+  nodes:[ { ...service('headboards/uae-gulf/', 'Custom hotel headboards for UAE and Gulf projects', 'Custom headboard development and manufacture',
+    'Hand-embroidered and leather or hide headboards made to the designer’s drawing and a hotel’s room schedule, for hospitality projects in the UAE, Saudi Arabia and the wider Gulf, developed and sampled in New Delhi.',
+    'Hospitality designers, architects, FF&E and procurement teams'),
+    'areaServed':[country('United Arab Emirates','AE'), country('Saudi Arabia','SA'), country('Qatar','QA'), country('Kuwait','KW'), country('Bahrain','BH'), country('Oman','OM')] } ],
+  body:`
+${sec('Two materials', 'Embroidered,', 'or leather and hide.', `<div class="cols2">
+    <div class="prose">
+      <h3><a href="../../embroidery/headboards/">Embroidered headboards</a></h3>
+      ${facts([['Complete','We make the upholstered headboard with the embroidery built in'],['Panel only','We supply the embroidered panel; your upholsterer builds the headboard'],['Techniques','Zardozi, zari, aari, raffia, hand embroidery, appliqué'],['Timing','Typically 3–4 months; complex projects up to 6'],['Strike-off','Where part of the project: typically 2–3 weeks once the design is approved']])}
+    </div>
+    <div class="prose">
+      <h3><a href="../../leather/">Leather and hide headboards</a></h3>
+      ${facts([['Forms','Wrapped in leather or hair-on hide'],['Trims','Cut, layered and stitched leather'],['Leathers','Hair-on cowhide, smooth and metallic leathers'],['Timing','Typically 2–4 months; complex designs up to 6'],['Sample','Approved before production']])}
+    </div>
+  </div>`)}
+${sec('In the making', 'Worked', 'by hand.', `<div class="gal">${[['e6','Embroidery on the frame'],['e8','Embroidered panel'],['l6','Layered leather trim'],['l3','Hide, top-stitched']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, '../../', false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div>`, { dark:true })}
+${sec('Room schedules', 'Resolved once,', 'made to approval.', `<div class="prose">
+    <p>Gulf hotel projects are usually briefed as a schedule of room types: standard rooms, suites and the presidential or royal suite, each with its own headboard. Quantities, room types and the production sequence are agreed against the schedule at quotation. Each room type is resolved once, with the drawing, materials and the sample or strike-off, and the repeat headboards for that room type are made to that approval.</p>
+    <p>Metal-thread zardozi and zari read from across a suite and hold up close; aari, raffia and hand embroidery give matt, textured surfaces where metal would be too much. Where the scheme pairs headboards with <a href="../../wall-panels/">wall panels</a>, <a href="../../trade/uae/">rugs</a> or <a href="../../inlay/">inlay bedside tables</a> for the same rooms, they are developed together so colour and motif carry across.</p>
+  </div>`)}
+${sec('Working together', 'An hour and a half', 'apart.', `<div class="prose">
+    <p>New Delhi (IST, UTC+5:30) is one hour thirty minutes ahead of the UAE (GST, UTC+4), so most of a Dubai or Abu Dhabi working day overlaps with ours. Saudi Arabia (AST, UTC+3) is two hours thirty minutes behind New Delhi, and its working week runs Sunday to Thursday. Briefs, drawings and approvals move by email, and for a quick question you can also <a href="https://wa.me/919828030095" target="_blank" rel="noopener">WhatsApp the studio</a>. Samples and strike-offs are approved in the hand before production.</p>
+  </div>`, { dark:true })}
+${sec('Terms', 'Quoted', 'per project.', `<div class="prose">
+    <p>Prices are quoted in USD or EUR, usually ex-works; FOB or DDP can be quoted separately on request. Duties and import requirements depend on the project’s importer of record and are confirmed for each project. Orders are contracted, invoiced and exported by Art Avenue Pvt. Ltd., New Delhi. Installation is carried out by the project’s appointed contractor.</p>
+  </div>`)}
+${sec('What to send', 'A useful', 'Gulf headboard brief.', list([
+  '<b>Elevation or drawing</b> of each headboard, with dimensions',
+  '<b>Room schedule</b>: room types and quantities',
+  '<b>Route</b>: complete headboard, or embroidered panel for your upholsterer',
+  '<b>Material</b>: embroidery, leather or hide, or ask us to recommend one',
+  '<b>Specification requirements</b>: any documentation or testing the project needs',
+  '<b>Delivery</b>: emirate or country, the fit-out contractor, and the target date on site'
+]), { dark:true })}
+${sec('Questions', 'From Gulf', 'hotel projects.', qa([
+  ['Do you make custom headboards for hotels in Dubai and the Gulf?', 'Yes. Embroidered and leather or hide headboards are made to the designer’s drawing and the hotel’s room schedule, for projects in the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Each room type is approved in sample before the repeat headboards are made.'],
+  ['Can you supply only the embroidered panel to our upholsterer in Dubai?', 'Yes. We supply the embroidered panel and your upholsterer builds the finished headboard. This suits projects where the frame, foam or fixing detail is already specified by your joinery or upholstery partner.'],
+  ['How long do hotel headboards take?', 'Embroidered headboards typically take 3–4 months, and leather or hide headboards 2–4 months, depending on the design; complex projects may take up to 6 months. Where a strike-off is part of the project, it typically takes 2–3 weeks once the design is approved.'],
+  ['Is there a minimum order?', 'No fixed minimum order quantity. One headboard or a full room schedule; each project is assessed on its design, technical requirements and production specification.'],
+  ['Can headboards be tested to a project’s requirements?', 'We do not hold product certifications. Project-specific testing and documentation can be discussed during specification and must be agreed before the order is accepted.'],
+  saImport,
+  ['Who do we contract with?', 'Art Avenue Pvt. Ltd., New Delhi. ARTILIER is its trade studio; orders are contracted, invoiced and exported through that company.']
+]))}
+${ctaBlock('../../', 'contact/?type=hospitality', 'Send a headboard brief', [['headboards/','All headboards'],['embroidery/headboards/','Embroidered headboards'],['leather/','Leather and hide'],['embroidery/uae/','Embroidery for the UAE & Gulf'],['trade/uae/','Rugs for UAE projects'],['hospitality/','Hospitality']])}`
 });
 
 const europe = shell({
@@ -1386,7 +1448,7 @@ ${ctaBlock('../../', 'contact/', 'Start a project in India', [['samples/','Sampl
 /* /contact/: no sticky "Start a project" bar — it linked to the page itself
    and covered the form on phones (SEO audit, 27 Nov 2026). */
 const contactPage = contact.replace(/<a class="mcta" id="mcta"[^>]*>[\s\S]*?<\/a>\n?/, '');
-const built = { 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality, 'wall-panels/index.html':wallPanels, 'headboards/index.html':headboards, 'trade/europe/index.html':europe, 'samples/index.html':samples, 'trade/india/index.html':india,
+const built = { 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality, 'wall-panels/index.html':wallPanels, 'headboards/index.html':headboards, 'headboards/uae-gulf/index.html':headboardsGulf, 'trade/europe/index.html':europe, 'samples/index.html':samples, 'trade/india/index.html':india,
   'trade/uae/index.html':uae, 'trade/saudi-arabia/index.html':ksa, 'trade/uk/index.html':uk, 'trade/us/index.html':us, 'fr/index.html':fr, 'embroidery/uae/index.html':embUae, 'embroidery/saudi-arabia/index.html':embKsa, 'embroidery/uk/index.html':embUk, 'embroidery/us/index.html':embUs, 'fr/broderie/index.html':embFr, [G + 'index.html']:guide, '404.html':notFound, 'guides/index.html':guidesHub, [SG + 'index.html']:sampling };
 for (const p of projectsData) built[`projects/${p.slug}/index.html`] = projectPage(p);
 for (const [f, html] of Object.entries(built)) write(f, html);
@@ -1486,7 +1548,7 @@ console.log('synced shell: collaborations, rugs page, designs page, leather, sto
 const urls = [
   ['', '1.0'], ['collection/', '0.9'], ['collection/designs/', '0.9'], ...CATS.map(c => [`collection/${c.slug}/`, '0.8']),
   ['bespoke/', '0.9'], ['hospitality/', '0.9'], ['trade/', '0.8'], ['collaborations/', '0.8'], ['contact/', '0.8'], ['about/', '0.7'],
-  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['samples/', '0.7'], ['trade/india/', '0.5'],
+  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['headboards/uae-gulf/', '0.8'], ['samples/', '0.7'], ['trade/india/', '0.5'],
   ['materials/', '0.7'], ['process/', '0.7'], ['craft/', '0.7'], ['embroidery/', '0.9'], ['leather/', '0.8'], ['stone/', '0.8'], ['inlay/', '0.8'], ['wall-works/', '0.8'], ['embroidery/headboards/', '0.8'], ['embroidery/fabrics/', '0.8'], ['embroidery/uae/', '0.8'], ['embroidery/saudi-arabia/', '0.8'], ['embroidery/uk/', '0.8'], ['embroidery/us/', '0.8'], ['fr/broderie/', '0.8'], ['guides/', '0.6'], ['guides/strike-offs-and-sampling/', '0.7'], ...GUIDES.map(([slug]) => [`guides/${slug}/`, '0.7']),
   ...(indexProjects ? [['projects/', '0.8']] : []), ...projectsData.map(p => [`projects/${p.slug}/`, '0.7']),
   ...indexable.slice().sort(by).map(d => [`collection/${d.slug}/`, '0.6'])
