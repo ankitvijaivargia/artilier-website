@@ -223,7 +223,7 @@ ${sec('How the studio is built', 'ARTILIER is new.<br>The experience behind it',
     <div><b>Studio</b><span>New Delhi — development, sampling &amp; quality control</span></div>
     <div><b>Making</b><span>Established workshops across India, chosen for each craft</span></div>
     <div><b>Contracting</b><span>Art Avenue Pvt. Ltd., New Delhi: contracts, invoices, exports</span></div>
-    <div><b>International</b><span>Embroidered wall panels made for a hotel suite in Germany (2025), as manufacturer to a design practice; enquiries from studios in the UK, the Gulf and Europe</span></div>
+    <div><b>International</b><span>Embroidered wall panels made for a hotel suite in Germany (2025), as manufacturer to a design practice; enquiries from studios in the US, the UK, the Gulf and Europe</span></div>
   </div>`, { intro:'That combination is what closes the gap between a drawing and an embroidered wall, a headboard or a rug that can actually be made well — where artwork, technique, thread or yarn, colour, proportion, cost and finishing all have to come together.' })}
 ${sec('The people', 'Two perspectives.', 'One studio.', `<div class="cols2">
     <div class="prose"><h3>Ankit Vijaivargia</h3><p><b>Founder · Manufacturing &amp; Development.</b> Ankit brings over a decade of experience in custom manufacturing from New Delhi, with deep knowledge of materials, construction and production. He works on what a design will take to make — thread and yarn, stitch and construction, backing and mounting, sampling, costing and quality control — and stays on it from the first drawing to the finished piece.</p></div>
