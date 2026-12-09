@@ -461,7 +461,7 @@ ${sec('What to send', 'A useful', 'first brief.', list([
   '<b>Programme</b> — mock-up room date, target delivery date and project location'
 ]), { dark:true })}
 ${sec('Contracting', 'One supplier,', 'one point of contact.', `<div class="prose"><p>ARTILIER is the trade studio of Art Avenue Pvt. Ltd., our manufacturing company in New Delhi. Orders are contracted, invoiced and exported through that entity, with established export documentation, and you have one point of contact from brief to dispatch. Costing and lead times are given per project once construction, materials, sizes and sampling are understood.</p></div>`)}
-${ctaBlock('../', 'contact/?type=hospitality', 'Send a hospitality brief', [['wall-panels/','Wall panels'],['headboards/','Headboards'],['embroidery/headboards/','Embroidered headboards'],['embroidery/','Embroidered wall panels'],['leather/','Leather and hide'],['embroidery/fabrics/','Embroidered fabric'],['wall-works/','Wall works'],['inlay/','Inlay furniture'],['bespoke/','Bespoke rugs'],['materials/','Materials'],['process/','The process'],['trade/','Trade']])}`
+${ctaBlock('../', 'contact/?type=hospitality', 'Send a hospitality brief', [['wall-panels/','Wall panels'],['headboards/','Headboards'],['embroidery/headboards/','Embroidered headboards'],['embroidery/','Embroidered wall panels'],['leather/','Leather and hide'],['embroidery/fabrics/','Embroidered fabric'],['wall-works/','Wall works'],['art-programmes/','Art programmes'],['inlay/','Inlay furniture'],['bespoke/','Bespoke rugs'],['materials/','Materials'],['process/','The process'],['trade/','Trade']])}`
 });
 
 /* ── market pages ──────────────────────────────────────────────────── */
@@ -1522,7 +1522,35 @@ ${ctaBlock('../', 'contact/?type=review', 'Send a drawing for review', [['develo
 /* /contact/: no sticky "Start a project" bar — it linked to the page itself
    and covered the form on phones (SEO audit, 27 Nov 2026). */
 const contactPage = contact.replace(/<a class="mcta" id="mcta"[^>]*>[\s\S]*?<\/a>\n?/, '');
-const built = { 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality, 'wall-panels/index.html':wallPanels, 'headboards/index.html':headboards, 'headboards/uae-gulf/index.html':headboardsGulf, 'trade/europe/index.html':europe, 'samples/index.html':samples, 'trade/india/index.html':india, 'development/index.html':development, 'quality/index.html':quality,
+const artProgrammes = shell({
+  path:'art-programmes/', up:'../', crumbName:'Art programmes for hotels',
+  title:'Hand-Made Art Programmes for Hotels | ARTILIER',
+  desc:'Hand-made artworks for hotel art programmes: embossed and relief paper, screen print on linen, raffia, embroidered and felt works, and objects. Sampled first.',
+  lb:'Art programmes · For art consultancies', h1:'Hand-made art,<br>made to ', h1it:'edition scale.',
+  lead:`<p class="bd">For art consultancies and hotel art programmes: one work, or a hundred for every guest room, made by hand from your composition. Each programme starts with a sample of one work, approved in the hand, and every piece in the run is checked against it.</p>
+    <div class="wp-meta"><span><b>From your composition</b></span><span>Sample of one work first</span><span>One piece to a full edition</span></div>`,
+  nodes:[ service('art-programmes/', 'Hand-made artwork production for hotel art programmes', 'Artwork and edition production', 'Production of hand-made artworks and editions for hotel art programmes from a consultancy’s compositions: embossed and relief paper, screen print on linen, raffia and natural fibre, embroidered and felt works, and decorative objects, sampled before production.', 'Art consultancies and hospitality art programmes') ],
+  body:`
+${sec('Techniques', 'What we make', 'for art programmes.', list([
+  '<b>Paper</b>: blind embossing and debossing, relief and layered paper on heavyweight cotton or handmade sheets, mounted for hanging.',
+  '<b>Print on textile</b>: multi-layer screen print on linen, with hand-applied leaf or metallic detail where the design calls for it.',
+  '<b>Raffia and natural fibre</b>: woven, coiled and stitched raffia and palm leaf, flat on the wall or as sculptural pieces.',
+  '<b>Embroidered and felt works</b>: hand embroidery, appliqué, couching, beading and cut-felt relief on textile or timber backing. See <a href="../embroidery/">embroidery</a>.',
+  '<b>Objects</b>: vessels and decorative pieces in coiled fibre and other hand techniques, made to the design.'
+]))}
+${sec('How it runs', 'One sample,', 'then the edition.', `<div class="cols2">
+    <div class="prose"><p>Send the compositions, renders or references, with sizes and quantities. We return a make-ability review within five working days: the technique we recommend, what we would sample, and an indicative range for one piece and for the run.</p><p>Large works are made in panels sized to the material and the composition, with joins placed where the design allows.</p></div>
+    ${list(['<b>Sample</b> of one work, or a full-size section, approved before production','<b>Reference</b> kept by both sides; the run is checked against it','<b>Variation by design</b>: identical across the edition, or varied within limits you set','<b>Packed for export</b>, ready to hang; fixing points matched to your installer'])}
+  </div>`, { dark:true })}
+${sec('What we do not claim', 'Plainly', 'stated.', list([
+  'We do not supply frames, glazing or display stands unless agreed in the quotation.',
+  'We do not hold product certifications. Fire, light-fastness or archival requirements are assessed and agreed in writing before an order is accepted.',
+  'We publish photographs only of work we have made. Samples for this range are shown on request.'
+]))}
+${ctaBlock('../', 'contact/?type=review', 'Send a composition for review', [['development/','From drawing to strike-off'],['quality/','Quality and sign-off'],['hospitality/','Hospitality']])}`
+});
+
+const built = { 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality, 'wall-panels/index.html':wallPanels, 'headboards/index.html':headboards, 'headboards/uae-gulf/index.html':headboardsGulf, 'trade/europe/index.html':europe, 'samples/index.html':samples, 'trade/india/index.html':india, 'development/index.html':development, 'quality/index.html':quality, 'art-programmes/index.html':artProgrammes,
   'trade/uae/index.html':uae, 'trade/saudi-arabia/index.html':ksa, 'trade/uk/index.html':uk, 'trade/us/index.html':us, 'fr/index.html':fr, 'embroidery/uae/index.html':embUae, 'embroidery/saudi-arabia/index.html':embKsa, 'embroidery/uk/index.html':embUk, 'embroidery/us/index.html':embUs, 'fr/broderie/index.html':embFr, [G + 'index.html']:guide, '404.html':notFound, 'guides/index.html':guidesHub, [SG + 'index.html']:sampling };
 for (const p of projectsData) built[`projects/${p.slug}/index.html`] = projectPage(p);
 for (const [f, html] of Object.entries(built)) write(f, html);
@@ -1622,7 +1650,7 @@ console.log('synced shell: collaborations, rugs page, designs page, leather, sto
 const urls = [
   ['', '1.0'], ['collection/', '0.9'], ['collection/designs/', '0.9'], ...CATS.map(c => [`collection/${c.slug}/`, '0.8']),
   ['bespoke/', '0.9'], ['hospitality/', '0.9'], ['trade/', '0.8'], ['collaborations/', '0.8'], ['contact/', '0.8'], ['about/', '0.7'],
-  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['headboards/uae-gulf/', '0.8'], ['samples/', '0.7'], ['trade/india/', '0.5'], ['development/', '0.8'], ['quality/', '0.8'],
+  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['headboards/uae-gulf/', '0.8'], ['samples/', '0.7'], ['trade/india/', '0.5'], ['development/', '0.8'], ['quality/', '0.8'], ['art-programmes/', '0.7'],
   ['materials/', '0.7'], ['process/', '0.7'], ['craft/', '0.7'], ['embroidery/', '0.9'], ['leather/', '0.8'], ['stone/', '0.8'], ['inlay/', '0.8'], ['wall-works/', '0.8'], ['embroidery/headboards/', '0.8'], ['embroidery/fabrics/', '0.8'], ['embroidery/uae/', '0.8'], ['embroidery/saudi-arabia/', '0.8'], ['embroidery/uk/', '0.8'], ['embroidery/us/', '0.8'], ['fr/broderie/', '0.8'], ['guides/', '0.6'], ['guides/strike-offs-and-sampling/', '0.7'], ...GUIDES.map(([slug]) => [`guides/${slug}/`, '0.7']),
   ...(indexProjects ? [['projects/', '0.8']] : []), ...projectsData.map(p => [`projects/${p.slug}/`, '0.7']),
   ...indexable.slice().sort(by).map(d => [`collection/${d.slug}/`, '0.6'])
