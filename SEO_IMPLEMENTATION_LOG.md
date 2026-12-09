@@ -466,3 +466,14 @@ This reverses the earlier "no FAQPage schema" choice in §23 for pages whose que
 
 - `tools/build.mjs`: Organization `sameAs` now lists https://www.facebook.com/artilier.co alongside LinkedIn, Instagram and Pinterest, so search engines tie the Facebook page to the brand entity. Regenerated pages carry the change.
 - `check.py`: one error remains, `images.py --check` (responsive variants stale). It is present on `main` before this change and is not caused by it.
+
+## 28. Search Console fixes, Gulf headboards page, IndexNow (9 Dec 2026)
+
+**Why:** URL Inspection (9 Dec) showed `/wall-panels/` (6) and `/headboards/` (3) with invalid Product snippets: "Either 'offers', 'review', or 'aggregateRating' should be specified." Perplexity named only Dubai-local workshops for "custom embroidered or leather headboards supplier for a hotel project in Dubai". Bing Webmaster flagged IndexNow as not set up. Perplexity cited this README's old "current collection is rugs" line.
+
+| Change | Detail |
+|---|---|
+| `offerCatalog()` in build3.mjs | Catalog items typed `Service` with `provider`, not `Product` with brand/manufacturer. Quote-only commissions have no honest price or rating, so they are no longer tested as products |
+| `/headboards/uae-gulf/` | New page: custom hotel headboards for Dubai, the UAE and the Gulf. Every fact restates `/headboards/`, `/trade/uae/`, `/embroidery/uae/` or the Saudi import note. Linked from `/headboards/` and `/embroidery/uae/`; in sitemap, llms.txt and llms-full.txt |
+| IndexNow | Key file `c226252ab91ef92f72c05c0ffc8db396.txt` at root; `tools/indexnow.py` pings api.indexnow.org with sitemap URLs (run after a deploy is live) |
+| README | Intro now describes every discipline, not rugs only |

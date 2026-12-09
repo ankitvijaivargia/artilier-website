@@ -2,9 +2,12 @@
 
 Production source for **artilier.co** (`www.artilier.co` redirects to it).
 
-Artilier is a design-led studio in New Delhi working through art, material and
-making. The current collection is rugs: hand-knotted, hand-tufted and flatweave,
-made to order in any dimension.
+ARTILIER is a trade-only master craft studio in New Delhi, the trade studio of
+Art Avenue Pvt. Ltd. It makes rugs (hand-knotted, hand-tufted and flatweave),
+hand embroidery (wall panels, wallcoverings, headboards and fabric), leather and
+hide, stone and shell inlay, mother-of-pearl and bone inlay furniture, and wall
+works, to commission for interior designers, architects, hospitality teams and
+galleries. See https://artilier.co/ and https://artilier.co/llms.txt.
 
 ---
 
