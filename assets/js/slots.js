@@ -56,8 +56,12 @@
     /* Captions: [data-mt] titles are authored in the HTML; only the facts line
        is data-driven, and an absent value renders nothing. */
     _facts(entry) {
-      if (!this._id || !entry.facts) return;
-      document.querySelectorAll('[data-mf="' + CSS.escape(this._id) + '"]').forEach(el => { el.textContent = entry.facts; });
+      /* evidence: the origin label (Dec 2026 rule: every image says what it
+         is: commission, made for a design practice, studio piece, strike-off,
+         workshop reference or concept). Shown after the facts line. */
+      const line = [entry.facts, entry.evidence].filter(Boolean).join(' · ');
+      if (!this._id || !line) return;
+      document.querySelectorAll('[data-mf="' + CSS.escape(this._id) + '"]').forEach(el => { el.textContent = line; });
     }
 
     _image(src, entry) {

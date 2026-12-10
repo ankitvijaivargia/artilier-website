@@ -44,7 +44,7 @@
     box.innerHTML =
       '<span class="lb">Enquiry received</span>' +
       '<h2>Thank you — <span class="it">we have your brief.</span></h2>' +
-      '<p>We read every enquiry ourselves and reply individually. Where you have sent drawings and sizes, a written make-ability review follows within five working days: technique and material, the questions we need answered, what we would sample first and, where there is enough information, an indicative range.</p>' +
+      '<p>We read every enquiry ourselves and reply personally. We may come back first with a few questions about the room, the material or the effect you are after, so we understand what you are trying to achieve before suggesting how it could be made.</p>' +
       '<span class="lb">While you wait</span>' +
       '<ul>' + (guide ? link('/guides/' + guide[0] + '/', guide[1]) : '') +
         link('/process/', 'Our process') + link('/collection/designs/', 'Browse all designs') +
@@ -97,8 +97,13 @@
       status.className = 'f-status';
       if (!form.checkValidity()) {
         status.classList.add('err');
-        status.textContent = 'Please add your name, a valid email and a short description of the project.';
-        const bad = form.querySelector(':invalid'); if (bad) bad.focus();
+        const bad = form.querySelector(':invalid');
+        const lab = bad && bad.id ? form.querySelector(`label[for="${bad.id}"]`) : null;
+        const what = lab ? lab.textContent.replace(/\s*\*\s*$/, '').trim() : '';
+        status.textContent = bad && bad.type === 'email' && bad.value
+          ? 'Please check the email address.'
+          : what ? `Please complete “${what}”.` : 'Please add your name, a valid email and a few lines about the project.';
+        if (bad) bad.focus();
         return;
       }
       const touch = (window.artilierTouch && window.artilierTouch()) || {};
@@ -109,7 +114,7 @@
       ['utm_source', 'utm_medium', 'utm_campaign'].forEach(k => touch[k] && hidden(k, touch[k]));
       const fd = new FormData(form);
       const sector = fd.get('sector') || fd.get('enquiry') || 'General';
-      fd.set('_subject', `ARTILIER enquiry — ${sector} — ${fd.get('name') || ''}`.slice(0, 120));
+      fd.set('_subject', `ARTILIER enquiry — ${sector} — ${fd.get('name') || ''}${fd.get('nda_requested') ? ' — NDA requested' : ''}`.slice(0, 120));
       fd.set('_replyto', fd.get('email') || '');
 
       if (!endpoint) {                       // honest fallback: compose an email
@@ -130,7 +135,7 @@
         if (!r.ok) throw new Error('http_' + r.status);
         form.reset(); sentAt = Date.now();
         status.classList.add('ok');
-        status.textContent = 'Received. We read every enquiry ourselves and reply individually; a make-ability review follows within five working days of receiving drawings and sizes.';
+        status.textContent = 'Received. We read every enquiry ourselves and reply personally.';
         if (form.hasAttribute('data-confirm')) showConfirmation(form, String(sector));
         if (window.artilierTrack) window.artilierTrack('generate_lead', evt({ enquiry_type: String(sector) }), 'lead|' + Date.now());
       } catch (err) {

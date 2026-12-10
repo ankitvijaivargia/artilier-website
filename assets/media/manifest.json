@@ -3,7 +3,8 @@
     "type": "video",
     "src": "b1.mp4?v=3",
     "poster": "/assets/media/b1-poster.webp?v=2",
-    "alt": "Finished rugs laid out for inspection"
+    "alt": "Finished rugs laid out for inspection",
+    "evidence": "From the workshops we work with"
   },
   "bs1": {
     "src": "bs1.webp?v=2",
@@ -20,13 +21,15 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "bs2": {
     "type": "video",
     "src": "bs2.mp4?v=2",
     "poster": "/assets/media/bs2-poster.webp?v=2",
-    "alt": "Artisan working on a large checkerboard rug"
+    "alt": "Artisan working on a large checkerboard rug",
+    "evidence": "From the workshops we work with"
   },
   "bs3": {
     "src": "bs3.webp?v=2",
@@ -42,7 +45,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "cb1": {
     "src": "cb1.webp?v=2",
@@ -53,7 +57,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "cf1": {
     "src": "cf1.webp?v=2",
@@ -61,7 +66,8 @@
     "alt": "Sutra flatweave rug — tonal brown and beige striated weave",
     "w": 342,
     "h": 506,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "cf10": {
     "src": "cf10.webp?v=2",
@@ -78,7 +84,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "cf2": {
     "src": "cf2.webp?v=2",
@@ -86,7 +93,8 @@
     "alt": "Taana flatweave rug — brown and cream shaggy horizontal bands with fringe",
     "w": 449,
     "h": 696,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "cf3": {
     "src": "cf3.webp?v=2",
@@ -99,7 +107,8 @@
     "alt": "Baana flatweave rug — cream ground with dark brown vertical tufted dashes",
     "w": 416,
     "h": 521,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "cf4": {
     "src": "cf4.webp?v=2",
@@ -112,7 +121,8 @@
     "alt": "Chaukhat flatweave rug — pale grey and white textured vertical stripes",
     "w": 419,
     "h": 556,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "cf5": {
     "src": "cf5.webp?v=2",
@@ -120,7 +130,8 @@
     "alt": "Panah flatweave rug — ivory broken-stripe texture",
     "w": 365,
     "h": 540,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "cf6": {
     "src": "cf6.webp?v=2",
@@ -128,7 +139,8 @@
     "alt": "Kadam flatweave rug — sage green and ivory vertical stripes",
     "w": 339,
     "h": 518,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "cf7": {
     "src": "cf7.webp?v=2",
@@ -136,7 +148,8 @@
     "alt": "Chaal flatweave rug — pale grey-green mottled weave",
     "w": 325,
     "h": 520,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "cf8": {
     "src": "cf8.webp?v=2",
@@ -144,7 +157,8 @@
     "alt": "Sthir flatweave rug — sage and ivory horizontal textured bands",
     "w": 378,
     "h": 585,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "cf9": {
     "src": "cf9.webp?v=2",
@@ -156,7 +170,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ck1": {
     "src": "ck1.webp?v=2",
@@ -164,7 +179,8 @@
     "alt": "Raeth hand-knotted rug — pale ivory and blue-grey all-over abstract pattern",
     "w": 393,
     "h": 525,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "ck10": {
     "src": "ck10.webp?v=2",
@@ -172,7 +188,8 @@
     "alt": "Aab hand-knotted rug — copper and rust abraded lattice",
     "w": 387,
     "h": 517,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "ck11": {
     "src": "ck11.webp?v=2",
@@ -180,7 +197,8 @@
     "alt": "Saanjh hand-knotted rug — grey eroded traditional pattern",
     "w": 404,
     "h": 540,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "ck12": {
     "src": "ck12.webp?v=2",
@@ -188,7 +206,8 @@
     "alt": "Naad hand-knotted rug — taupe and grey faded floral",
     "w": 388,
     "h": 520,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "ck13": {
     "src": "ck13.webp?v=2",
@@ -196,7 +215,8 @@
     "alt": "Ilm hand-knotted rug — grey and ivory vertical striated abstract",
     "w": 390,
     "h": 521,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "ck14": {
     "src": "ck14.webp?v=2",
@@ -204,7 +224,8 @@
     "alt": "Vaan hand-knotted rug — soft sage and grey faded all-over pattern",
     "w": 378,
     "h": 506,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "ck15": {
     "src": "ck15.webp?v=2",
@@ -212,7 +233,8 @@
     "alt": "Kaanch hand-knotted rug — charcoal and grey distressed pattern with rust",
     "w": 404,
     "h": 540,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "ck2": {
     "src": "ck2.webp?v=2",
@@ -228,7 +250,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ck3": {
     "src": "ck3.webp?v=2",
@@ -244,7 +267,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ck4": {
     "src": "ck4.webp?v=2",
@@ -260,7 +284,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ck5": {
     "src": "ck5.webp?v=2",
@@ -271,7 +296,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ck6": {
     "src": "ck6.webp?v=2",
@@ -284,7 +310,8 @@
     "alt": "Sahar hand-knotted rug — ivory and gold classical floral field with dark brown border",
     "w": 404,
     "h": 540,
-    "variants": []
+    "variants": [],
+    "evidence": "ARTILIER collection"
   },
   "ck7": {
     "src": "ck7.webp?v=2",
@@ -300,7 +327,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ck8": {
     "src": "ck8.webp?v=2",
@@ -316,7 +344,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ck9": {
     "src": "ck9.webp?v=2",
@@ -333,7 +362,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "cn1": {
     "src": "cn1.webp?v=2",
@@ -344,7 +374,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "cn2": {
     "src": "cn2.webp?v=2",
@@ -356,7 +387,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "cn3": {
     "src": "cn3.webp?v=2",
@@ -367,7 +399,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "co1": {
     "src": "co1.webp?v=2",
@@ -379,7 +412,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "co2": {
     "src": "co2.webp?v=2",
@@ -391,7 +425,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "co3": {
     "src": "co3.webp?v=2",
@@ -402,7 +437,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "co4": {
     "src": "co4.webp?v=2",
@@ -413,7 +449,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "co5": {
     "src": "co5.webp?v=2",
@@ -429,7 +466,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "co6": {
     "src": "co6.webp?v=2",
@@ -440,7 +478,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "co7": {
     "src": "co7.webp?v=2",
@@ -452,7 +491,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "co8": {
     "src": "co8.webp?v=2",
@@ -464,7 +504,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct1": {
     "src": "ct1.webp?v=2",
@@ -480,7 +521,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct10": {
     "src": "ct10.webp?v=2",
@@ -496,7 +538,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct11": {
     "src": "ct11.webp?v=2",
@@ -512,7 +555,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct12": {
     "src": "ct12.webp?v=2",
@@ -528,7 +572,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct2": {
     "src": "ct2.webp?v=2",
@@ -544,7 +589,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct3": {
     "src": "ct3.webp?v=3",
@@ -555,7 +601,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct4": {
     "src": "ct4.webp?v=2",
@@ -571,7 +618,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct5": {
     "src": "ct5.webp?v=2",
@@ -582,7 +630,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct6": {
     "src": "ct6.webp?v=2",
@@ -594,7 +643,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct7": {
     "src": "ct7.webp?v=2",
@@ -605,7 +655,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct8": {
     "src": "ct8.webp?v=2",
@@ -616,7 +667,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "ct9": {
     "src": "ct9.webp?v=2",
@@ -627,7 +679,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "ARTILIER collection"
   },
   "fo1": {
     "src": "fo1.webp?v=2",
@@ -650,13 +703,15 @@
     "type": "video",
     "src": "h2.mp4?v=2",
     "poster": "/assets/media/h2-poster.webp?v=2",
-    "alt": "Artisans carving the pile to bring out the design"
+    "alt": "Artisans carving the pile to bring out the design",
+    "evidence": "From the workshops we work with"
   },
   "h2": {
     "type": "video",
     "src": "h1.mp4?v=2",
     "poster": "/assets/media/h1-poster.webp?v=2",
-    "alt": "Rose-toned rug on the frame during production"
+    "alt": "Rose-toned rug on the frame during production",
+    "evidence": "From the workshops we work with"
   },
   "h3": {
     "src": "h3.webp?v=2",
@@ -668,13 +723,15 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "h4": {
     "type": "video",
     "src": "h4.mp4?v=2",
     "poster": "/assets/media/h4-poster.webp?v=2",
-    "alt": "Rug designs laid out across the workshop floor"
+    "alt": "Rug designs laid out across the workshop floor",
+    "evidence": "From the workshops we work with"
   },
   "h5": {
     "src": "h5.webp?v=2",
@@ -685,7 +742,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "hero-2": {
     "src": "hero-2.webp?v=2",
@@ -696,25 +754,29 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "hero-3": {
     "type": "video",
     "src": "hero-3.mp4?v=3",
     "poster": "/assets/media/hero-3-poster.webp?v=2",
-    "alt": "Washing and finishing the woven pile"
+    "alt": "Washing and finishing the woven pile",
+    "evidence": "From the workshops we work with"
   },
   "hero-main": {
     "src": "hero-main.mp4?v=2",
     "type": "video",
     "alt": "Artisans hand-tufting a green botanical design",
-    "poster": "/assets/media/hero-main-poster.webp?v=2"
+    "poster": "/assets/media/hero-main-poster.webp?v=2",
+    "evidence": "From the workshops we work with"
   },
   "m1": {
     "type": "video",
     "src": "m1.mp4?v=3",
     "poster": "/assets/media/m1-poster.webp?v=2",
-    "alt": "Rugs being washed at the workshop"
+    "alt": "Rugs being washed at the workshop",
+    "evidence": "From the workshops we work with"
   },
   "m2": {
     "src": "m2.webp?v=2",
@@ -730,7 +792,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "m3": {
     "src": "m3.webp?v=2",
@@ -740,7 +803,8 @@
     "h": 736,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "w1": {
     "src": "w1.webp?v=2",
@@ -757,13 +821,15 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "w10": {
     "type": "video",
     "src": "w10.mp4?v=2",
     "poster": "/assets/media/w10-poster.webp?v=2",
-    "alt": "Artisan working at a wooden frame loom"
+    "alt": "Artisan working at a wooden frame loom",
+    "evidence": "From the workshops we work with"
   },
   "w13": {
     "src": "w13.webp?v=2",
@@ -779,7 +845,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "w19": {
     "src": "w19.webp?v=2",
@@ -795,19 +862,22 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "w2": {
     "type": "video",
     "src": "w2.mp4?v=2",
     "poster": "/assets/media/w2-poster.webp?v=2",
-    "alt": "Red and pink warp threads dressed on the frame"
+    "alt": "Red and pink warp threads dressed on the frame",
+    "evidence": "From the workshops we work with"
   },
   "w20": {
     "type": "video",
     "src": "w20.mp4?v=3",
     "poster": "/assets/media/w20-poster.webp?v=2",
-    "alt": "Artisan tufting a blue botanical design"
+    "alt": "Artisan tufting a blue botanical design",
+    "evidence": "From the workshops we work with"
   },
   "w3": {
     "type": "video",
@@ -818,20 +888,23 @@
     },
     "src": "w3.mp4?v=3",
     "poster": "/assets/media/w3-poster.webp?v=2",
-    "alt": "Weaver knotting row by row at the loom"
+    "alt": "Weaver knotting row by row at the loom",
+    "evidence": "From the workshops we work with"
   },
   "w4": {
     "src": "w4.mp4?v=2",
     "type": "video",
     "alt": "Tufting gun working the design into the backing cloth",
     "facts": "Hand-tufted · wool pile",
-    "poster": "/assets/media/w4-poster.webp?v=2"
+    "poster": "/assets/media/w4-poster.webp?v=2",
+    "evidence": "From the workshops we work with"
   },
   "w6": {
     "type": "video",
     "src": "w6.mp4?v=3",
     "poster": "/assets/media/w6-poster.webp?v=2",
-    "alt": "Close detail of warp threads under tension"
+    "alt": "Close detail of warp threads under tension",
+    "evidence": "From the workshops we work with"
   },
   "w8": {
     "src": "w8.webp?v=2",
@@ -842,7 +915,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "w9": {
     "type": "video",
@@ -853,12 +927,13 @@
     },
     "src": "w9.mp4?v=2",
     "poster": "/assets/media/w9-poster.webp?v=2",
-    "alt": "Artisan working a large flowing multicoloured design"
+    "alt": "Artisan working a large flowing multicoloured design",
+    "evidence": "From the workshops we work with"
   },
   "wd1": {
     "src": "wd1.webp?v=2",
     "type": "image",
-    "alt": "Artilier rugs displayed in the studio showroom",
+    "alt": "Artilier rugs laid out in the New Delhi studio",
     "w": 1024,
     "h": 1536,
     "variants": [
@@ -882,7 +957,8 @@
     "src": "e1.mp4?v=1",
     "poster": "/assets/media/e1-poster.webp?v=1",
     "alt": "Chenille loops worked with a hand-guided chain-stitch machine on a cream ground",
-    "facts": "Aari · hand-guided chain stitch"
+    "facts": "Aari · hand-guided chain stitch",
+    "evidence": "From the workshops we work with"
   },
   "e2": {
     "type": "image",
@@ -895,49 +971,56 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "e3": {
     "type": "video",
     "src": "e3.mp4?v=1",
     "poster": "/assets/media/e3-poster.webp?v=1",
     "alt": "Raffia cord coiled and stitched onto a ground stretched in a wooden frame",
-    "facts": "Raffia · coiled and couched on the frame"
+    "facts": "Raffia · coiled and couched on the frame",
+    "evidence": "From the workshops we work with"
   },
   "e4": {
     "type": "video",
     "src": "e4.mp4?v=1",
     "poster": "/assets/media/e4-poster.webp?v=1",
     "alt": "White cord stitched onto a woven ground with a hand-guided machine",
-    "facts": "Cord and raffia · hand-guided stitching"
+    "facts": "Cord and raffia · hand-guided stitching",
+    "evidence": "From the workshops we work with"
   },
   "e5": {
     "type": "video",
     "src": "e5.mp4?v=1",
     "poster": "/assets/media/e5-poster.webp?v=1",
     "alt": "Metal thread and natural fibre worked by hand around a geometric motif",
-    "facts": "Zardozi · metal thread by hand"
+    "facts": "Zardozi · metal thread by hand",
+    "evidence": "From the workshops we work with"
   },
   "e6": {
     "type": "video",
     "src": "e6.mp4?v=1",
     "poster": "/assets/media/e6-poster.webp?v=1",
     "alt": "Two embroiderers stitching green leaves onto a large ivory panel on the frame",
-    "facts": "Hand embroidery · large panel on the frame"
+    "facts": "Hand embroidery · large panel on the frame",
+    "evidence": "From the workshops we work with"
   },
   "e7": {
     "type": "video",
     "src": "e7.mp4?v=1",
     "poster": "/assets/media/e7-poster.webp?v=1",
     "alt": "Slow pass across finished silver zari and zardozi work on a pale ground: wheat sheaves, scrolls and couched metal thread",
-    "facts": "Zari and zardozi · finished detail"
+    "facts": "Zari and zardozi · finished detail",
+    "evidence": "From the workshops we work with"
   },
   "e8": {
     "type": "video",
     "src": "e8.mp4?v=1",
     "poster": "/assets/media/e8-poster.webp?v=1",
     "alt": "A finished embroidered panel in ivory and taupe: appliquéd shapes, raised loop work and couched line on a linen ground",
-    "facts": "Finished panel · appliqué, loop work and couching"
+    "facts": "Finished panel · appliqué, loop work and couching",
+    "evidence": "From the workshops we work with"
   },
   "l1": {
     "type": "image",
@@ -949,7 +1032,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "l2": {
     "type": "image",
@@ -958,7 +1042,8 @@
     "facts": "Hexagon-cut hide · stitched, detail",
     "w": 420,
     "h": 525,
-    "variants": []
+    "variants": [],
+    "evidence": "From the workshops we work with"
   },
   "l3": {
     "type": "image",
@@ -969,7 +1054,8 @@
     "h": 650,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "l4": {
     "type": "image",
@@ -980,7 +1066,8 @@
     "h": 375,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "l5": {
     "type": "image",
@@ -989,7 +1076,8 @@
     "facts": "CNC-cut leather lattice · trim, detail",
     "w": 420,
     "h": 525,
-    "variants": []
+    "variants": [],
+    "evidence": "From the workshops we work with"
   },
   "l6": {
     "type": "image",
@@ -1000,7 +1088,8 @@
     "h": 650,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "l7": {
     "type": "image",
@@ -1009,7 +1098,8 @@
     "facts": "Layered and stitched leather · trim, detail",
     "w": 420,
     "h": 525,
-    "variants": []
+    "variants": [],
+    "evidence": "From the workshops we work with"
   },
   "l8": {
     "type": "image",
@@ -1018,7 +1108,8 @@
     "facts": "Metallic leather, cut leaf by leaf · trim, detail",
     "w": 340,
     "h": 425,
-    "variants": []
+    "variants": [],
+    "evidence": "From the workshops we work with"
   },
   "hero-leather": {
     "type": "image",
@@ -1029,7 +1120,8 @@
     "h": 770,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "e9": {
     "type": "image",
@@ -1042,7 +1134,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "e10": {
     "type": "image",
@@ -1055,7 +1148,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "l9": {
     "type": "image",
@@ -1067,7 +1161,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "st1": {
     "type": "image",
@@ -1078,7 +1173,8 @@
     "h": 500,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "st2": {
     "type": "image",
@@ -1089,7 +1185,8 @@
     "h": 540,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "st3": {
     "type": "image",
@@ -1098,7 +1195,8 @@
     "facts": "Mother-of-pearl and rose quartz · detail",
     "w": 400,
     "h": 400,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "st4": {
     "type": "image",
@@ -1107,7 +1205,8 @@
     "facts": "Selenite and malachite · door panel, detail",
     "w": 320,
     "h": 320,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "st5": {
     "type": "image",
@@ -1116,7 +1215,8 @@
     "facts": "Selenite in relief · wall installation, detail",
     "w": 440,
     "h": 430,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "st6": {
     "type": "image",
@@ -1127,7 +1227,8 @@
     "h": 340,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "st7": {
     "type": "image",
@@ -1136,7 +1237,8 @@
     "facts": "Crystal, gilt and turquoise · detail",
     "w": 380,
     "h": 260,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "st8": {
     "type": "image",
@@ -1145,7 +1247,8 @@
     "facts": "Malachite quatrefoil · table top",
     "w": 480,
     "h": 320,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "st9": {
     "type": "image",
@@ -1154,7 +1257,8 @@
     "facts": "Selenite · oval table top",
     "w": 290,
     "h": 205,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "st10": {
     "type": "image",
@@ -1163,7 +1267,8 @@
     "facts": "Lapis lazuli and mother-of-pearl · detail",
     "w": 260,
     "h": 200,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "st11": {
     "type": "image",
@@ -1172,7 +1277,8 @@
     "facts": "Rose quartz and abalone shell · detail",
     "w": 200,
     "h": 200,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "pj-germany-1": {
     "src": "pj-germany-1.webp?v=1",
@@ -1182,7 +1288,8 @@
     "h": 1170,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Our commission · Germany, 2025"
   },
   "pj-germany-2": {
     "src": "pj-germany-2.webp?v=1",
@@ -1193,7 +1300,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Our commission · Germany, 2025"
   },
   "pj-germany-3": {
     "src": "pj-germany-3.webp?v=1",
@@ -1204,7 +1312,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Our commission · Germany, 2025"
   },
   "pj-germany-4": {
     "src": "pj-germany-4.webp?v=1",
@@ -1215,13 +1324,15 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Our commission · Germany, 2025"
   },
   "pj-germany-v1": {
     "type": "video",
     "src": "pj-germany-v1.mp4?v=1",
     "poster": "/assets/media/pj-germany-v1-poster.webp?v=1",
-    "alt": "Moving along an embroidered wall panel on the frame"
+    "alt": "Moving along an embroidered wall panel on the frame",
+    "evidence": "Our commission · Germany, 2025"
   },
   "pj-germany-5": {
     "src": "pj-germany-5.webp?v=1",
@@ -1232,7 +1343,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Our commission · Germany, 2025"
   },
   "pj-germany-6": {
     "src": "pj-germany-6.webp?v=1",
@@ -1244,7 +1356,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "Our commission · Germany, 2025"
   },
   "pj-germany-7": {
     "src": "pj-germany-7.webp?v=1",
@@ -1255,7 +1368,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Our commission · Germany, 2025"
   },
   "pj-germany-8": {
     "src": "pj-germany-8.webp?v=1",
@@ -1266,7 +1380,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Our commission · Germany, 2025"
   },
   "pj-germany-9": {
     "src": "pj-germany-9.webp?v=1",
@@ -1277,7 +1392,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Our commission · Germany, 2025"
   },
   "ww1": {
     "type": "image",
@@ -1286,7 +1402,8 @@
     "facts": "Glazed ceramic · relief, detail",
     "w": 448,
     "h": 431,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww2": {
     "type": "image",
@@ -1295,7 +1412,8 @@
     "facts": "Toned metal · wall sculpture, detail",
     "w": 356,
     "h": 563,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww3": {
     "type": "image",
@@ -1306,7 +1424,8 @@
     "h": 848,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww4": {
     "type": "image",
@@ -1315,7 +1434,8 @@
     "facts": "Sculpted plaster · relief, detail",
     "w": 418,
     "h": 218,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww5": {
     "type": "image",
@@ -1326,7 +1446,8 @@
     "h": 819,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww6": {
     "type": "image",
@@ -1335,7 +1456,8 @@
     "facts": "Carved relief · panel, detail",
     "w": 423,
     "h": 435,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww7": {
     "type": "image",
@@ -1344,7 +1466,8 @@
     "facts": "Assembled wood · wall sculpture, detail",
     "w": 300,
     "h": 416,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww8": {
     "type": "image",
@@ -1353,7 +1476,8 @@
     "facts": "Natural raffia · wall hanging, detail",
     "w": 480,
     "h": 416,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww9": {
     "type": "image",
@@ -1364,7 +1488,8 @@
     "h": 832,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww10": {
     "type": "image",
@@ -1376,7 +1501,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww11": {
     "type": "image",
@@ -1388,7 +1514,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww12": {
     "type": "image",
@@ -1400,7 +1527,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww13": {
     "type": "image",
@@ -1412,7 +1540,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww14": {
     "type": "image",
@@ -1424,7 +1553,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww15": {
     "type": "image",
@@ -1436,7 +1566,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww16": {
     "type": "image",
@@ -1448,7 +1579,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww17": {
     "type": "image",
@@ -1460,7 +1592,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww18": {
     "type": "image",
@@ -1471,7 +1604,8 @@
     "h": 1256,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww19": {
     "type": "image",
@@ -1483,7 +1617,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww20": {
     "type": "image",
@@ -1494,7 +1629,8 @@
     "h": 665,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww22": {
     "type": "image",
@@ -1503,7 +1639,8 @@
     "facts": "Knotted fibre · wall hanging, detail",
     "w": 384,
     "h": 720,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "ww23": {
     "type": "image",
@@ -1512,7 +1649,8 @@
     "facts": "Layered relief · mixed media, detail",
     "w": 468,
     "h": 448,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference · made before ARTILIER"
   },
   "in1": {
     "type": "image",
@@ -1525,7 +1663,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "in7": {
     "type": "image",
@@ -1538,7 +1677,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "in8": {
     "type": "image",
@@ -1550,7 +1690,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "in10": {
     "type": "image",
@@ -1562,7 +1703,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "in12": {
     "type": "image",
@@ -1573,31 +1715,36 @@
     "h": 782,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "inv1": {
     "type": "video",
     "src": "inv1.mp4?v=1",
     "poster": "/assets/media/inv1-poster.webp?v=1",
-    "alt": "Bedside chest in navy trellis bone inlay, turned on the workshop floor"
+    "alt": "Bedside chest in navy trellis bone inlay, turned on the workshop floor",
+    "evidence": "From the workshops we work with"
   },
   "inv2": {
     "type": "video",
     "src": "inv2.mp4?v=1",
     "poster": "/assets/media/inv2-poster.webp?v=1",
-    "alt": "Waterfall console in mother-of-pearl floral inlay on a terracotta ground"
+    "alt": "Waterfall console in mother-of-pearl floral inlay on a terracotta ground",
+    "evidence": "From the workshops we work with"
   },
   "inv3": {
     "type": "video",
     "src": "inv3.mp4?v=1",
     "poster": "/assets/media/inv3-poster.webp?v=1",
-    "alt": "Waterfall console in black and white striped inlay"
+    "alt": "Waterfall console in black and white striped inlay",
+    "evidence": "From the workshops we work with"
   },
   "inv4": {
     "type": "video",
     "src": "inv4.mp4?v=1",
     "poster": "/assets/media/inv4-poster.webp?v=1",
-    "alt": "Bedside chest in mother-of-pearl leaf inlay on a teal ground"
+    "alt": "Bedside chest in mother-of-pearl leaf inlay on a teal ground",
+    "evidence": "From the workshops we work with"
   },
   "ip1": {
     "type": "image",
@@ -1606,7 +1753,8 @@
     "facts": "Vine · mother-of-pearl",
     "w": 435,
     "h": 436,
-    "variants": []
+    "variants": [],
+    "evidence": "From the workshops we work with"
   },
   "ip2": {
     "type": "image",
@@ -1615,7 +1763,8 @@
     "facts": "Figurative · mother-of-pearl",
     "w": 407,
     "h": 407,
-    "variants": []
+    "variants": [],
+    "evidence": "From the workshops we work with"
   },
   "ip3": {
     "type": "image",
@@ -1624,7 +1773,8 @@
     "facts": "Geometric · mother-of-pearl",
     "w": 305,
     "h": 305,
-    "variants": []
+    "variants": [],
+    "evidence": "From the workshops we work with"
   },
   "ip4": {
     "type": "image",
@@ -1633,7 +1783,8 @@
     "facts": "Fish scale · bone",
     "w": 283,
     "h": 283,
-    "variants": []
+    "variants": [],
+    "evidence": "From the workshops we work with"
   },
   "ip5": {
     "type": "image",
@@ -1642,7 +1793,8 @@
     "facts": "Radiating · bone",
     "w": 456,
     "h": 456,
-    "variants": []
+    "variants": [],
+    "evidence": "From the workshops we work with"
   },
   "ip6": {
     "type": "image",
@@ -1651,7 +1803,8 @@
     "facts": "Sunburst · bone",
     "w": 359,
     "h": 359,
-    "variants": []
+    "variants": [],
+    "evidence": "From the workshops we work with"
   },
   "ip7": {
     "type": "image",
@@ -1660,7 +1813,8 @@
     "facts": "Trellis · bone",
     "w": 309,
     "h": 309,
-    "variants": []
+    "variants": [],
+    "evidence": "From the workshops we work with"
   },
   "ip8": {
     "type": "image",
@@ -1671,7 +1825,8 @@
     "h": 528,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "if1": {
     "type": "image",
@@ -1682,7 +1837,8 @@
     "h": 687,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "if2": {
     "type": "image",
@@ -1693,7 +1849,8 @@
     "h": 720,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "if3": {
     "type": "image",
@@ -1705,7 +1862,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "if4": {
     "type": "image",
@@ -1716,7 +1874,8 @@
     "h": 577,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "ihero": {
     "type": "image",
@@ -1729,7 +1888,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   },
   "hero-inlay": {
     "type": "image",
@@ -1742,6 +1902,7 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "From the workshops we work with"
   }
 }
