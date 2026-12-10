@@ -95,6 +95,11 @@ nav .dd-l a[aria-current="page"] b,.mnav .mn-g a[aria-current="page"]{color:var(
 .qd .bd-s{font-size:14px;line-height:1.6;color:var(--tx-2,#4a423d);margin:0}
 .qd-alt{font-size:13px;color:var(--tx-3,#6f665f)}
 .qd-alt a{color:inherit}
+.qd-rt{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.qd-rt legend{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--tx-3,#6f665f);margin-bottom:8px;padding:0}
+.qd-rt label,.qd-nda{display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer}
+.qd-rt input,.qd-nda input{accent-color:var(--rust,#A04A29);width:16px;height:16px;margin:0}
+.qd-acc{font-size:12px;letter-spacing:.02em;color:var(--tx-3,#6f665f);text-align:center;margin:-6px 0 0}
 body.qd-open{overflow:hidden}
 @media (max-width:560px){.qd-in{padding:26px 20px 34px}.qd .fx .row{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.qd[open]{animation:none}}

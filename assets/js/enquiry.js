@@ -97,8 +97,13 @@
       status.className = 'f-status';
       if (!form.checkValidity()) {
         status.classList.add('err');
-        status.textContent = 'Please add your name, a valid email and a short description of the project.';
-        const bad = form.querySelector(':invalid'); if (bad) bad.focus();
+        const bad = form.querySelector(':invalid');
+        const lab = bad && bad.id ? form.querySelector(`label[for="${bad.id}"]`) : null;
+        const what = lab ? lab.textContent.replace(/\s*\*\s*$/, '').trim() : '';
+        status.textContent = bad && bad.type === 'email' && bad.value
+          ? 'Please check the email address.'
+          : what ? `Please complete “${what}”. Name, a valid email and a short description are needed.` : 'Please add your name, a valid email and a short description of the project.';
+        if (bad) bad.focus();
         return;
       }
       const touch = (window.artilierTouch && window.artilierTouch()) || {};
@@ -109,7 +114,8 @@
       ['utm_source', 'utm_medium', 'utm_campaign'].forEach(k => touch[k] && hidden(k, touch[k]));
       const fd = new FormData(form);
       const sector = fd.get('sector') || fd.get('enquiry') || 'General';
-      fd.set('_subject', `ARTILIER enquiry — ${sector} — ${fd.get('name') || ''}`.slice(0, 120));
+      const rtype = fd.get('request_type');
+      fd.set('_subject', `ARTILIER ${rtype ? rtype.toLowerCase() : 'enquiry'} — ${sector} — ${fd.get('name') || ''}${fd.get('nda_requested') ? ' — NDA requested' : ''}`.slice(0, 120));
       fd.set('_replyto', fd.get('email') || '');
 
       if (!endpoint) {                       // honest fallback: compose an email

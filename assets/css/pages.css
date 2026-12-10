@@ -226,3 +226,14 @@
   .strip-in span.k{display:block;white-space:nowrap}
 }
 @media(max-width:360px){.strip-in{gap:10px 10px;font-size:10px;letter-spacing:.12em}.strip-in span::before{margin-right:8px}}
+
+/* /development/: drawing to production sequence (Dec 2026) */
+.dev-seq{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--sand);counter-reset:ds}
+.dev-seq li{padding:18px 18px 0 0;counter-increment:ds;display:grid;gap:6px;align-content:start}
+.dev-seq li::before{content:"0" counter(ds);font-family:var(--d,'Cormorant Garamond',serif);font-size:22px;color:var(--brass)}
+.dev-seq b{font-weight:400;font-size:15px}
+.dev-seq span{font-size:13px;line-height:1.5;color:var(--tx-3,#6f665f)}
+@media (max-width:760px){.dev-seq{grid-template-columns:1fr 1fr;gap:0 12px}}
+/* home: CTA note under the hero buttons (Dec 2026) */
+.hero-cta-note{margin-top:14px;max-width:46ch;font-size:13px;line-height:1.6;color:var(--tx-3)}
+#surfaces-hub .val .i a,#trade-path .pd a{color:inherit}

@@ -858,7 +858,7 @@
   "wd1": {
     "src": "wd1.webp?v=2",
     "type": "image",
-    "alt": "Artilier rugs displayed in the studio showroom",
+    "alt": "Artilier rugs laid out in the New Delhi studio",
     "w": 1024,
     "h": 1536,
     "variants": [
@@ -1078,7 +1078,8 @@
     "h": 500,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "st2": {
     "type": "image",
@@ -1089,7 +1090,8 @@
     "h": 540,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "st3": {
     "type": "image",
@@ -1098,7 +1100,8 @@
     "facts": "Mother-of-pearl and rose quartz · detail",
     "w": 400,
     "h": 400,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "st4": {
     "type": "image",
@@ -1107,7 +1110,8 @@
     "facts": "Selenite and malachite · door panel, detail",
     "w": 320,
     "h": 320,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "st5": {
     "type": "image",
@@ -1116,7 +1120,8 @@
     "facts": "Selenite in relief · wall installation, detail",
     "w": 440,
     "h": 430,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "st6": {
     "type": "image",
@@ -1127,7 +1132,8 @@
     "h": 340,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "st7": {
     "type": "image",
@@ -1136,7 +1142,8 @@
     "facts": "Crystal, gilt and turquoise · detail",
     "w": 380,
     "h": 260,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "st8": {
     "type": "image",
@@ -1145,7 +1152,8 @@
     "facts": "Malachite quatrefoil · table top",
     "w": 480,
     "h": 320,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "st9": {
     "type": "image",
@@ -1154,7 +1162,8 @@
     "facts": "Selenite · oval table top",
     "w": 290,
     "h": 205,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "st10": {
     "type": "image",
@@ -1163,7 +1172,8 @@
     "facts": "Lapis lazuli and mother-of-pearl · detail",
     "w": 260,
     "h": 200,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "st11": {
     "type": "image",
@@ -1172,7 +1182,8 @@
     "facts": "Rose quartz and abalone shell · detail",
     "w": 200,
     "h": 200,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "pj-germany-1": {
     "src": "pj-germany-1.webp?v=1",
@@ -1182,7 +1193,8 @@
     "h": 1170,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-2": {
     "src": "pj-germany-2.webp?v=1",
@@ -1193,7 +1205,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-3": {
     "src": "pj-germany-3.webp?v=1",
@@ -1204,7 +1217,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-4": {
     "src": "pj-germany-4.webp?v=1",
@@ -1215,13 +1229,15 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-v1": {
     "type": "video",
     "src": "pj-germany-v1.mp4?v=1",
     "poster": "/assets/media/pj-germany-v1-poster.webp?v=1",
-    "alt": "Moving along an embroidered wall panel on the frame"
+    "alt": "Moving along an embroidered wall panel on the frame",
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-5": {
     "src": "pj-germany-5.webp?v=1",
@@ -1232,7 +1248,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-6": {
     "src": "pj-germany-6.webp?v=1",
@@ -1244,7 +1261,8 @@
       480,
       800,
       1200
-    ]
+    ],
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-7": {
     "src": "pj-germany-7.webp?v=1",
@@ -1255,7 +1273,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-8": {
     "src": "pj-germany-8.webp?v=1",
@@ -1266,7 +1285,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-9": {
     "src": "pj-germany-9.webp?v=1",
@@ -1277,7 +1297,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "ww1": {
     "type": "image",
@@ -1286,7 +1307,8 @@
     "facts": "Glazed ceramic · relief, detail",
     "w": 448,
     "h": 431,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww2": {
     "type": "image",
@@ -1295,7 +1317,8 @@
     "facts": "Toned metal · wall sculpture, detail",
     "w": 356,
     "h": 563,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww3": {
     "type": "image",
@@ -1306,7 +1329,8 @@
     "h": 848,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww4": {
     "type": "image",
@@ -1315,7 +1339,8 @@
     "facts": "Sculpted plaster · relief, detail",
     "w": 418,
     "h": 218,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww5": {
     "type": "image",
@@ -1326,7 +1351,8 @@
     "h": 819,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww6": {
     "type": "image",
@@ -1335,7 +1361,8 @@
     "facts": "Carved relief · panel, detail",
     "w": 423,
     "h": 435,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww7": {
     "type": "image",
@@ -1344,7 +1371,8 @@
     "facts": "Assembled wood · wall sculpture, detail",
     "w": 300,
     "h": 416,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww8": {
     "type": "image",
@@ -1353,7 +1381,8 @@
     "facts": "Natural raffia · wall hanging, detail",
     "w": 480,
     "h": 416,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww9": {
     "type": "image",
@@ -1364,7 +1393,8 @@
     "h": 832,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww10": {
     "type": "image",
@@ -1376,7 +1406,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww11": {
     "type": "image",
@@ -1388,7 +1419,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww12": {
     "type": "image",
@@ -1400,7 +1432,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww13": {
     "type": "image",
@@ -1412,7 +1445,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww14": {
     "type": "image",
@@ -1424,7 +1458,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww15": {
     "type": "image",
@@ -1436,7 +1471,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww16": {
     "type": "image",
@@ -1448,7 +1484,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww17": {
     "type": "image",
@@ -1460,7 +1497,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww18": {
     "type": "image",
@@ -1471,7 +1509,8 @@
     "h": 1256,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww19": {
     "type": "image",
@@ -1483,7 +1522,8 @@
     "variants": [
       480,
       800
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww20": {
     "type": "image",
@@ -1494,7 +1534,8 @@
     "h": 665,
     "variants": [
       480
-    ]
+    ],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww22": {
     "type": "image",
@@ -1503,7 +1544,8 @@
     "facts": "Knotted fibre · wall hanging, detail",
     "w": 384,
     "h": 720,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "ww23": {
     "type": "image",
@@ -1512,7 +1554,8 @@
     "facts": "Layered relief · mixed media, detail",
     "w": 468,
     "h": 448,
-    "variants": []
+    "variants": [],
+    "evidence": "Workshop reference: made before ARTILIER"
   },
   "in1": {
     "type": "image",

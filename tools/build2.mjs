@@ -130,7 +130,7 @@ ${qaBlock([
   ['Which constructions can a bespoke rug be made in?', 'Hand-knotted for fine detail and painterly artwork, hand-tufted for carving and mixed pile heights at a shorter lead time, and flatweave for low, graphic rugs. See <a href="'+up+'collection/hand-knotted/">custom hand-knotted</a>, <a href="'+up+'collection/hand-tufted/">custom hand-tufted</a> and <a href="'+up+'collection/flatweave/">custom flat weave rugs</a>.'],
   ['How long does a bespoke rug take?', 'A woven strike-off is ready 2–3 weeks after the design is approved. Production usually runs 6–12 weeks from strike-off approval, up to six months in some cases.'],
   ['Is there a minimum order?', 'No. A single rug is welcome, and so is a multi-room schedule.'],
-  ['Do you ship internationally?', 'Yes. Rugs usually travel rolled. Quotes are in USD or EUR, usually ex-works; FOB or DDP is quoted separately on request. Practice notes for the <a href="'+up+'trade/uae/">UAE</a>, <a href="'+up+'trade/saudi-arabia/">Saudi Arabia</a>, the <a href="'+up+'trade/uk/">UK</a> and the <a href="'+up+'trade/us/">US</a>.'],
+  ['Do you ship internationally?', 'Yes. Rugs usually travel rolled. Quotes are in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Practice notes for the <a href="'+up+'trade/uae/">UAE</a>, <a href="'+up+'trade/saudi-arabia/">Saudi Arabia</a>, the <a href="'+up+'trade/uk/">UK</a> and the <a href="'+up+'trade/us/">US</a>.'],
   ['Do you work with private clients?', 'No. ARTILIER works trade only — with interior designers, architects, design practices and galleries.']
 ], 'Questions', 'Bespoke rugs,<br>', 'answered.')}
 ${relatedBlock([['process/','The full process'],['materials/','Material selection'],['hospitality/','Hospitality & contract'],['collection/designs/','The collection'],['trade/','Working with us']])}`
@@ -162,18 +162,18 @@ const trade = page({
 </section>
 <section class="sec dark">
   <div class="sec-hd"><div><span class="lb">Contracting</span><h2 class="d2">One supplier,<br>one point of <span class="it">coordination.</span></h2></div>
-  <p class="bd">ARTILIER is the trade studio of Art Avenue Pvt. Ltd., our manufacturing company in New Delhi. Orders are contracted, invoiced and exported through that entity — one supplier, one point of coordination, established export documentation.</p></div>
+  <p class="bd">ARTILIER is the trade studio of Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. Orders are contracted, invoiced and exported through that entity — one supplier, one point of coordination, established export documentation.</p></div>
   <div class="facts">
     <div><b>Clients</b><span>Trade only — designers · architects · galleries</span></div>
     <div><b>Sectors</b><span>High-end residential · villas · boutique hospitality</span></div>
     <div><b>Studio</b><span>New Delhi, India</span></div>
-    <div><b>Contracting</b><span>Invoiced &amp; exported by Art Avenue Pvt. Ltd., New Delhi</span></div>
+    <div><b>Contracting</b><span>Invoiced &amp; exported by Art Avenue Pvt. Ltd.</span></div>
     <div><b>Response</b><span>Every enquiry reviewed individually</span></div>
   </div>
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Costing</span><h2 class="d2">What we can say,<br>and <span class="it">when.</span></h2></div>
-  <p class="bd">There is no minimum order — we make single pieces as readily as multi-rug schedules. A woven strike-off takes 2–3 weeks once the design or sketch is approved, and its cost is credited against the order. Lead times usually run 6–12 weeks from strike-off approval, extending to six months in some cases. Costing follows once construction, materials, dimensions and sampling requirements are understood, and becomes more precise as the artwork is resolved. Prices are quoted in USD or EUR, usually ex-works; FOB or DDP can be quoted separately on request. Payment terms are set out in the quote, and rugs are usually shipped rolled. Hand-made production can vary with construction, yarn availability and loom capacity, and we communicate changes as they arise. See <a href="${up}process/">the process</a> for where each of those decisions is taken.</p></div>
+  <p class="bd">There is no minimum order — we make single pieces as readily as multi-rug schedules. A woven strike-off takes 2–3 weeks once the design or sketch is approved, and its cost is credited against the order. Lead times usually run 6–12 weeks from strike-off approval, extending to six months in some cases. Costing follows once construction, materials, dimensions and sampling requirements are understood, and becomes more precise as the artwork is resolved. Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and rugs are usually shipped rolled. Hand-made production can vary with construction, yarn availability and loom capacity, and we communicate changes as they arise. See <a href="${up}process/">the process</a> for where each of those decisions is taken.</p></div>
 </section>
 <section class="sec dark">
   <div class="sec-hd"><div><span class="lb">Who we work with</span><h2 class="d2">Practices, not<br><span class="it">shoppers.</span></h2></div>
@@ -311,7 +311,7 @@ ${centre('stone-inlay', '03 — Stone, inlay & mother-of-pearl', 'The master<br>
   [['st3','Stone — mother-of-pearl laid beside rose quartz','q'], ['ip3','Inlay — mother-of-pearl geometric detail','q'], ['ip4','Inlay — bone fish-scale detail','q'], ['st1','Stone — malachite set into marble','q']])}
 ${centre('new-delhi', '04 — New Delhi · Studio, sampling & quality', 'Developed and<br>checked in ', 'Delhi.',
   `Studio, artwork development, sampling, finishing and quality control sit in New Delhi. Leather and wall works are developed here too: pattern, cutting and colour-matching for leather, and form, material and finish for wall works in ceramic, metal, plaster, wood and natural fibre, are worked out against the drawing in our New Delhi studio. Each piece is checked against the specification and the approved sample, then finished and packed in Delhi. <a href="${up}leather/">Leather</a> · <a href="${up}wall-works/">Wall works</a> · <a href="${up}process/">The process</a>.`,
-  [['bs1','Studio — specification drawing'], ['b1','Studio — finished pieces laid out for inspection'], ['wd1','Studio — the New Delhi showroom']],
+  [['bs1','Studio — specification drawing'], ['b1','Studio — finished pieces laid out for inspection'], ['wd1','Studio — rugs laid out in New Delhi']],
   { dark:true, todo:'Add studio packing / dispatch photography (none in assets/media yet).', inner:`
   <div class="facts" style="margin-top:clamp(28px,4vw,48px)">
     <div><b>Studio</b><span>New Delhi, India</span></div>
@@ -473,7 +473,7 @@ ${qaBlock([
   ['How long does it take?', `${TXT.leadPanel} Where a strike-off is part of the project, it typically takes 2–3 weeks once the design is approved.`],
   ['Is there a minimum order?', TXT.moq],
   ['Can embroidery be paired with a rug?', 'Yes. Rugs and embroidery are developed in the same studio, so colour and motif can be carried across both for one room.'],
-  ['Who contracts and invoices?', 'Art Avenue Pvt. Ltd., New Delhi — the same company that contracts our rugs.']
+  ['Who contracts and invoices?', 'Art Avenue Pvt. Ltd. — the same company that contracts our rugs.']
 ])}
 ${relatedBlock([['embroidery/headboards/','Embroidered headboards'],['embroidery/fabrics/','Embroidered fabric'],['hospitality/','Hospitality'],['bespoke/','Bespoke development'],['craft/','The craft'],['guides/briefing-an-embroidery-commission/','How to brief embroidery']], { href:'contact/?type=embroidery', label:'Send an embroidery brief' })}`
 });

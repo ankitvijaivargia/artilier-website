@@ -34,11 +34,18 @@ R05 = re.compile(r"6\s?[–-]\s?8\s?(weeks|semaines)", I)
 R06 = re.compile(r"strike-off first|sampled first|sampled before production|(every|all|each) (project|order|piece)[^.]{0,60}(strike-off|sample)|the way every rug is|validés? sur échantillon avant production", I)
 R07 = re.compile(r"certified|certification|accredited|compliant with|complies with|conforms to|fire[- ]?(rated|retardant|resistant|tested|safe)|flame[- ]retardant|\bFR[- ](rated|treated|grade|fabric)\b|BS ?5867|BS ?7176|BS ?5852|NFPA ?\d+|\bCAL(IFORNIA)? ?(TB)? ?117\b|EN ?13501|EN ?1021|ASTM ?E84|\bB-s1\b|ignifug|classé (M|B)\d", I)
 R07_ACRO = re.compile(r"\bIMO\b|\bM1\b")       # case-sensitive acronyms
-R07_OK = re.compile(r"do not hold (any )?product certifications|not supplied as tested or certified unless|fire, wear or cleaning requirements in the brief|no certification", I)
+R07_OK = re.compile(r"do not hold (any )?product certifications|not supplied as tested or certified unless|fire, wear or cleaning requirements in the brief|no certification|"
+                    r"the project.s standard, such as BS 5852 Crib 5|reaction-to-fire class, such as EN 13501-1, any treatment and third-party testing are agreed", I)
+# A named standard is allowed only in those two /quality/ sentences, which
+# describe what a project may require, never a test we hold (10 Dec 2026).
 R08 = re.compile(r"install|fixing|hardware|bracket|cleat|batten|deliver\w* to site|white[- ]glove|\bcrat(e|ed|es|ing)\b|freight|shipping (included|arranged)|\bDDP\b", I)
 R08_SCOPE = re.compile(r"headboard|tête de lit|têtes de lit", I)
 R09 = re.compile(r"minimum (order|of)\s*\d+|\d+\s*(pieces|units|metres|meters)\s*minimum|\bMOQ\b", I)
-R10 = re.compile(r"\b(bhadohi|mirzapur|jaipur|sitapura|panipat)\b", I)
+R10 = re.compile(r"\b(bhadohi|mirzapur|jaipur|sitapura|sanganer|panipat|gurugram|gurgaon)\b", I)
+# Owner decisions 10 Dec 2026 (B2B conversion engine, Stage 4):
+R11 = re.compile(r"\bDDP\b|delivered duty paid|rendu droits acquitt", I)            # never promise DDP
+R12 = re.compile(r"within (1|one) working day|within 24 hours|1-working-day|reply (with)?in a day", I)   # reply SLA not approved yet
+R13 = re.compile(r"\bArt Avenue\b(?! Pvt\b| Private Limited)")   # (sentences split after "Pvt.")             # full company name only
 
 def sentences(html):
     b = BeautifulSoup(html, 'html.parser')
@@ -110,6 +117,9 @@ def check(url, html):
         if R09.search(s): B.append('R-09 minimum-order figure: ' + short)
         # R-10
         if R10.search(s): B.append('R-10 manufacturing town: ' + short)
+        if R11.search(s): B.append('R-11 DDP: ' + short)
+        if R12.search(s): B.append('R-12 unapproved reply-time promise: ' + short)
+        if R13.search(s): B.append('R-13 company name shortened: ' + short)
     return B, W
 
 # One failing and one passing sentence per rule (Stage 6 §4), taken from the
@@ -135,6 +145,12 @@ CASES = [
   ('/embroidery/', 'No fixed minimum order quantity.', 'R-09', False),
   ('/craft/', 'Woven in Bhadohi.', 'R-10', True),
   ('/craft/', 'Woven in established workshops across India.', 'R-10', False),
+  ('/trade/', 'FOB or DDP quoted on request.', 'R-11', True),
+  ('/trade/', 'Quoted ex-works, or FOB / CIF for sea freight and FCA / CIP for air.', 'R-11', False),
+  ('/', 'We reply within 1 working day.', 'R-12', True),
+  ('/', 'We reply individually.', 'R-12', False),
+  ('/about/', 'Art Avenue contracts every order.', 'R-13', True),
+  ('/about/', 'Art Avenue Pvt. Ltd. contracts every order.', 'R-13', False),
 ]
 def selftest():
     bad = []

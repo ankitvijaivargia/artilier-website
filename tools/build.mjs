@@ -115,7 +115,7 @@ const nav = (up, lang = 'en') => {
     <li class="dd"><button type="button" class="dd-t" aria-expanded="false" aria-controls="dd-crafts">${t('What we make')}<span aria-hidden="true"></span></button>
       <div class="dd-p" id="dd-crafts"><div class="dd-in">
         <ul class="dd-l">${CRAFTS.map(([h, k, s]) => `<li><a href="${up}${h}"${hl}><b>${t(k)}</b><span>${d(s)}</span></a></li>`).join('')}</ul>
-        <p class="dd-f">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','Drawing to strike-off') + l('quality/','Quality and sign-off')}${l('craft/','The craft')}${l('process/','Process')}</p>
+        <p class="dd-f">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','Drawing to strike-off') + l('quality/','Quality and sign-off') + l('workshops/','Workshops')}${l('craft/','The craft')}${l('process/','Process')}</p>
       </div></div></li>
     <li>${l('bespoke/','Bespoke')}</li>
     <li>${l('hospitality/','Hospitality')}</li>
@@ -129,7 +129,7 @@ const nav = (up, lang = 'en') => {
 <div class="mnav" id="mnav" hidden>
   <div class="mn-g"><span class="mn-h">${t('What we make')}</span>${CRAFTS.map(([h, k]) => l(h, k)).join('')}${lang === 'fr' ? '' : l('collection/designs/','Rug designs')}</div>
   <div class="mn-g"><span class="mn-h">${t('Studio')}</span>${l('bespoke/','Bespoke development')}${l('hospitality/','Hospitality &amp; contract')}${l('collaborations/','Collaborations')}${l('projects/','Projects')}${l('trade/','Trade')}${l('about/','About the studio')}</div>
-  <p class="mn-s">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','Drawing to strike-off') + l('quality/','Quality and sign-off')}${l('craft/','The craft')}${l('materials/','Materials')}${l('process/','Process')}${l('contact/','Contact')}<a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener">Instagram</a></p>
+  <p class="mn-s">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','Drawing to strike-off') + l('quality/','Quality and sign-off') + l('workshops/','Workshops')}${l('craft/','The craft')}${l('materials/','Materials')}${l('process/','Process')}${l('contact/','Contact')}<a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener">Instagram</a></p>
   <a href="${up}contact/" class="cta">${t('Start a project')} <span>→</span></a>
 </div><!-- /mnav -->`;
 };
@@ -186,39 +186,52 @@ const quoteDrawer = up => `
 <!-- quote-drawer -->
 <dialog class="qd" id="quoteDrawer" aria-labelledby="qdTitle">
 <div class="qd-in">
-  <div class="qd-hd"><div><span class="lb">Trade enquiry</span><h2 id="qdTitle">Request a project quote</h2></div><button type="button" class="qd-x" data-qd-close aria-label="Close">×</button></div>
-  <p class="bd-s">Your name, email, what you need and a line of brief are enough to start. We reply individually with questions on construction and material and, where there is enough to go on, an initial cost range. No fixed minimum order.</p>
+  <div class="qd-hd"><div><span class="lb">Trade enquiry</span><h2 id="qdTitle">Request a free 5-day make-ability review</h2></div><button type="button" class="qd-x" data-qd-close aria-label="Close">×</button></div>
+  <p class="bd-s">Send the drawing and the sizes. Within five working days we return a written review: whether it can be made by hand, the technique and materials, the risks, what to sample first and, where there is enough to go on, an indicative range. A mutual NDA is available before you share files.</p>
   <form class="fx" id="quoteForm" action="${QUOTE_ENDPOINT}" method="post" data-enquiry data-endpoint="${QUOTE_ENDPOINT}" data-confirm novalidate>
     <input type="hidden" name="form_type" value="quote_drawer">
+    <fieldset class="f qd-rt"><legend>Request</legend>
+      <label><input type="radio" name="request_type" value="Free make-ability review" checked> Free 5-day make-ability review</label>
+      <label><input type="radio" name="request_type" value="Paid strike-off or sample kit"> Paid strike-off or sample kit</label>
+    </fieldset>
+    <div class="row">
+      <div class="f"><label for="q-sf">Surface</label>
+        <select id="q-sf" name="surface"><option value="">Select</option><option>Walls</option><option>Beds and seating</option><option>Floors</option><option>Furniture surfaces</option><option>Several</option></select></div>
+      <div class="f"><label for="q-se">Primary craft *</label>
+        <select id="q-se" name="sector" required><option value="">Select</option><option value="embroidery">Embroidery</option><option value="wall-panels">Embroidered wall panels</option><option value="headboards">Headboards</option><option value="rug">Rugs and flatweaves</option><option value="leather">Leather or hide</option><option value="inlay">Bone or mother-of-pearl inlay</option><option value="stone">Stone inlay</option><option value="wall-works">Paper relief, print or wall works</option><option value="several">Several of these</option></select></div>
+    </div>
+    <div class="row">
+      <div class="f"><label for="q-dm">Dimensions</label><input id="q-dm" name="dimensions" type="text" maxlength="120" placeholder="2400 × 1200 mm, or 3 × 4 m"></div>
+      <div class="f"><label for="q-qt">Quantity or room count</label><input id="q-qt" name="quantity" type="text" maxlength="80" placeholder="1 panel, 140 keys, 12 rugs"></div>
+    </div>
+    <div class="row">
+      <div class="f"><label for="q-tl">Target delivery window</label>
+        <select id="q-tl" name="timeline"><option value="">Select</option><option>Within 3 months</option><option>3–6 months</option><option>6–12 months</option><option>Over 12 months</option><option>Budgeting or concept stage</option></select></div>
+      <div class="f"><label for="q-ic">Preferred Incoterm</label>
+        <select id="q-ic" name="incoterm"><option value="">Not sure yet</option><option>EXW (ex-works)</option><option>FCA (air)</option><option>CIP (air, to destination)</option><option>FOB (sea)</option><option>CIF (sea, to destination port)</option></select></div>
+    </div>
+    <div class="f"><label for="q-fl">Drawing link</label><input id="q-fl" name="files_link" type="text" inputmode="url" maxlength="500" placeholder="WeTransfer, Dropbox or Google Drive"></div>
+    <div class="f"><label for="q-ms">The brief *</label><textarea id="q-ms" name="brief" required maxlength="3000" rows="3" placeholder="One or two lines: the room, the surface, the look."></textarea></div>
+    <label class="qd-nda"><input type="checkbox" name="nda_requested" value="Yes"> Send me a mutual NDA before I share drawings</label>
     <div class="row">
       <div class="f"><label for="q-n">Name *</label><input id="q-n" name="name" type="text" required autocomplete="name" maxlength="120"></div>
-      <div class="f"><label for="q-em">Email *</label><input id="q-em" name="email" type="email" required autocomplete="email" maxlength="160"></div>
+      <div class="f"><label for="q-em">Work email *</label><input id="q-em" name="email" type="email" required autocomplete="email" maxlength="160"></div>
     </div>
     <div class="row">
-      <div class="f"><label for="q-st">Studio or company</label><input id="q-st" name="studio" type="text" autocomplete="organization" maxlength="160"></div>
-      <div class="f"><label for="q-pt">Project</label>
-        <select id="q-pt" name="project_type"><option value="">Select</option><option>Hotel or resort</option><option>Villa or residence</option><option>Restaurant, bar or club</option><option>Serviced apartments</option><option>Office, retail or yacht</option><option>Other</option></select></div>
+      <div class="f"><label for="q-st">Studio or consultancy</label><input id="q-st" name="studio" type="text" autocomplete="organization" maxlength="160"></div>
+      <div class="f"><label for="q-dp">City and country</label><input id="q-dp" name="destination" type="text" maxlength="120" placeholder="Dubai, UAE"></div>
     </div>
-    <div class="row">
-      <div class="f"><label for="q-se">What you need *</label>
-        <select id="q-se" name="sector" required><option value="">Select</option><option value="rug">Rugs</option><option value="wall-panels">Wall panels</option><option value="headboards">Headboards</option><option value="embroidery">Embroidered fabric</option><option value="leather">Leather or hide</option><option value="stone">Stone inlay</option><option value="inlay">Inlay furniture</option><option value="wall-works">Wall works or wall art</option><option value="several">Several of these</option></select></div>
-      <div class="f"><label for="q-qt">Scale</label><input id="q-qt" name="quantity" type="text" maxlength="80" placeholder="140 keys, 60 m² of wall, 12 rugs"></div>
-    </div>
-    <div class="row">
-      <div class="f"><label for="q-tl">On site by</label>
-        <select id="q-tl" name="timeline"><option value="">Select</option><option>Within 3 months</option><option>3–6 months</option><option>6–12 months</option><option>Over 12 months</option><option>Budgeting or concept stage</option></select></div>
-      <div class="f"><label for="q-dp">Destination</label><input id="q-dp" name="destination" type="text" maxlength="120" placeholder="City, country or port"></div>
-    </div>
-    <div class="f"><label for="q-ms">The brief *</label><textarea id="q-ms" name="brief" required maxlength="3000" rows="3" placeholder="One or two lines is enough. Add a link to drawings below if you have them."></textarea></div>
-    <div class="f"><label for="q-fl">Link to drawings or BOQ</label><input id="q-fl" name="files_link" type="text" inputmode="url" maxlength="500" placeholder="WeTransfer, Dropbox or Google Drive"></div>
-    <button type="submit" class="cta" style="justify-content:center">Request the quote <span>→</span></button>
+    <div class="f"><label for="q-pt">Project type</label>
+      <select id="q-pt" name="project_type"><option value="">Select</option><option>Hotel or resort</option><option>Villa or residence</option><option>Restaurant, bar or club</option><option>Serviced apartments</option><option>Office, retail or yacht</option><option>Art programme</option><option>Other</option></select></div>
+    <button type="submit" class="cta" style="justify-content:center">Send for review <span>→</span></button>
+    <p class="qd-acc">Contracted &amp; exported by Art Avenue Pvt. Ltd. · Written make-ability review in 5 working days</p>
     <p class="f-status" id="quoteFormStatus" role="status" aria-live="polite"></p>
   </form>
-  <p class="qd-alt">Prefer the full brief? <a href="${up}contact/">Open the project form</a>. Need samples or technical sheets? <a href="${up}samples/">Samples and specification</a>.</p>
+  <p class="qd-alt">Prefer the full brief? <a href="${up}contact/">Open the project form</a>. Strike-offs, sample kits and technical sheets: <a href="${up}samples/">samples and specification</a>.</p>
 </div>
 </dialog>
-<script defer src="${up}assets/js/enquiry.js?v=9"></script>
-<script defer src="${up}assets/js/quote.js?v=1"></script>
+<script defer src="${up}assets/js/enquiry.js?v=10"></script>
+<script defer src="${up}assets/js/quote.js?v=2"></script>
 <!-- /quote-drawer -->`;
 
 const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (FOOT_FR[k] || k) : k; return `
@@ -228,7 +241,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <h4 aria-level="2">ARTILIER</h4>
       <p>${lang === 'fr'
         ? 'Art. Made Material. Studio d’artisanat d’art à New Delhi. Tapis, broderie à la main, cuir et pierre, réalisés à la commande pour les designers, architectes et galeries — une pièce unique ou une collection entière, sur nos dessins ou les vôtres.'
-        : 'Art. Made Material. A master craft studio in New Delhi. Rugs, hand embroidery, leather, stone, inlay furniture and wall works, made to commission for designers, architects and galleries — one piece or a full collection, from our designs or yours. Design objects follow.'}</p>
+        : 'Art. Made Material. Hand-made surfaces for interiors, developed from your drawing. The architectural surface studio of Art Avenue Pvt. Ltd. Embroidered walls and headboards, rugs, hide and inlay, proved in a strike-off you approve. Trade only.'}</p>
     </div>
     <div class="f-col"><h5 aria-level="3">${T('Collection')}</h5><ul>
       <li><a href="${up}collection/hand-knotted/">${T('Hand-knotted rugs')}</a></li>
@@ -248,6 +261,9 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="${up}bespoke/">${T('Bespoke development')}</a></li>
       <li><a href="${up}collaborations/">${T('Collaborations')}</a></li>
       <li><a href="${up}hospitality/">${T('Hospitality &amp; contract')}</a></li>
+      <li><a href="${up}development/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('Drawing to strike-off')}</a></li>
+      <li><a href="${up}quality/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('Quality and sign-off')}</a></li>
+      <li><a href="${up}workshops/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('Workshops')}</a></li>
       <li><a href="${up}process/">${T('Process')}</a></li>
       <li><a href="${up}craft/">${T('The craft')}</a></li>
       <li><a href="${up}projects/">${T('Projects')}</a></li>
@@ -274,7 +290,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
     </ul></div>
   </div>
   <div class="f-bot">
-    <span>${T('© 2026 ARTILIER — a studio of Art Avenue Pvt. Ltd.')}</span>
+    <span>${T('© 2026 ARTILIER — a studio of Art Avenue Pvt. Ltd.')} · CIN U17299RJ2021PTC077415</span>
     <span>${T('New Delhi · Made by hand across India')}</span>
     <span>${T('Trade only · Made to order, sized to each project')}</span>
     <span><a href="${up}privacy/">${T('Privacy notice')}</a> · <a href="#cookie-settings" data-consent-open>${T('Cookie settings')}</a></span>
@@ -340,15 +356,15 @@ const slotImg = (id, ph, up, eager = false, sizes = 'grid') => {
 const ORG = {
   '@type':'Organization','@id':`${HOST}/#organization`,'name':'ARTILIER','alternateName':['Artilier'],'url':`${HOST}/`,
   'email':'studio@artilier.co','sameAs':['https://www.linkedin.com/company/artilier/','https://www.instagram.com/artilier.co/','https://www.pinterest.com/artilierco/','https://www.facebook.com/artilier.co','https://www.behance.net/artilierstudio1'],
-  'description':"A master craft studio in New Delhi. Rugs, hand embroidery, leather, stone, inlay furniture and wall works, made to commission for designers, architects and galleries — one piece or a full collection, from our designs or yours. Design objects follow.",
-  'founder':{'@type':'Person','name':'Ankit Vijaivargia','jobTitle':'Founder — Manufacturing & Development','sameAs':['https://www.linkedin.com/in/ankitvijaivargia/']},
-  'employee':{'@type':'Person','name':'Payal Samal','jobTitle':'Design Head — Interior Designer'},
+  'description':"Hand-made surfaces for interiors, developed from your drawing. ARTILIER is the architectural surface studio of Art Avenue Pvt. Ltd., which contracts, invoices and exports every order: embroidered wall panels and headboards first, then rugs, hide, inlay and other surface work, proved in a strike-off before production. Trade only.",
+  'founder':[{'@type':'Person','name':'Ankit Vijaivargia','jobTitle':'Founder — Commercial, Manufacturing & Development','sameAs':['https://www.linkedin.com/in/ankitvijaivargia/']},{'@type':'Person','name':'Payal Samal','jobTitle':'Co-Founder and Design Head — Interior Designer'}],
+
   'address':{'@type':'PostalAddress','addressLocality':'New Delhi','addressCountry':'IN'},
   'telephone':'+91-98280-30095',
   'areaServed':['United Arab Emirates','Saudi Arabia','United Kingdom','United States','France'].map(n=>({'@type':'Country','name':n})),
   'logo':{'@type':'ImageObject','url':`${HOST}/assets/brand/artilier-logo-512.png`,'contentUrl':`${HOST}/assets/brand/artilier-logo-512.png`,'width':512,'height':512,'caption':'ARTILIER'},
   'slogan':'Art. Made Material.',
-  'parentOrganization':{'@type':'Organization','name':'Art Avenue Pvt. Ltd.','address':{'@type':'PostalAddress','addressLocality':'New Delhi','addressCountry':'IN'}},
+  'parentOrganization':{'@type':'Organization','name':'Art Avenue Pvt. Ltd.','legalName':'Art Avenue Private Limited','identifier':{'@type':'PropertyValue','propertyID':'CIN','value':'U17299RJ2021PTC077415'},'foundingDate':'2021-10-07','address':{'@type':'PostalAddress','addressCountry':'IN'}},
   'contactPoint':{'@type':'ContactPoint','contactType':'Trade enquiries','email':'studio@artilier.co','url':`${HOST}/contact/`,'areaServed':'Worldwide','availableLanguage':['English']},
   'knowsAbout':['hand-knotted rugs','hand-tufted rugs','flatweave rugs','custom rug development','bespoke rugs for interior designers','rug design collaboration','custom rugs for hospitality projects','hand embroidery','bespoke embroidered wall panels','embroidered upholstery and soft furnishings','hand-embroidered wallcoverings','embroidered wallcoverings','zardozi embroidery','zari embroidery','aari embroidery','raffia embroidery','embroidered headboards','bespoke embroidery for interior designers','semi-precious stone inlay','stone and shell inlay','mother-of-pearl inlay','mother-of-pearl inlay furniture','bone inlay furniture','pietra dura','inlaid stone table tops','bespoke stone furniture','bespoke wall art','relief wall panels','wall sculpture','ceramic wall art','straw marquetry','bamboo marquetry','mother-of-pearl cladding','selenite','stone mosaic','stone carving','wood carving','metal cladding','papier-mâché','parchment cladding']
 };
