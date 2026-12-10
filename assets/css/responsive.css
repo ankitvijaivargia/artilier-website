@@ -28,7 +28,7 @@
    The base sheet collapses these to one column at 1080; at this width there is
    still enough measure for the two-column editorial pairing. */
 @media(min-width:901px) and (max-width:1080px){
-  .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:end}
+  .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center}
   .hero-l{padding-bottom:clamp(20px,3vw,40px)}
   .hero-r{margin-top:0}
   .mi{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
