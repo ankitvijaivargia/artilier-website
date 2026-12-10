@@ -48,6 +48,9 @@ R12 = re.compile(r"within (1|one) working day|within 24 hours|1-working-day|repl
 # Human voice (approved 10 Dec 2026): no fixed review times, no guarantees,
 # no remake promises, no "make-ability" product language.
 R14 = re.compile(r"\b(\d+|one|two|three|four|five|ten)[ -]working[ -]days?\b|\b\d+-day review|make-ability|\bremake|\bremade\b|Nothing else\.", I)
+# Approved by the owner 10 Dec 2026: the remake-at-cost promise on /quality/, tied
+# to the agreed specification and the approved reference sample.
+R14_OK = re.compile(r"\bcorrects or remakes it at its own cost\b", I)
 R14_GUAR = re.compile(r"guarantee", I)
 R14_GUAR_OK = re.compile(r"not a guarantee|no guarantee|without guarantee|does not guarantee|cannot guarantee|can.t guarantee", I)
 R13 = re.compile(r"(?<!first as )\bArt Avenue\b(?! Pvt\b| Private Limited)")   # (sentences split after "Pvt.")             # full company name only
@@ -125,7 +128,7 @@ def check(url, html):
         if R11.search(s): B.append('R-11 DDP: ' + short)
         if R12.search(s): B.append('R-12 unapproved reply-time promise: ' + short)
         if R13.search(s): B.append('R-13 company name shortened: ' + short)
-        if R14.search(s) or (R14_GUAR.search(s) and not R14_GUAR_OK.search(s) and not R03_JOIN.search(s)): B.append('R-14 fixed promise: ' + short)
+        if (R14.search(s) and not R14_OK.search(s)) or (R14_GUAR.search(s) and not R14_GUAR_OK.search(s) and not R03_JOIN.search(s)): B.append('R-14 fixed promise: ' + short)
     return B, W
 
 # One failing and one passing sentence per rule (Stage 6 §4), taken from the
@@ -161,6 +164,7 @@ CASES = [
   ('/', 'A free make-ability review within five working days.', 'R-14', True),
   ('/', 'We read every enquiry ourselves and reply personally.', 'R-14', False),
   ('/quality/', 'We correct it or remake it.', 'R-14', True),
+  ('/quality/', 'If a piece falls outside the agreed specification against the approved reference sample, Art Avenue Pvt. Ltd. corrects or remakes it at its own cost.', 'R-14', False),
   ('/quality/', 'Arranging a test is not a guarantee of a result.', 'R-14', False),
 ]
 def selftest():

@@ -115,7 +115,7 @@ const nav = (up, lang = 'en') => {
     <li class="dd"><button type="button" class="dd-t" aria-expanded="false" aria-controls="dd-crafts">${t('What we make')}<span aria-hidden="true"></span></button>
       <div class="dd-p" id="dd-crafts"><div class="dd-in">
         <ul class="dd-l">${CRAFTS.map(([h, k, s]) => `<li><a href="${up}${h}"${hl}><b>${t(k)}</b><span>${d(s)}</span></a></li>`).join('')}</ul>
-        <p class="dd-f">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','How we work') + l('quality/','Samples and the finished work') + l('workshops/','Workshops')}${l('craft/','The craft')}${l('process/','Process')}</p>
+        <p class="dd-f">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','How we work') + l('quality/','Studio samples and finished work') + l('workshops/','Workshops')}${l('craft/','The craft')}${l('process/','Process')}</p>
       </div></div></li>
     <li>${l('bespoke/','Bespoke')}</li>
     <li>${l('hospitality/','Hospitality')}</li>
@@ -129,7 +129,7 @@ const nav = (up, lang = 'en') => {
 <div class="mnav" id="mnav" hidden>
   <div class="mn-g"><span class="mn-h">${t('What we make')}</span>${CRAFTS.map(([h, k]) => l(h, k)).join('')}${lang === 'fr' ? '' : l('collection/designs/','Rug designs')}</div>
   <div class="mn-g"><span class="mn-h">${t('Studio')}</span>${l('bespoke/','Bespoke development')}${l('hospitality/','Hospitality &amp; contract')}${l('collaborations/','Collaborations')}${l('projects/','Projects')}${l('trade/','Trade')}${l('about/','About the studio')}</div>
-  <p class="mn-s">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','How we work') + l('quality/','Samples and the finished work') + l('workshops/','Workshops')}${l('craft/','The craft')}${l('materials/','Materials')}${l('process/','Process')}${l('contact/','Contact')}<a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener">Instagram</a></p>
+  <p class="mn-s">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','How we work') + l('quality/','Studio samples and finished work') + l('workshops/','Workshops')}${l('craft/','The craft')}${l('materials/','Materials')}${l('process/','Process')}${l('contact/','Contact')}<a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener">Instagram</a></p>
   <a href="${up}contact/" class="cta">${t('Discuss a project')} <span>→</span></a>
 </div><!-- /mnav -->`;
 };
@@ -241,7 +241,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="${up}collaborations/">${T('Collaborations')}</a></li>
       <li><a href="${up}hospitality/">${T('Hospitality &amp; contract')}</a></li>
       <li><a href="${up}development/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('How we work')}</a></li>
-      <li><a href="${up}quality/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('Samples and the finished work')}</a></li>
+      <li><a href="${up}quality/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('Studio samples and finished work')}</a></li>
       <li><a href="${up}workshops/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('Workshops')}</a></li>
       <li><a href="${up}process/">${T('Process')}</a></li>
       <li><a href="${up}craft/">${T('The craft')}</a></li>
@@ -254,7 +254,6 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="${up}trade/uae/">${T('UAE')}</a></li>
       <li><a href="${up}trade/saudi-arabia/">${T('Saudi Arabia')}</a></li>
       <li><a href="${up}trade/uk/">${T('United Kingdom')}</a></li>
-      <li><a href="${up}trade/us/">${T('United States')}</a></li>
       <li><a href="${up}trade/europe/">${T('Europe')}</a></li>
       <li><a href="${up}trade/india/">${T('India')}</a></li>
       <li><a href="${up}fr/" hreflang="fr" lang="fr">Français</a></li>
@@ -340,7 +339,7 @@ const ORG = {
 
   'address':{'@type':'PostalAddress','addressLocality':'New Delhi','addressCountry':'IN'},
   'telephone':'+91-98280-30095',
-  'areaServed':['United Arab Emirates','Saudi Arabia','United Kingdom','United States','France'].map(n=>({'@type':'Country','name':n})),
+  'areaServed':['United Arab Emirates','Saudi Arabia','United Kingdom','France','India'].map(n=>({'@type':'Country','name':n})),
   'logo':{'@type':'ImageObject','url':`${HOST}/assets/brand/artilier-logo-512.png`,'contentUrl':`${HOST}/assets/brand/artilier-logo-512.png`,'width':512,'height':512,'caption':'ARTILIER'},
   'slogan':'Art. Made Material.',
   'parentOrganization':{'@type':'Organization','name':'Art Avenue Pvt. Ltd.','legalName':'Art Avenue Private Limited','identifier':{'@type':'PropertyValue','propertyID':'CIN','value':'U17299RJ2021PTC077415'},'foundingDate':'2021-10-07','address':{'@type':'PostalAddress','addressCountry':'IN'}},

@@ -4,7 +4,7 @@
     "src": "b1.mp4?v=3",
     "poster": "/assets/media/b1-poster.webp?v=2",
     "alt": "Finished rugs laid out for inspection",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "bs1": {
     "src": "bs1.webp?v=2",
@@ -22,14 +22,14 @@
       800,
       1200
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "bs2": {
     "type": "video",
     "src": "bs2.mp4?v=2",
     "poster": "/assets/media/bs2-poster.webp?v=2",
     "alt": "Artisan working on a large checkerboard rug",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "bs3": {
     "src": "bs3.webp?v=2",
@@ -46,7 +46,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "cb1": {
     "src": "cb1.webp?v=2",
@@ -58,7 +58,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "cf1": {
     "src": "cf1.webp?v=2",
@@ -375,7 +375,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "cn2": {
     "src": "cn2.webp?v=2",
@@ -388,7 +388,7 @@
       800,
       1200
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "cn3": {
     "src": "cn3.webp?v=2",
@@ -400,7 +400,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "co1": {
     "src": "co1.webp?v=2",
@@ -704,14 +704,14 @@
     "src": "h2.mp4?v=2",
     "poster": "/assets/media/h2-poster.webp?v=2",
     "alt": "Artisans carving the pile to bring out the design",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "h2": {
     "type": "video",
     "src": "h1.mp4?v=2",
     "poster": "/assets/media/h1-poster.webp?v=2",
     "alt": "Rose-toned rug on the frame during production",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "h3": {
     "src": "h3.webp?v=2",
@@ -724,14 +724,14 @@
       800,
       1200
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "h4": {
     "type": "video",
     "src": "h4.mp4?v=2",
     "poster": "/assets/media/h4-poster.webp?v=2",
     "alt": "Rug designs laid out across the workshop floor",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "h5": {
     "src": "h5.webp?v=2",
@@ -743,7 +743,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "hero-2": {
     "src": "hero-2.webp?v=2",
@@ -755,28 +755,28 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "hero-3": {
     "type": "video",
     "src": "hero-3.mp4?v=3",
     "poster": "/assets/media/hero-3-poster.webp?v=2",
     "alt": "Washing and finishing the woven pile",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "hero-main": {
     "src": "hero-main.mp4?v=2",
     "type": "video",
     "alt": "Artisans hand-tufting a green botanical design",
     "poster": "/assets/media/hero-main-poster.webp?v=2",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "m1": {
     "type": "video",
     "src": "m1.mp4?v=3",
     "poster": "/assets/media/m1-poster.webp?v=2",
     "alt": "Rugs being washed at the workshop",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "m2": {
     "src": "m2.webp?v=2",
@@ -793,7 +793,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "m3": {
     "src": "m3.webp?v=2",
@@ -804,7 +804,7 @@
     "variants": [
       480
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "w1": {
     "src": "w1.webp?v=2",
@@ -822,14 +822,14 @@
       800,
       1200
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "w10": {
     "type": "video",
     "src": "w10.mp4?v=2",
     "poster": "/assets/media/w10-poster.webp?v=2",
     "alt": "Artisan working at a wooden frame loom",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "w13": {
     "src": "w13.webp?v=2",
@@ -846,7 +846,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "w19": {
     "src": "w19.webp?v=2",
@@ -863,21 +863,21 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "w2": {
     "type": "video",
     "src": "w2.mp4?v=2",
     "poster": "/assets/media/w2-poster.webp?v=2",
     "alt": "Red and pink warp threads dressed on the frame",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "w20": {
     "type": "video",
     "src": "w20.mp4?v=3",
     "poster": "/assets/media/w20-poster.webp?v=2",
     "alt": "Artisan tufting a blue botanical design",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "w3": {
     "type": "video",
@@ -889,7 +889,7 @@
     "src": "w3.mp4?v=3",
     "poster": "/assets/media/w3-poster.webp?v=2",
     "alt": "Weaver knotting row by row at the loom",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "w4": {
     "src": "w4.mp4?v=2",
@@ -897,14 +897,14 @@
     "alt": "Tufting gun working the design into the backing cloth",
     "facts": "Hand-tufted · wool pile",
     "poster": "/assets/media/w4-poster.webp?v=2",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "w6": {
     "type": "video",
     "src": "w6.mp4?v=3",
     "poster": "/assets/media/w6-poster.webp?v=2",
     "alt": "Close detail of warp threads under tension",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "w8": {
     "src": "w8.webp?v=2",
@@ -916,7 +916,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "w9": {
     "type": "video",
@@ -928,7 +928,7 @@
     "src": "w9.mp4?v=2",
     "poster": "/assets/media/w9-poster.webp?v=2",
     "alt": "Artisan working a large flowing multicoloured design",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "wd1": {
     "src": "wd1.webp?v=2",
@@ -958,7 +958,7 @@
     "poster": "/assets/media/e1-poster.webp?v=1",
     "alt": "Chenille loops worked with a hand-guided chain-stitch machine on a cream ground",
     "facts": "Aari · hand-guided chain stitch",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "e2": {
     "type": "image",
@@ -972,7 +972,7 @@
       800,
       1200
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "e3": {
     "type": "video",
@@ -980,7 +980,7 @@
     "poster": "/assets/media/e3-poster.webp?v=1",
     "alt": "Raffia cord coiled and stitched onto a ground stretched in a wooden frame",
     "facts": "Raffia · coiled and couched on the frame",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "e4": {
     "type": "video",
@@ -988,7 +988,7 @@
     "poster": "/assets/media/e4-poster.webp?v=1",
     "alt": "White cord stitched onto a woven ground with a hand-guided machine",
     "facts": "Cord and raffia · hand-guided stitching",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "e5": {
     "type": "video",
@@ -996,7 +996,7 @@
     "poster": "/assets/media/e5-poster.webp?v=1",
     "alt": "Metal thread and natural fibre worked by hand around a geometric motif",
     "facts": "Zardozi · metal thread by hand",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "e6": {
     "type": "video",
@@ -1004,7 +1004,7 @@
     "poster": "/assets/media/e6-poster.webp?v=1",
     "alt": "Two embroiderers stitching green leaves onto a large ivory panel on the frame",
     "facts": "Hand embroidery · large panel on the frame",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "e7": {
     "type": "video",
@@ -1012,7 +1012,7 @@
     "poster": "/assets/media/e7-poster.webp?v=1",
     "alt": "Slow pass across finished silver zari and zardozi work on a pale ground: wheat sheaves, scrolls and couched metal thread",
     "facts": "Zari and zardozi · finished detail",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "e8": {
     "type": "video",
@@ -1020,7 +1020,7 @@
     "poster": "/assets/media/e8-poster.webp?v=1",
     "alt": "A finished embroidered panel in ivory and taupe: appliquéd shapes, raised loop work and couched line on a linen ground",
     "facts": "Finished panel · appliqué, loop work and couching",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "l1": {
     "type": "image",
@@ -1033,7 +1033,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "l2": {
     "type": "image",
@@ -1043,7 +1043,7 @@
     "w": 420,
     "h": 525,
     "variants": [],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "l3": {
     "type": "image",
@@ -1055,7 +1055,7 @@
     "variants": [
       480
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "l4": {
     "type": "image",
@@ -1067,7 +1067,7 @@
     "variants": [
       480
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "l5": {
     "type": "image",
@@ -1077,7 +1077,7 @@
     "w": 420,
     "h": 525,
     "variants": [],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "l6": {
     "type": "image",
@@ -1089,7 +1089,7 @@
     "variants": [
       480
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "l7": {
     "type": "image",
@@ -1099,7 +1099,7 @@
     "w": 420,
     "h": 525,
     "variants": [],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "l8": {
     "type": "image",
@@ -1109,7 +1109,7 @@
     "w": 340,
     "h": 425,
     "variants": [],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "hero-leather": {
     "type": "image",
@@ -1121,7 +1121,7 @@
     "variants": [
       480
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "e9": {
     "type": "image",
@@ -1135,7 +1135,7 @@
       800,
       1200
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "e10": {
     "type": "image",
@@ -1149,7 +1149,7 @@
       800,
       1200
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "l9": {
     "type": "image",
@@ -1162,7 +1162,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "st1": {
     "type": "image",
@@ -1174,7 +1174,7 @@
     "variants": [
       480
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "st2": {
     "type": "image",
@@ -1186,7 +1186,7 @@
     "variants": [
       480
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "st3": {
     "type": "image",
@@ -1196,7 +1196,7 @@
     "w": 400,
     "h": 400,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "st4": {
     "type": "image",
@@ -1206,7 +1206,7 @@
     "w": 320,
     "h": 320,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "st5": {
     "type": "image",
@@ -1216,7 +1216,7 @@
     "w": 440,
     "h": 430,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "st6": {
     "type": "image",
@@ -1228,7 +1228,7 @@
     "variants": [
       480
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "st7": {
     "type": "image",
@@ -1238,7 +1238,7 @@
     "w": 380,
     "h": 260,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "st8": {
     "type": "image",
@@ -1248,7 +1248,7 @@
     "w": 480,
     "h": 320,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "st9": {
     "type": "image",
@@ -1258,7 +1258,7 @@
     "w": 290,
     "h": 205,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "st10": {
     "type": "image",
@@ -1268,7 +1268,7 @@
     "w": 260,
     "h": 200,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "st11": {
     "type": "image",
@@ -1278,7 +1278,7 @@
     "w": 200,
     "h": 200,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "pj-germany-1": {
     "src": "pj-germany-1.webp?v=1",
@@ -1289,7 +1289,7 @@
     "variants": [
       480
     ],
-    "evidence": "Our commission · Germany, 2025"
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-2": {
     "src": "pj-germany-2.webp?v=1",
@@ -1301,7 +1301,7 @@
       480,
       800
     ],
-    "evidence": "Our commission · Germany, 2025"
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-3": {
     "src": "pj-germany-3.webp?v=1",
@@ -1313,7 +1313,7 @@
       480,
       800
     ],
-    "evidence": "Our commission · Germany, 2025"
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-4": {
     "src": "pj-germany-4.webp?v=1",
@@ -1325,14 +1325,14 @@
       480,
       800
     ],
-    "evidence": "Our commission · Germany, 2025"
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-v1": {
     "type": "video",
     "src": "pj-germany-v1.mp4?v=1",
     "poster": "/assets/media/pj-germany-v1-poster.webp?v=1",
     "alt": "Moving along an embroidered wall panel on the frame",
-    "evidence": "Our commission · Germany, 2025"
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-5": {
     "src": "pj-germany-5.webp?v=1",
@@ -1344,7 +1344,7 @@
       480,
       800
     ],
-    "evidence": "Our commission · Germany, 2025"
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-6": {
     "src": "pj-germany-6.webp?v=1",
@@ -1357,7 +1357,7 @@
       800,
       1200
     ],
-    "evidence": "Our commission · Germany, 2025"
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-7": {
     "src": "pj-germany-7.webp?v=1",
@@ -1369,7 +1369,7 @@
       480,
       800
     ],
-    "evidence": "Our commission · Germany, 2025"
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-8": {
     "src": "pj-germany-8.webp?v=1",
@@ -1381,7 +1381,7 @@
       480,
       800
     ],
-    "evidence": "Our commission · Germany, 2025"
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "pj-germany-9": {
     "src": "pj-germany-9.webp?v=1",
@@ -1393,7 +1393,7 @@
       480,
       800
     ],
-    "evidence": "Our commission · Germany, 2025"
+    "evidence": "Made by the studio for a design practice · Germany · 2025"
   },
   "ww1": {
     "type": "image",
@@ -1403,7 +1403,7 @@
     "w": 448,
     "h": 431,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww2": {
     "type": "image",
@@ -1413,7 +1413,7 @@
     "w": 356,
     "h": 563,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww3": {
     "type": "image",
@@ -1425,7 +1425,7 @@
     "variants": [
       480
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww4": {
     "type": "image",
@@ -1435,7 +1435,7 @@
     "w": 418,
     "h": 218,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww5": {
     "type": "image",
@@ -1447,7 +1447,7 @@
     "variants": [
       480
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww6": {
     "type": "image",
@@ -1457,7 +1457,7 @@
     "w": 423,
     "h": 435,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww7": {
     "type": "image",
@@ -1467,7 +1467,7 @@
     "w": 300,
     "h": 416,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww8": {
     "type": "image",
@@ -1477,7 +1477,7 @@
     "w": 480,
     "h": 416,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww9": {
     "type": "image",
@@ -1489,7 +1489,7 @@
     "variants": [
       480
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww10": {
     "type": "image",
@@ -1502,7 +1502,7 @@
       480,
       800
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww11": {
     "type": "image",
@@ -1515,7 +1515,7 @@
       480,
       800
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww12": {
     "type": "image",
@@ -1528,7 +1528,7 @@
       480,
       800
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww13": {
     "type": "image",
@@ -1541,7 +1541,7 @@
       480,
       800
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww14": {
     "type": "image",
@@ -1554,7 +1554,7 @@
       480,
       800
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww15": {
     "type": "image",
@@ -1567,7 +1567,7 @@
       480,
       800
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww16": {
     "type": "image",
@@ -1580,7 +1580,7 @@
       480,
       800
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww17": {
     "type": "image",
@@ -1593,7 +1593,7 @@
       480,
       800
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww18": {
     "type": "image",
@@ -1605,7 +1605,7 @@
     "variants": [
       480
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww19": {
     "type": "image",
@@ -1618,7 +1618,7 @@
       480,
       800
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww20": {
     "type": "image",
@@ -1630,7 +1630,7 @@
     "variants": [
       480
     ],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww22": {
     "type": "image",
@@ -1640,7 +1640,7 @@
     "w": 384,
     "h": 720,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "ww23": {
     "type": "image",
@@ -1650,7 +1650,7 @@
     "w": 468,
     "h": 448,
     "variants": [],
-    "evidence": "Workshop reference · made before ARTILIER"
+    "evidence": "Workshop technique reference · made before ARTILIER"
   },
   "in1": {
     "type": "image",
@@ -1664,7 +1664,7 @@
       800,
       1200
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "in7": {
     "type": "image",
@@ -1678,7 +1678,7 @@
       800,
       1200
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "in8": {
     "type": "image",
@@ -1691,7 +1691,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "in10": {
     "type": "image",
@@ -1704,7 +1704,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "in12": {
     "type": "image",
@@ -1716,35 +1716,35 @@
     "variants": [
       480
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "inv1": {
     "type": "video",
     "src": "inv1.mp4?v=1",
     "poster": "/assets/media/inv1-poster.webp?v=1",
     "alt": "Bedside chest in navy trellis bone inlay, turned on the workshop floor",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "inv2": {
     "type": "video",
     "src": "inv2.mp4?v=1",
     "poster": "/assets/media/inv2-poster.webp?v=1",
     "alt": "Waterfall console in mother-of-pearl floral inlay on a terracotta ground",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "inv3": {
     "type": "video",
     "src": "inv3.mp4?v=1",
     "poster": "/assets/media/inv3-poster.webp?v=1",
     "alt": "Waterfall console in black and white striped inlay",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "inv4": {
     "type": "video",
     "src": "inv4.mp4?v=1",
     "poster": "/assets/media/inv4-poster.webp?v=1",
     "alt": "Bedside chest in mother-of-pearl leaf inlay on a teal ground",
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "ip1": {
     "type": "image",
@@ -1754,7 +1754,7 @@
     "w": 435,
     "h": 436,
     "variants": [],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "ip2": {
     "type": "image",
@@ -1764,7 +1764,7 @@
     "w": 407,
     "h": 407,
     "variants": [],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "ip3": {
     "type": "image",
@@ -1774,7 +1774,7 @@
     "w": 305,
     "h": 305,
     "variants": [],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "ip4": {
     "type": "image",
@@ -1784,7 +1784,7 @@
     "w": 283,
     "h": 283,
     "variants": [],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "ip5": {
     "type": "image",
@@ -1794,7 +1794,7 @@
     "w": 456,
     "h": 456,
     "variants": [],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "ip6": {
     "type": "image",
@@ -1804,7 +1804,7 @@
     "w": 359,
     "h": 359,
     "variants": [],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "ip7": {
     "type": "image",
@@ -1814,7 +1814,7 @@
     "w": 309,
     "h": 309,
     "variants": [],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "ip8": {
     "type": "image",
@@ -1826,7 +1826,7 @@
     "variants": [
       480
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "if1": {
     "type": "image",
@@ -1838,7 +1838,7 @@
     "variants": [
       480
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "if2": {
     "type": "image",
@@ -1850,7 +1850,7 @@
     "variants": [
       480
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "if3": {
     "type": "image",
@@ -1863,7 +1863,7 @@
       480,
       800
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "if4": {
     "type": "image",
@@ -1875,7 +1875,7 @@
     "variants": [
       480
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "ihero": {
     "type": "image",
@@ -1889,7 +1889,7 @@
       800,
       1200
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   },
   "hero-inlay": {
     "type": "image",
@@ -1903,6 +1903,6 @@
       800,
       1200
     ],
-    "evidence": "From the workshops we work with"
+    "evidence": "Workshop technique reference"
   }
 }
