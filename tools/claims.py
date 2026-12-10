@@ -50,7 +50,7 @@ R12 = re.compile(r"within (1|one) working day|within 24 hours|1-working-day|repl
 R14 = re.compile(r"\b(\d+|one|two|three|four|five|ten)[ -]working[ -]days?\b|\b\d+-day review|make-ability|\bremake|\bremade\b|Nothing else\.", I)
 R14_GUAR = re.compile(r"guarantee", I)
 R14_GUAR_OK = re.compile(r"not a guarantee|no guarantee|without guarantee|does not guarantee|cannot guarantee|can.t guarantee", I)
-R13 = re.compile(r"\bArt Avenue\b(?! Pvt\b| Private Limited)")   # (sentences split after "Pvt.")             # full company name only
+R13 = re.compile(r"(?<!first as )\bArt Avenue\b(?! Pvt\b| Private Limited)")   # (sentences split after "Pvt.")             # full company name only
 
 def sentences(html):
     b = BeautifulSoup(html, 'html.parser')
@@ -157,6 +157,7 @@ CASES = [
   ('/', 'We reply individually.', 'R-12', False),
   ('/about/', 'Art Avenue contracts every order.', 'R-13', True),
   ('/about/', 'Art Avenue Pvt. Ltd. contracts every order.', 'R-13', False),
+  ('/about/', 'Ankit has spent fifteen years making things, first as Art Avenue and, since 2021, as Art Avenue Pvt.', 'R-13', False),
   ('/', 'A free make-ability review within five working days.', 'R-14', True),
   ('/', 'We read every enquiry ourselves and reply personally.', 'R-14', False),
   ('/quality/', 'We correct it or remake it.', 'R-14', True),

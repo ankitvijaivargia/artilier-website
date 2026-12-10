@@ -106,7 +106,7 @@ const bespoke = page({
   <div class="mats">
     <div>Yarn samples <span>Approved in hand</span></div>
     <div>Colour trials <span>Against your scheme</span></div>
-    <div>Woven strike-off <span>Sized to the design · 2–3 weeks · credited against the order</span></div>
+    <div>Woven strike-off <span>Sized to the design · 2–3 weeks</span></div>
     <div>Initial cost range <span>Once there is enough information</span></div>
     <div>Lead time <span>Usually 6–12 weeks from strike-off approval</span></div>
     <div>Minimum order <span>None — single pieces welcome</span></div>
@@ -173,7 +173,7 @@ const trade = page({
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Costing</span><h2 class="d2">What we can say,<br>and <span class="it">when.</span></h2></div>
-  <p class="bd">There is no minimum order — we make single pieces as readily as multi-rug schedules. A woven strike-off takes 2–3 weeks once the design or sketch is approved, and its cost is credited against the order. Lead times usually run 6–12 weeks from strike-off approval, extending to six months in some cases. Costing follows once construction, materials, dimensions and sampling requirements are understood, and becomes more precise as the artwork is resolved. Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and rugs are usually shipped rolled. Hand-made production can vary with construction, yarn availability and loom capacity, and we communicate changes as they arise. See <a href="${up}process/">the process</a> for where each of those decisions is taken.</p></div>
+  <p class="bd">There is no minimum order — we make single pieces as readily as multi-rug schedules. A woven strike-off takes 2–3 weeks once the design or sketch is approved. Lead times usually run 6–12 weeks from strike-off approval, extending to six months in some cases. Costing follows once construction, materials, dimensions and sampling requirements are understood, and becomes more precise as the artwork is resolved. Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and rugs are usually shipped rolled. Hand-made production can vary with construction, yarn availability and loom capacity, and we communicate changes as they arise. See <a href="${up}process/">the process</a> for where each of those decisions is taken.</p></div>
 </section>
 <section class="sec dark">
   <div class="sec-hd"><div><span class="lb">Who we work with</span><h2 class="d2">Practices, not<br><span class="it">shoppers.</span></h2></div>
@@ -230,7 +230,7 @@ ${relatedBlock([['collection/hand-knotted/','Hand-knotted designs'],['collection
 const PROC = [
   ['01','The idea','A drawing, a photograph, a material or an idea that isn’t a design yet. A mutual NDA first, if you ask for one.'],
   ['02','The conversation','We talk about what the piece needs to do, which crafts could carry it, and what might be difficult. We speak to the workshops and come back with our view and a rough idea of cost.'],
-  ['03','A sample, usually','A paid sample or material trial in the real technique. Some ideas need more than one round. The fee includes courier and is credited against the order if the project goes ahead.'],
+  ['03','A sample, usually','A paid sample or material trial in the real technique. Some ideas need more than one round. The fee includes courier. Whether it counts towards the order depends on the piece, and we agree that with you.'],
   ['04','Agreeing it','If the sample is right and the project makes sense, we agree quantities, price, timing and terms in a quotation. We keep a matching piece of the approved sample.'],
   ['05','Making it','Made in the workshop suited to the craft, to the sample you approved. Hand-made pieces vary a little from one to the next; the sample shows how much.'],
   ['06','Sending it','Packed for export, with documents and freight arranged through Art Avenue Pvt. Ltd. Installation is by your appointed contractor.']
@@ -260,7 +260,7 @@ const process = page({
     <div><b>Leather &amp; hide</b><span>2–4 months; up to 6 months for complex designs</span></div>
     <div><b>Stone &amp; inlay</b><span>6–8 weeks after sample approval</span></div>
     <div><b>Wall works</b><span>4–12 weeks from sample approval, depending on the material</span></div>
-    <div><b>Strike-off</b><span>For rugs, 2–3 weeks once the design is approved, its cost credited against the order</span></div>
+    <div><b>Strike-off</b><span>For rugs, 2–3 weeks once the design is approved</span></div>
   </div>
 </section>
 <section class="sec">
@@ -333,7 +333,7 @@ ${relatedBlock([['collection/designs/','The collection'],['embroidery/','Embroid
    - no fixed minimum for panels, headboards (both routes) or fabric;
    - lead times: panels and headboards 3–4 months (complex up to 6); fabric
      6–8 weeks (complex up to 6 months); strike-off 2–3 weeks WHERE one is part
-     of the project, cost credited against the order;
+     of the project, credit against the order agreed case by case (Ankit, 10 Dec 2026);
    - no product certifications are held.
    Not yet answered by the owner, so deliberately NOT stated: headboard
    installation, fixing hardware, packing and freight (Stage 6 A1–A4); a list
@@ -362,7 +362,7 @@ const TXT = {
   moq: 'No fixed minimum order quantity. Each project is assessed according to its design, technical requirements and production specifications.',
   leadPanel: 'Production typically takes 3–4 months, depending on the design, specifications and project requirements. More complex projects may require up to 6 months. We confirm a delivery date only after reviewing the specification.',
   leadFabric: 'Typical lead time is 6–8 weeks, depending on the design, ground and quantity. Complex work may take up to 6 months.',
-  strike: 'Where a strike-off is part of the project, we make a worked sample of a representative section for your approval before production. It typically takes 2–3 weeks once the design is approved, and its cost is credited against the order. Production time is separate.',
+  strike: 'Where a strike-off is part of the project, we make a worked sample of a representative section for your approval before production. It typically takes 2–3 weeks once the design is approved. Production time is separate.',
   strikeShort: 'Where a strike-off is part of the project, it typically takes 2–3 weeks once the design is approved. Production time is separate.',
   spec: 'Project-specific documentation and testing requirements can be discussed during specification. Any required standards and supporting evidence must be assessed and agreed before the order is accepted.',
   noCert: 'We do not hold product certifications. Where a project requires testing or documentation, we will tell you before the order is accepted whether it can be arranged for that product and within that timeline.'

@@ -442,7 +442,7 @@ function designPage(d) {
     ['Reference size', d.referenceSize],
     ['Size', (d.availableSizes||[]).join(' · ') || 'Made to order and sized to the project; limits for the construction confirmed before sampling'],
     ['Colourway', (d.palette||[]).length ? '' : 'Re-coloured to your scheme'],
-    ['Sampling', 'Strike-off in 2–3 weeks once the design is approved; its cost is credited against the order'],
+    ['Sampling', 'Strike-off in 2–3 weeks once the design is approved'],
     ['Lead time', d.leadTime || 'Usually 6–12 weeks from strike-off approval; up to six months in some cases'],
     ['Minimum order', 'None — a single rug is welcome']
   ].filter(([,v]) => v).map(([k,v]) => `<div><b>${esc(k)}</b><span>${esc(v)}</span></div>`).join('\n        ');

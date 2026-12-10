@@ -244,5 +244,6 @@
 .cx{margin:16px 0 0;display:grid;gap:4px;font-size:13px;line-height:1.55}
 .cx dt{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--tx-3);margin-top:8px}
 .cx dd{margin:0;color:var(--tx-2)}
+.cx-n{margin-top:12px;font-size:13px;line-height:1.55;color:var(--tx-2)}
 @media (max-width:1000px){.vals.v3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.vals.v3 .val{border-right:1px solid var(--sand);border-bottom:1px solid var(--sand)}.vals.v3 .val:nth-child(2n){border-right:0}}
 @media (max-width:640px){.vals.v3{grid-template-columns:1fr}.vals.v3 .val{border-right:0}}
