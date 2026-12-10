@@ -119,7 +119,7 @@ For hotels and branded residences, the same disciplines work as one programme: h
 - A reference image
 - A colour scheme
 - A floor plan, room schedule or FF&E list
-- Rug sizes, wall elevations or panel dimensions
+- Wall elevations, panel or rug dimensions
 
 Whatever stage you are at. If information is missing, we will tell you what needs resolving before anything can be costed properly.
 
@@ -380,12 +380,12 @@ WhatsApp the studio
 
 14 — About & contact
 
-## A design studio in New Delhi.
-ARTILIER is a design-led studio in New Delhi bringing together interior design thinking, material understanding and hands-on manufacturing experience. We work trade only, with interior designers, architects and design practices internationally. Studio, artwork development, sampling, finishing and quality control sit in New Delhi; weaving, embroidery, leather, stone, inlay and wall works run through established workshops across India, selected for what each piece needs.
-
-What we make Rugs — hand-knotted · hand-tufted · flatweave
+## A master craft studio in New Delhi.
+ARTILIER is a master craft studio in New Delhi bringing together interior design thinking, material understanding and hands-on manufacturing experience. We work trade only, with interior designers, architects and design practices internationally. Studio, artwork development, sampling, finishing and quality control sit in New Delhi; weaving, embroidery, leather, stone, inlay and wall works run through established workshops across India, selected for what each piece needs.
 
 Embroidery Wallcoverings · wall panels · headboards · upholstery · framed art
+
+Rugs Hand-knotted · hand-tufted · flatweave
 
 Leather Hide wall panels · leather-clad panels · headboards · trims
 
@@ -587,21 +587,19 @@ Discussed individually Usually a sample first Trade only
 Costing and timing
 
 ## Time, roughly speaking.
-Delivery dates are confirmed once we have reviewed the specification. There is no fixed minimum order. Costing becomes more precise as the artwork, construction, materials and sampling requirements are understood. Hand-made production can vary with construction, yarn availability and loom capacity — we communicate changes as they arise rather than after the fact.
+Delivery dates are confirmed once we have reviewed the specification. There is no fixed minimum order. Costing becomes more precise as the artwork, construction, materials and sampling requirements are understood. Hand-made production can vary with materials and workshop capacity — we communicate changes as they arise rather than after the fact.
 
-Rugs Usually 6–12 weeks from strike-off approval; up to 6 months in some cases
+Embroidered wall panels & headboards Often 3–4 months; longer for complex projects
 
-Embroidered wall panels & headboards 3–4 months; up to 6 months for complex projects
+Embroidered fabric Often 6–8 weeks; longer for complex work
 
-Embroidered fabric 6–8 weeks; up to 6 months for complex work
+Stone & inlay Often 6–8 weeks after sample approval
 
-Leather & hide 2–4 months; up to 6 months for complex designs
+Leather & hide Often 2–4 months; longer for complex designs
 
-Stone & inlay 6–8 weeks after sample approval
+Other crafts and wall works Often 4–12 weeks from sample approval, depending on the material
 
-Wall works 4–12 weeks from sample approval, depending on the material
-
-Strike-off For rugs, 2–3 weeks once the design is approved
+Rugs Often 6–12 weeks from strike-off approval; the strike-off itself 2–3 weeks
 
 Where the work sits
 
@@ -609,7 +607,7 @@ Where the work sits
 Studio, artwork development, sampling, finishing and quality control sit in New Delhi. Making runs through established workshops across India, selected for what each piece needs — more on that in the craft . Before you brief us, the contact page links a briefing guide for each discipline.
 
 Discuss a project →
-Start from your artwork Material selection The craft Trade
+How we work Samples and the finished work The craft Trade
 
 ---
 
@@ -617,10 +615,10 @@ Source: https://artilier.co/trade/
 
 Trade
 
-# A design-led studio, working trade only.
-ARTILIER is built around the relationship between art, material and making. ARTILIER develops and makes rugs, hand embroidery, leather, stone, inlay furniture and wall works to commission for interior designers, architects and design practices working on high-end residential, villa and boutique hospitality projects.
+# A master craft studio, working trade only.
+ARTILIER is built around the relationship between art, material and making. Designers, architects and hotels bring us a drawing, a concept or an object, and we work out with them how to make it by hand. Our expertise is embroidery, rugs, stone inlay and leather, and we make a wider range of artisanal surfaces and design objects around them, for residential, villa and hospitality projects.
 
-Trade only Designers · architects Made to order
+Trade only Designers · architects · hotels Made to order
 
 Where we help
 
@@ -646,7 +644,7 @@ Contracting
 ## One supplier, one point of coordination.
 ARTILIER is the trade studio of Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. Orders are contracted, invoiced and exported through that entity — one supplier, one point of coordination, established export documentation.
 
-Clients Trade only — designers · architects · galleries
+Clients Trade only — designers · architects · hotels · galleries
 
 Sectors High-end residential · villas · boutique hospitality
 
@@ -659,7 +657,7 @@ Response Every enquiry reviewed individually
 Costing
 
 ## What we can say, and when.
-There is no minimum order — we make single pieces as readily as multi-rug schedules. A woven strike-off takes 2–3 weeks once the design or sketch is approved. Lead times usually run 6–12 weeks from strike-off approval, extending to six months in some cases. Costing follows once construction, materials, dimensions and sampling requirements are understood, and becomes more precise as the artwork is resolved. Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and rugs are usually shipped rolled. Hand-made production can vary with construction, yarn availability and loom capacity, and we communicate changes as they arise. See the process for where each of those decisions is taken.
+There is no minimum order — we make single pieces as readily as a full hotel schedule. Timing depends on the craft and the piece: many pieces take six to eight weeks once the sample is approved, and larger or more complex work takes longer. Costing follows once construction, materials, dimensions and sampling requirements are understood, and becomes more precise as the artwork is resolved. Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and each piece is packed for the way it travels. Hand-made production can vary with materials and workshop capacity, and we communicate changes as they arise. See the process for where each of those decisions is taken.
 
 Who we work with
 
@@ -680,7 +678,7 @@ Working internationally
 We work with design studios internationally; recent enquiries have come from the US, the UK, the Gulf and Europe. Market notes cover time zones, terminology and what to include in a brief: UAE · Saudi Arabia · United Kingdom · United States · en français .
 
 Discuss a project →
-Bespoke development Hospitality & contract The process Materials The collection
+How we work Hospitality & contract The process Art programmes The rug collection
 
 ---
 
@@ -689,9 +687,9 @@ Source: https://artilier.co/hospitality/
 Hospitality & contract
 
 # Made to the schedule, for hospitality.
-For hospitality designers, architects and FF&E and procurement teams: custom rugs for hotels and boutique hospitality projects, made to the dimensions of each room — and embroidered headboards , wall panels and furnishing fabric developed for the same scheme in our New Delhi studio, with leather and hide , wall works and inlay furniture for the same rooms. One studio, one schedule, one point of contact.
+For hotels, hospitality designers, architects and FF&E teams: embroidered headboards , wall panels in embroidery , hide or stone inlay , furnishing fabric, rugs sized to each room, inlay furniture and wall works , developed together in our New Delhi studio and made to the room schedule. One studio, one schedule, one point of contact.
 
-Made to the schedule Rugs · embroidery · leather · wall works · inlay One point of contact
+Made to the schedule Embroidery · stone · leather · rugs · inlay One point of contact
 
 Hospitality programmes
 
@@ -711,7 +709,24 @@ Each programme is built from what we already make, in the same studio, to one ap
 
 Items are approved in sample before production — a strike-off for rugs and, where one is required, for embroidery; a sample for leather, inlay, stone and wall works — and checked against that approval before they leave. Lead times differ by discipline and are confirmed per product once the specification has been reviewed.
 
-What we make for hospitality
+Embroidery and leather for the same rooms
+
+## Headboards, walls and fabric.
+Developed together in one studio, so colour and motif carry across a room. Delivery dates are confirmed for each product only after the specification has been reviewed.
+
+### Embroidered headboards
+Complete upholstered headboards, or embroidered panels for your upholsterer. Repeat production for hotel room schedules; no fixed minimum. Production typically takes 3–4 months; more complex projects may require up to 6 months.
+
+### Embroidered wall panels
+Bespoke panels for suites, corridors and public areas, from a single piece to a full wall, supplied for installation by your appointed contractor. No fixed minimum. Production typically takes 3–4 months; more complex projects may require up to 6 months.
+
+### Embroidered fabric
+Furnishing fabric by the metre for upholstery and curtains. Typical lead time 6–8 weeks; complex work up to 6 months.
+
+### Leather and hide
+Hair-on cowhide wall panels, leather-clad panels, headboards and trims, cut and laid by hand to the drawing. Panels up to 54 in (approximately 137 cm) wide, or two widths stitched together; supplied for installation by your appointed contractor. Production typically takes 2–4 months; complex designs may take up to 6 months.
+
+Rugs for the same rooms
 
 ## Custom rugs, not stock.
 Hotel rugs are made to order in the construction, material, colourway and dimensions the project needs. Collection designs can be adapted to a scheme, or a rug developed from the designer’s own artwork. See bespoke development .
@@ -732,23 +747,6 @@ No minimum Single pieces welcome
 
 Rug lead time Usually 6–12 weeks from strike-off approval
 
-Embroidery and leather for the same rooms
-
-## Headboards, walls and fabric.
-Developed in the same studio as the rugs, so colour and motif can carry across a room. Delivery dates are confirmed for each product only after the specification has been reviewed.
-
-### Embroidered headboards
-Complete upholstered headboards, or embroidered panels for your upholsterer. Repeat production for hotel room schedules; no fixed minimum. Production typically takes 3–4 months; more complex projects may require up to 6 months.
-
-### Embroidered wall panels
-Bespoke panels for suites, corridors and public areas, from a single piece to a full wall, supplied for installation by your appointed contractor. No fixed minimum. Production typically takes 3–4 months; more complex projects may require up to 6 months.
-
-### Embroidered fabric
-Furnishing fabric by the metre for upholstery and curtains. Typical lead time 6–8 weeks; complex work up to 6 months.
-
-### Leather and hide
-Hair-on cowhide wall panels, leather-clad panels, headboards and trims, cut and laid by hand to the drawing. Panels up to 54 in (approximately 137 cm) wide, or two widths stitched together; supplied for installation by your appointed contractor. Production typically takes 2–4 months; complex designs may take up to 6 months.
-
 Wall works for the same rooms
 
 ## Art for the walls.
@@ -757,19 +755,19 @@ Sculptural wall pieces and relief panels in ceramic, metal, plaster, carved and 
 How a hospitality project runs
 
 ## From schedule to dispatch.
-01 Understand The rug schedule — rooms, quantities, sizes — with drawings, scheme and application. We come back with our thoughts, questions and what still needs resolving.
+01 Understand The room schedule — rooms, quantities and sizes for each item — with drawings, scheme and application. We come back with our thoughts, questions and what still needs resolving.
 
-02 Develop Construction, yarn, pile and colour worked through for each rug type. Where there is enough information, an initial cost range follows.
+02 Develop Craft, materials, construction and colour worked through for each item. Where there is enough information, an initial cost range follows.
 
-03 Sample Yarn samples, colour trials and woven strike-offs, approved in the hand before production. A strike-off takes 2–3 weeks once the design is approved — plan it against any mock-up room date.
+03 Sample A sample of each item in the real material — an embroidered section, a piece of hide or inlay, a rug strike-off — approved in the hand before production. Plan it against any mock-up room date.
 
-04 Make Weaving, tufting or flatweaving to each size, in the workshop suited to the construction, with progress photography at agreed points.
+04 Make Each item made to size in the workshop suited to the craft, with progress photography at agreed points.
 
-05 Check Quality control against the specification and approved sample — dimensions, pile, colour, binding, backing and finishing — reviewed in Delhi.
+05 Check Quality control against the specification and approved sample — dimensions, colour, construction and finishing — reviewed in Delhi.
 
-06 Deliver Rugs are usually shipped rolled and wrapped, with export documentation and freight coordinated through our logistics partners. Prices are usually quoted ex-works in USD or EUR, or FOB / CIF for sea freight and FCA / CIP for air.
+06 Deliver Each piece packed for the way it travels, panels crated and rugs rolled, with export documentation and freight coordinated through our logistics partners. Prices are usually quoted ex-works in USD or EUR, or FOB / CIF for sea freight and FCA / CIP for air.
 
-For embroidery, strike-offs, where required, typically take 2–3 weeks. Delivery dates are confirmed only after the specification has been reviewed. Installation on site is by the project’s appointed contractor.
+Strike-offs for rugs and, where required, embroidery typically take 2–3 weeks. Delivery dates are confirmed only after the specification has been reviewed. Installation on site is by the project’s appointed contractor.
 
 Specification and documentation
 
@@ -783,7 +781,7 @@ For FF&E and procurement teams
 ## What your team receives.
 What an FF&E consultant, purchasing agent or hotel design team gets from us, before and after the order.
 - A specification for each item — construction, materials, dimensions and finish, agreed before the order and used for quality control
-- Samples approved in the hand — yarn and colour trials and strike-offs for rugs and, where required, embroidery; a sample for leather, inlay, stone and wall works — planned against any mock-up room date
+- Samples approved in the hand — a sample of each item in the real material, or a strike-off for rugs and embroidery where one is needed — planned against any mock-up room date
 - A project quotation — per item and quantity, in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air
 - Lead times by product — confirmed once the specification has been reviewed
 - Quality control — each piece checked in Delhi before dispatch against the agreed specification and, where one was made, the approved sample or strike-off
@@ -802,20 +800,20 @@ No. We make and supply. Installation on site is by the project’s appointed ins
 What to send
 
 ## A useful first brief.
-- Rug schedule — room or area, quantity and size for each rug type
-- Embroidery — headboards, wall panels or fabric for the same rooms, with quantities by room type
+- Embroidery — headboards, wall panels or fabric, with quantities by room type
 - Leather and hide — wall panels, headboards or trims, with sizes and quantities by room type
 - Wall works — wall art or relief panels, with sizes, material and quantities by room type
 - Inlay furniture — bedside tables, chests or consoles in mother-of-pearl or bone inlay, with quantities by room type
+- Rug schedule — room or area, quantity and size for each rug type
 - Design intent — artwork, scheme, references, or the collection designs you are considering
-- Construction preference — or leave it to our recommendation
+- Craft or construction preference — or leave it to our recommendation
 - Specification requirements — any performance, cleaning or documentation standards
 - Programme — mock-up room date, target delivery date and project location
 
 Contracting
 
 ## One supplier, one point of contact.
-ARTILIER is the trade studio of Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. Orders are contracted, invoiced and exported through that entity, with established export documentation, and you have one point of contact from brief to dispatch. Costing and lead times are given per project once construction, materials, sizes and sampling are understood.
+ARTILIER is the trade studio of Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. Orders are contracted, invoiced and exported through that entity, with established export documentation, and you have one point of contact from brief to dispatch. Costing and lead times are given per project once the craft, materials, sizes and sampling are understood.
 
 Send a hospitality brief →
 Wall panels Headboards Embroidered headboards Embroidered wall panels Leather and hide Embroidered fabric Wall works Art programmes Inlay furniture Bespoke rugs Materials The process Trade
@@ -1316,11 +1314,21 @@ Source: https://artilier.co/craft/
 The craft
 
 # Made by hand, and it shows.
-ARTILIER is a design-led studio in New Delhi bringing together interior design thinking, material understanding and hands-on manufacturing experience. We work across six disciplines — rugs, hand embroidery, leather, stone, inlay furniture and wall works — from workshops across India.
+ARTILIER is a master craft studio in New Delhi bringing together interior design thinking, material understanding and hands-on manufacturing experience. Our expertise is embroidery, stone inlay, leather and rugs, with inlay furniture, wall works and a wider range of crafts around them, made with workshops across India.
 
 New Delhi Made across India Made to order
 
-01 — Rug weaving
+01 — Embroidery
+
+## Worked on the frame.
+Zardozi, zari, aari, raffia and hand embroidery. Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi before it leaves — for wall panels, framed art, headboards , upholstery panels and drapery. Embroidery at ARTILIER .
+
+02 — Stone, inlay & mother-of-pearl
+
+## The master atelier.
+Semi-precious stone, marble and shell are cut piece by piece and inlaid in the atelier, with mother-of-pearl and abalone set alongside stone. Inlay furniture is made in the workshops we work with: mother-of-pearl or bone cut by hand and laid piece by piece into a coloured resin ground over the carcass, then sanded and finished. Stone · Inlay furniture .
+
+03 — Rug weaving
 
 ## Looms across India.
 Weaving runs through established rug workshops across India, selected for the construction each rug needs rather than for convenience. Construction, yarn, knot count, pile height, colour separation and scale are worked through with the weaving workshop, and yarn, spin and dye lot are approved in the hand before a loom is set. Rug materials .
@@ -1332,16 +1340,6 @@ Weaving runs through established rug workshops across India, selected for the co
 03 Flatweave Low profile, woven flat. Suited to specific applications and design requirements — lighter, reversible in some constructions, and a different surface underfoot. See the designs .
 
 Which construction a design wants is a technical decision, not a style one. We make the recommendation from the artwork, the detail it carries, the traffic it will take and the budget — and prove it in sampling before production.
-
-02 — Embroidery
-
-## Worked on the frame.
-Zardozi, zari, aari, raffia and hand embroidery. Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi before it leaves — for wall panels, framed art, headboards , upholstery panels and drapery. Embroidery at ARTILIER .
-
-03 — Stone, inlay & mother-of-pearl
-
-## The master atelier.
-Semi-precious stone, marble and shell are cut piece by piece and inlaid in the atelier, with mother-of-pearl and abalone set alongside stone. Inlay furniture is made in our own workshops: mother-of-pearl or bone cut by hand and laid piece by piece into a coloured resin ground over the carcass, then sanded and finished. Stone · Inlay furniture .
 
 04 — New Delhi · Studio, sampling & quality
 
@@ -1359,7 +1357,7 @@ People Ankit Vijaivargia · Payal Samal
 Beyond
 
 ## Built around making, not one product.
-ARTILIER is built around art, material and making rather than around a single product. Rugs, hand embroidery, leather, stone, inlay furniture and wall works are where the studio works today; design objects follow. The constant is the model: made to order by hand, developed from Delhi, sold trade only. How we work with practices .
+ARTILIER is built around art, material and making rather than around a single product. Embroidery, stone inlay, leather and rugs are at the centre, with inlay furniture, wall works, marquetry, cladding and other artisanal design objects around them. The constant is the model: made to order by hand, developed from Delhi, sold trade only. How we work with practices .
 
 Discuss a project →
 The collection Embroidery Leather Stone Inlay furniture Wall works The process Materials Bespoke development
@@ -2734,20 +2732,14 @@ Guides · For designers and architects
 # Briefing guides.
 One guide per discipline. Each sets out what to send, what gets decided and in what order, and how long the studio’s own stages take.
 
-Sampling
-
-## Before production.
-**Strike-offs and sampling**
-How a bespoke rug is sampled before production: yarn, colour and a woven strike-off — what each shows, how to judge it, and how long it takes.
-
 Six disciplines
 
 ## What to send, and when.
-**How to brief a rug**
-What to send for a bespoke rug, how construction and yarn are chosen, how the strike-off works, and timing.
-
 **How to brief embroidery**
 What to send for embroidered wall panels, headboards or fabric, how technique and ground are chosen, and how timing works.
+
+**How to brief a rug**
+What to send for a bespoke rug, how construction and yarn are chosen, how the strike-off works, and timing.
 
 **How to brief leather**
 What to send for hide wall panels, leather-clad panels and headboards, how pattern and backing are resolved, and timing.
@@ -2761,8 +2753,14 @@ Commissioning a mother-of-pearl or bone inlay dresser, console or table to your 
 **How to brief wall works**
 What to send for wall pieces and relief panels in ceramic, metal, plaster, wood and fibre, and how timing runs.
 
+Rug sampling
+
+## Before production.
+**Strike-offs and sampling**
+How a bespoke rug is sampled before production: yarn, colour and a woven strike-off — what each shows, how to judge it, and how long it takes.
+
 Discuss a project →
-Bespoke development Process Working with us
+How we work Process Working with us
 
 ---
 
@@ -3345,12 +3343,12 @@ Tell us what you have in mind: a drawing, a photograph, a material, a pattern, o
 Discussed individually NDA on request Trade only
 
 Before you brief us · Specifier guides
-How to brief a rug → How to brief embroidery → How to brief leather → How to brief stone → How to brief inlay → How to brief wall works →
+How to brief embroidery → How to brief a rug → How to brief leather → How to brief stone → How to brief inlay → How to brief wall works →
 
 How enquiries work
 
 ## Send what you have.
-Artwork or drawing, rug sizes, colour scheme, construction preference, quantity, project location and target date all help — but none is required to start. If information is missing, we tell you what needs resolving before anything can be costed properly.
+A drawing or artwork, sizes or elevations, a colour scheme, materials you have in mind, quantity, project location and target date all help — but none is required to start. If information is missing, we tell you what needs resolving before anything can be costed properly.
 
 What comes back: our honest view of how it could be made, which craft and material we would try, what we need to know, and where there is enough to go on, a rough idea of cost. Usually the next step is a paid sample. See how we work .
 
@@ -3358,7 +3356,7 @@ Email studio@artilier.co
 WhatsApp Message the studio
 Instagram @artilier.co
 Studio New Delhi, India
-Clients Trade only — designers · architects · galleries
+Clients Trade only — designers · architects · hotels · galleries
 Contracting Art Avenue Pvt. Ltd.
 
 Before you write
@@ -3367,20 +3365,20 @@ Before you write
 **Do you sell to private clients?**
 Not directly. ARTILIER works trade only — with interior designers, architects, design practices and galleries, and with collectors through the galleries that represent them.
 
-**Can a collection design be changed?**
+**Can a rug from the collection be changed?**
 Yes. Every design is a starting point: it can be re-scaled, re-proportioned and re-coloured to your scheme, and made to the size the room needs within what the design and construction allow.
 
 **Can we see samples first?**
-Yes. For rugs, yarn samples, colour trials and a woven strike-off are approved in the hand before the full rug is set on the loom. Where a strike-off is part of the project, it typically takes 2–3 weeks once the design or sketch is approved.
+Usually, yes. We make a sample in the real material before production: a stitched section of an embroidered panel, a piece of inlay or hide, or for a rug, yarn trials and a woven strike-off. Timing depends on the piece.
 
 **Is there a minimum order?**
 Trade only. No fixed minimum order quantity — each project is assessed on its design, technical requirements and production specifications.
 
 **How are prices quoted?**
-Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and rugs are usually shipped rolled.
+Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and each piece is packed for the way it travels.
 
 **Who contracts and invoices?**
 Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. ARTILIER is its trade studio — one supplier and one point of coordination.
 
 **How long does it take?**
-Rugs: usually 6–12 weeks from strike-off approval, and up to six months in some cases; hand-knotting takes longest, hand-tufting is shorter. Embroidered wall panels and upholstered headboards: production typically takes 3–4 months, depending on the design, specifications and project requirements; more complex projects may require up to 6 months. Embroidered fabric: typically 6–8 weeks; complex work up to 6 months. We confirm delivery dates only after reviewing the specification.
+It depends on the craft, the size and how much development the piece needs. Embroidered wall panels and upholstered headboards: often 3–4 months, and longer for complex projects. Embroidered fabric: often 6–8 weeks. Stone, leather, inlay and other crafts: often 6–8 weeks, and longer for large work. Rugs: often 6–12 weeks from strike-off approval; hand-knotting takes longest. We confirm delivery dates only after reviewing the specification.

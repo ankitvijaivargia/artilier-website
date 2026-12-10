@@ -75,8 +75,8 @@ const country = (name, code) => ({ '@type':'Country','name':name,'identifier':co
 
 /* The six specifier guides, in discipline order. Used by /contact/ and the sitemap. */
 const GUIDES = [
-  ['briefing-a-bespoke-rug', 'rug', 'Rugs', 'How to brief a rug'],
   ['briefing-an-embroidery-commission', 'embroidery', 'Embroidery', 'How to brief embroidery'],
+  ['briefing-a-bespoke-rug', 'rug', 'Rugs', 'How to brief a rug'],
   ['briefing-a-leather-commission', 'leather', 'Leather', 'How to brief leather'],
   ['briefing-a-stone-commission', 'stone', 'Stone', 'How to brief stone'],
   ['briefing-an-inlay-commission', 'inlay', 'Inlay furniture', 'How to brief inlay'],
@@ -91,14 +91,13 @@ const enquiryForm = (id = 'contactForm') => `
     <div class="chips">
       <label><input type="radio" name="sector" value="residential" checked> Residential interior</label>
       <label><input type="radio" name="sector" value="hospitality"> Hospitality / contract</label>
-      <label><input type="radio" name="sector" value="bespoke"> Bespoke rug from my artwork</label>
-      <label><input type="radio" name="sector" value="collection"> A collection design</label>
       <label><input type="radio" name="sector" value="embroidery"> Embroidery</label>
-      <label><input type="radio" name="sector" value="leather"> Leather</label>
-      <label><input type="radio" name="sector" value="stone"> Stone</label>
+      <label><input type="radio" name="sector" value="stone"> Stone inlay</label>
+      <label><input type="radio" name="sector" value="leather"> Leather and hide</label>
+      <label><input type="radio" name="sector" value="bespoke"> Rugs</label>
       <label><input type="radio" name="sector" value="inlay"> Inlay furniture</label>
-      <label><input type="radio" name="sector" value="wall-works"> Wall works</label>
-      <label><input type="radio" name="sector" value="collaboration"> Collaboration</label>
+      <label><input type="radio" name="sector" value="wall-works"> Other crafts and objects</label>
+      <label><input type="radio" name="sector" value="collaboration"> Art programme</label>
       <label><input type="radio" name="sector" value="other"> Something else</label>
     </div>
   </fieldset>
@@ -122,22 +121,22 @@ const enquiryForm = (id = 'contactForm') => `
     <div class="f"><label for="c-ct">What do you need?</label>
       <select id="c-ct" name="enquiry">
         <option>Talk through an idea or drawing</option>
-        <option>Bespoke rug from my own artwork</option><option>A design from the collection, re-sized</option>
-        <option>A design from the collection, re-coloured</option><option>Several rugs for one project</option>
-        <option>Embroidery — wall panels or framed art</option><option>Embroidered headboards</option><option>Embroidered fabric by the metre</option><option>Embroidery — upholstery panels or soft furnishings</option><option>Leather — wall panels, headboards or trims</option><option>Stone — inlay, table tops or furniture</option><option>Inlay furniture — mother-of-pearl or bone</option><option>Wall works — wall art or relief panels</option>
+        <option>Embroidery — wall panels or framed art</option><option>Embroidered headboards</option><option>Embroidered fabric by the metre</option><option>Embroidery — upholstery panels or soft furnishings</option><option>Stone — inlay, table tops or furniture</option><option>Leather — wall panels, headboards or trims</option><option>Inlay furniture — mother-of-pearl or bone</option>
+        <option>A rug from my own artwork</option><option>A rug from the collection, re-sized or re-coloured</option><option>Several rugs for one project</option>
+        <option>Marquetry, cladding or another craft</option><option>Wall works — wall art or relief panels</option><option>A design object</option>
         <option>Hotel headboard programme</option><option>Suite or villa package</option><option>Commissioned textile art</option>
         <option>Paid strike-off or sample kit</option><option>Trade terms</option><option>Not sure yet</option>
       </select>
     </div>
-    <div class="f"><label for="c-cs">Construction</label>
+    <div class="f"><label for="c-cs">Craft</label>
       <select id="c-cs" name="construction">
-        <option>Open to your recommendation</option><option>Hand-knotted</option><option>Hand-tufted</option><option>Flatweave</option><option>Hand embroidery</option><option>Leather or hide</option><option>Stone or shell inlay</option><option>Mother-of-pearl or bone inlay</option><option>Ceramic, metal, plaster, wood or fibre</option>
+        <option>Open to your recommendation</option><option>Hand embroidery</option><option>Stone or shell inlay</option><option>Leather or hide</option><option>Mother-of-pearl or bone inlay</option><option>Hand-knotted rug</option><option>Hand-tufted rug</option><option>Flatweave rug</option><option>Ceramic, metal, plaster, wood or fibre</option>
       </select>
     </div>
   </div>
-  <div class="f"><label for="c-ms">The project *</label><textarea id="c-ms" name="brief" required maxlength="5000" placeholder="The rug or rugs, the rooms, the look you are after — or tell us you are emailing artwork."></textarea></div>
+  <div class="f"><label for="c-ms">The project *</label><textarea id="c-ms" name="brief" required maxlength="5000" placeholder="The piece or pieces, the rooms, the look you are after — or tell us you are emailing a drawing."></textarea></div>
   <div class="row">
-    <div class="f"><label for="c-qt">Quantity (pieces, rooms or m²)</label><input id="c-qt" name="quantity" type="text" maxlength="60" placeholder="One-off, 4 rugs, 120 m²…"></div>
+    <div class="f"><label for="c-qt">Quantity (pieces, rooms or m²)</label><input id="c-qt" name="quantity" type="text" maxlength="60" placeholder="One-off, 40 headboards, 120 m²…"></div>
     <div class="f"><label for="c-dm">Dimensions</label><input id="c-dm" name="dimensions" type="text" maxlength="200" placeholder="e.g. 4.2 × 3.0 m or 14 × 10 ft"></div>
   </div>
   <div class="row">
@@ -171,7 +170,7 @@ const enquiryForm = (id = 'contactForm') => `
 const contact = shell({
   path:'contact/', up:'../', pageType:'ContactPage',
   title:'Start a Project — Trade Enquiries | ARTILIER',
-  desc:'Brief a rug, embroidery, leather, stone, inlay furniture or wall works commission. Trade enquiries from designers and architects, answered from New Delhi.',
+  desc:'Bring us a drawing, a concept or an object: embroidery, stone inlay, leather, rugs and other crafts. Trade enquiries from designers, architects and hotels.',
   lb:'Contact · Discuss a project', h1:'Discuss a<br>', h1it:'project.',
   lead:`<p class="bd">Tell us what you have in mind: a drawing, a photograph, a material, a pattern, or an idea that isn’t a design yet. We read every enquiry ourselves, and we’ll come back with questions, thoughts on which craft could carry it, and what might be difficult.</p>
     <div class="wp-meta"><span><b>Discussed individually</b></span><span>NDA on request</span><span>Trade only</span></div>
@@ -187,7 +186,7 @@ const contact = shell({
       <span class="lb" style="display:block;margin-bottom:18px">How enquiries work</span>
       <h2 class="d2">Send what you<br><span class="it">have.</span></h2>
       <div class="prose" style="margin-top:22px">
-        <p>Artwork or drawing, rug sizes, colour scheme, construction preference, quantity, project location and target date all help — but none is required to start. If information is missing, we tell you what needs resolving before anything can be costed properly.</p>
+        <p>A drawing or artwork, sizes or elevations, a colour scheme, materials you have in mind, quantity, project location and target date all help — but none is required to start. If information is missing, we tell you what needs resolving before anything can be costed properly.</p>
         <p>What comes back: our honest view of how it could be made, which craft and material we would try, what we need to know, and where there is enough to go on, a rough idea of cost. Usually the next step is a paid sample. See <a href="../development/">how we work</a>.</p>
       </div>
       <div class="contact-opts">
@@ -195,7 +194,7 @@ const contact = shell({
         <a href="https://wa.me/919828030095" target="_blank" rel="noopener"><b>WhatsApp</b>Message the studio</a>
         <a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener"><b>Instagram</b>@artilier.co</a>
         <span><b>Studio</b>New Delhi, India</span>
-        <span><b>Clients</b>Trade only — designers · architects · galleries</span>
+        <span><b>Clients</b>Trade only — designers · architects · hotels · galleries</span>
         <span><b>Contracting</b>Art Avenue Pvt. Ltd.</span>
       </div>
     </div>
@@ -204,12 +203,12 @@ const contact = shell({
 </section>
 ${sec('Before you write', 'Questions we are', 'often asked.', qa([
   ['Do you sell to private clients?', 'Not directly. ARTILIER works trade only — with interior designers, architects, design practices and galleries, and with collectors through the galleries that represent them.'],
-  ['Can a collection design be changed?', 'Yes. Every design is a starting point: it can be re-scaled, re-proportioned and re-coloured to your scheme, and made to the size the room needs within what the design and construction allow.'],
-  ['Can we see samples first?', 'Yes. For rugs, yarn samples, colour trials and a woven strike-off are approved in the hand before the full rug is set on the loom. Where a strike-off is part of the project, it typically takes 2–3 weeks once the design or sketch is approved.'],
+  ['Can a rug from the collection be changed?', 'Yes. Every design is a starting point: it can be re-scaled, re-proportioned and re-coloured to your scheme, and made to the size the room needs within what the design and construction allow.'],
+  ['Can we see samples first?', 'Usually, yes. We make a sample in the real material before production: a stitched section of an embroidered panel, a piece of inlay or hide, or for a rug, yarn trials and a woven strike-off. Timing depends on the piece.'],
   ['Is there a minimum order?', 'Trade only. No fixed minimum order quantity — each project is assessed on its design, technical requirements and production specifications.'],
-  ['How are prices quoted?', 'Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and rugs are usually shipped rolled.'],
+  ['How are prices quoted?', 'Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and each piece is packed for the way it travels.'],
   ['Who contracts and invoices?', 'Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. ARTILIER is its trade studio — one supplier and one point of coordination.'],
-  ['How long does it take?', '<b>Rugs:</b> usually 6–12 weeks from strike-off approval, and up to six months in some cases; hand-knotting takes longest, hand-tufting is shorter. <b>Embroidered wall panels and upholstered headboards:</b> production typically takes 3–4 months, depending on the design, specifications and project requirements; more complex projects may require up to 6 months. <b>Embroidered fabric:</b> typically 6–8 weeks; complex work up to 6 months. We confirm delivery dates only after reviewing the specification.']
+  ['How long does it take?', 'It depends on the craft, the size and how much development the piece needs. <b>Embroidered wall panels and upholstered headboards:</b> often 3–4 months, and longer for complex projects. <b>Embroidered fabric:</b> often 6–8 weeks. <b>Stone, leather, inlay and other crafts:</b> often 6–8 weeks, and longer for large work. <b>Rugs:</b> often 6–12 weeks from strike-off approval; hand-knotting takes longest. We confirm delivery dates only after reviewing the specification.']
 ]))}`
 });
 
@@ -371,11 +370,11 @@ ${ctaBlock('../', 'contact/', 'Contact the studio', [['about/','About the studio
    headboard freight or certification statement is made. */
 const hospitality = shell({
   path:'hospitality/', up:'../',
-  title:'Hotel Rugs, Headboards & Embroidery | ARTILIER',
-  desc:'Hotel rugs, embroidered and leather headboards, embroidered and hide wall panels, furnishing fabric and inlay furniture, made to the room schedule. Trade only.',
+  title:'Hotel Headboards, Wall Panels & Rugs for FF&E | ARTILIER',
+  desc:'Embroidered and leather headboards, wall panels in embroidery, hide or stone inlay, fabric, rugs and inlay furniture for hotels, made to the room schedule.',
   lb:'Hospitality & contract', h1:'Made to the schedule,<br>for ', h1it:'hospitality.',
-  lead:`<p class="bd">For hospitality designers, architects and FF&amp;E and procurement teams: custom rugs for hotels and boutique hospitality projects, made to the dimensions of each room — and <a href="../embroidery/headboards/">embroidered headboards</a>, wall panels and furnishing fabric developed for the same scheme in our New Delhi studio, with <a href="../leather/">leather and hide</a>, <a href="../wall-works/">wall works</a> and <a href="../inlay/">inlay furniture</a> for the same rooms. One studio, one schedule, one point of contact.</p>
-    <div class="wp-meta"><span><b>Made to the schedule</b></span><span>Rugs · embroidery · leather · wall works · inlay</span><span>One point of contact</span></div>`,
+  lead:`<p class="bd">For hotels, hospitality designers, architects and FF&amp;E teams: <a href="../embroidery/headboards/">embroidered headboards</a>, wall panels in <a href="../embroidery/">embroidery</a>, <a href="../leather/">hide</a> or <a href="../stone/">stone inlay</a>, furnishing fabric, rugs sized to each room, <a href="../inlay/">inlay furniture</a> and <a href="../wall-works/">wall works</a>, developed together in our New Delhi studio and made to the room schedule. One studio, one schedule, one point of contact.</p>
+    <div class="wp-meta"><span><b>Made to the schedule</b></span><span>Embroidery · stone · leather · rugs · inlay</span><span>One point of contact</span></div>`,
   nodes:[ service('hospitality/', 'Custom rugs for hospitality projects', 'Custom rug development and manufacture for hotels and hospitality interiors',
     'Development, sampling, production, quality control and export coordination of custom hand-knotted, hand-tufted and flatweave rugs for hotels and hospitality interiors, made to each room’s dimensions and the designer’s scheme.',
     'Hospitality interior designers, architects and procurement teams'),
@@ -397,16 +396,6 @@ ${sec('Hospitality programmes', 'One scheme,', 'room by room.', `<div class="col
       <p>Items are approved in sample before production — a strike-off for rugs and, where one is required, for embroidery; a sample for leather, inlay, stone and wall works — and checked against that approval before they leave. Lead times differ by discipline and are confirmed per product once the specification has been reviewed.</p>
     </div>
   </div>`, { intro:'Guestrooms, suites and public areas, coordinated from one studio. The disciplines below are the parts; the room schedule decides the mix.' })}
-${sec('What we make for hospitality', 'Custom rugs,', 'not stock.', `<div class="mats">
-    <div>Hand-knotted <span>Finest definition</span></div>
-    <div>Hand-tufted <span>Carving · shorter lead time</span></div>
-    <div>Flatweave <span>Low profile · graphic</span></div>
-    <div>Sized to each room <span>Made to order</span></div>
-    <div>Custom colourways <span>Matched to the scheme</span></div>
-    <div>Multi-rug schedules <span>One project, many rooms</span></div>
-    <div>No minimum <span>Single pieces welcome</span></div>
-    <div>Rug lead time <span>Usually 6–12 weeks from strike-off approval</span></div>
-  </div>`, { dark:true, intro:'Hotel rugs are made to order in the construction, material, colourway and dimensions the project needs. Collection designs can be adapted to a scheme, or a rug developed from the designer’s own artwork. See <a href="../bespoke/">bespoke development</a>.' })}
 ${sec('Embroidery and leather for the same rooms', 'Headboards, walls', 'and fabric.', `<div class="cols2">
     <div class="prose">
       <h3><a href="../embroidery/headboards/">Embroidered headboards</a></h3>
@@ -419,26 +408,36 @@ ${sec('Embroidery and leather for the same rooms', 'Headboards, walls', 'and fab
       <p>Hair-on cowhide wall panels, leather-clad panels, headboards and trims, cut and laid by hand to the drawing. Panels up to 54 in (approximately 137 cm) wide, or two widths stitched together; supplied for installation by your appointed contractor. Production typically takes 2–4 months; complex designs may take up to 6 months.</p>
     </div>
     <div class="gal"><figure class="full">${slotImg('e2', 'Embroidery — zardozi panel on the frame', '../', false, 'full')}<figcaption data-mf="e2"></figcaption></figure></div>
-  </div>`, { intro:'Developed in the same studio as the rugs, so colour and motif can carry across a room. Delivery dates are confirmed for each product only after the specification has been reviewed.' })}
+  </div>`, { dark:true, intro:'Developed together in one studio, so colour and motif carry across a room. Delivery dates are confirmed for each product only after the specification has been reviewed.' })}
+${sec('Rugs for the same rooms', 'Custom rugs,', 'not stock.', `<div class="mats">
+    <div>Hand-knotted <span>Finest definition</span></div>
+    <div>Hand-tufted <span>Carving · shorter lead time</span></div>
+    <div>Flatweave <span>Low profile · graphic</span></div>
+    <div>Sized to each room <span>Made to order</span></div>
+    <div>Custom colourways <span>Matched to the scheme</span></div>
+    <div>Multi-rug schedules <span>One project, many rooms</span></div>
+    <div>No minimum <span>Single pieces welcome</span></div>
+    <div>Rug lead time <span>Usually 6–12 weeks from strike-off approval</span></div>
+  </div>`, { intro:'Hotel rugs are made to order in the construction, material, colourway and dimensions the project needs. Collection designs can be adapted to a scheme, or a rug developed from the designer’s own artwork. See <a href="../bespoke/">bespoke development</a>.' })}
 ${sec('Wall works for the same rooms', 'Art for the', 'walls.', `<div class="prose">
       <p>Sculptural wall pieces and relief panels in ceramic, metal, plaster, carved and assembled wood, and natural fibre, made to the designer’s drawing. One design can be repeated across a room schedule, with sizes and quantities taken from your schedule. A sample is made for approval before production; production usually takes 4–12 weeks from sample approval, depending on the material. Pieces are supplied for installation by your appointed contractor. <a href="../wall-works/">Wall works</a>.</p>
     </div>`, { dark:true })}
 ${sec('How a hospitality project runs', 'From schedule', 'to dispatch.', `<div class="proc">
-    <div class="pstep"><span class="pn">01</span><span class="pt">Understand</span><span class="pd">The rug schedule — rooms, quantities, sizes — with drawings, scheme and application. We come back with our thoughts, questions and what still needs resolving.</span></div>
-    <div class="pstep"><span class="pn">02</span><span class="pt">Develop</span><span class="pd">Construction, yarn, pile and colour worked through for each rug type. Where there is enough information, an initial cost range follows.</span></div>
-    <div class="pstep"><span class="pn">03</span><span class="pt">Sample</span><span class="pd">Yarn samples, colour trials and woven strike-offs, approved in the hand before production. A strike-off takes 2–3 weeks once the design is approved — plan it against any mock-up room date.</span></div>
-    <div class="pstep"><span class="pn">04</span><span class="pt">Make</span><span class="pd">Weaving, tufting or flatweaving to each size, in the workshop suited to the construction, with progress photography at agreed points.</span></div>
-    <div class="pstep"><span class="pn">05</span><span class="pt">Check</span><span class="pd">Quality control against the specification and approved sample — dimensions, pile, colour, binding, backing and finishing — reviewed in Delhi.</span></div>
-    <div class="pstep"><span class="pn">06</span><span class="pt">Deliver</span><span class="pd">Rugs are usually shipped rolled and wrapped, with export documentation and freight coordinated through our logistics partners. Prices are usually quoted ex-works in USD or EUR, or FOB / CIF for sea freight and FCA / CIP for air.</span></div>
+    <div class="pstep"><span class="pn">01</span><span class="pt">Understand</span><span class="pd">The room schedule — rooms, quantities and sizes for each item — with drawings, scheme and application. We come back with our thoughts, questions and what still needs resolving.</span></div>
+    <div class="pstep"><span class="pn">02</span><span class="pt">Develop</span><span class="pd">Craft, materials, construction and colour worked through for each item. Where there is enough information, an initial cost range follows.</span></div>
+    <div class="pstep"><span class="pn">03</span><span class="pt">Sample</span><span class="pd">A sample of each item in the real material — an embroidered section, a piece of hide or inlay, a rug strike-off — approved in the hand before production. Plan it against any mock-up room date.</span></div>
+    <div class="pstep"><span class="pn">04</span><span class="pt">Make</span><span class="pd">Each item made to size in the workshop suited to the craft, with progress photography at agreed points.</span></div>
+    <div class="pstep"><span class="pn">05</span><span class="pt">Check</span><span class="pd">Quality control against the specification and approved sample — dimensions, colour, construction and finishing — reviewed in Delhi.</span></div>
+    <div class="pstep"><span class="pn">06</span><span class="pt">Deliver</span><span class="pd">Each piece packed for the way it travels, panels crated and rugs rolled, with export documentation and freight coordinated through our logistics partners. Prices are usually quoted ex-works in USD or EUR, or FOB / CIF for sea freight and FCA / CIP for air.</span></div>
   </div>
-  <p class="proc-note">For embroidery, strike-offs, where required, typically take 2–3 weeks. Delivery dates are confirmed only after the specification has been reviewed. Installation on site is by the project’s appointed contractor.</p>`)}
+  <p class="proc-note">Strike-offs for rugs and, where required, embroidery typically take 2–3 weeks. Delivery dates are confirmed only after the specification has been reviewed. Installation on site is by the project’s appointed contractor.</p>`)}
 ${sec('Specification and documentation', 'Agreed before', 'the order.', `<div class="prose">
     <p>Project-specific documentation and testing requirements can be discussed during specification. Any required standards and supporting evidence must be assessed and agreed before the order is accepted. We do not hold product certifications, and the ability to arrange testing for a project is not a guarantee of a result. Please include any fire, wear or cleaning requirements in the brief.</p>
     <p>We say plainly where a material or construction is unsuited to the traffic a room will take.</p>
   </div>`, { dark:true })}
 ${sec('For FF&E and procurement teams', 'What your team', 'receives.', `${list([
   '<b>A specification for each item</b> — construction, materials, dimensions and finish, agreed before the order and used for quality control',
-  '<b>Samples approved in the hand</b> — yarn and colour trials and strike-offs for rugs and, where required, embroidery; a sample for leather, inlay, stone and wall works — planned against any mock-up room date',
+  '<b>Samples approved in the hand</b> — a sample of each item in the real material, or a strike-off for rugs and embroidery where one is needed — planned against any mock-up room date',
   '<b>A project quotation</b> — per item and quantity, in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air',
   '<b>Lead times by product</b> — confirmed once the specification has been reviewed',
   '<b>Quality control</b> — each piece checked in Delhi before dispatch against the agreed specification and, where one was made, the approved sample or strike-off',
@@ -451,17 +450,17 @@ ${sec('For FF&E and procurement teams', 'What your team', 'receives.', `${list([
     ['Do you install?', 'No. We make and supply. Installation on site is by the project’s appointed installer or contractor.']
   ])}`, { intro:'What an FF&amp;E consultant, purchasing agent or hotel design team gets from us, before and after the order.' })}
 ${sec('What to send', 'A useful', 'first brief.', list([
-  '<b>Rug schedule</b> — room or area, quantity and size for each rug type',
-  '<b>Embroidery</b> — headboards, wall panels or fabric for the same rooms, with quantities by room type',
+  '<b>Embroidery</b> — headboards, wall panels or fabric, with quantities by room type',
   '<b>Leather and hide</b> — wall panels, headboards or trims, with sizes and quantities by room type',
   '<b>Wall works</b> — wall art or relief panels, with sizes, material and quantities by room type',
   '<b>Inlay furniture</b> — bedside tables, chests or consoles in mother-of-pearl or bone inlay, with quantities by room type',
+  '<b>Rug schedule</b> — room or area, quantity and size for each rug type',
   '<b>Design intent</b> — artwork, scheme, references, or the collection designs you are considering',
-  '<b>Construction preference</b> — or leave it to our recommendation',
+  '<b>Craft or construction preference</b> — or leave it to our recommendation',
   '<b>Specification requirements</b> — any performance, cleaning or documentation standards',
   '<b>Programme</b> — mock-up room date, target delivery date and project location'
 ]), { dark:true })}
-${sec('Contracting', 'One supplier,', 'one point of contact.', `<div class="prose"><p>ARTILIER is the trade studio of Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. Orders are contracted, invoiced and exported through that entity, with established export documentation, and you have one point of contact from brief to dispatch. Costing and lead times are given per project once construction, materials, sizes and sampling are understood.</p></div>`)}
+${sec('Contracting', 'One supplier,', 'one point of contact.', `<div class="prose"><p>ARTILIER is the trade studio of Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. Orders are contracted, invoiced and exported through that entity, with established export documentation, and you have one point of contact from brief to dispatch. Costing and lead times are given per project once the craft, materials, sizes and sampling are understood.</p></div>`)}
 ${ctaBlock('../', 'contact/?type=hospitality', 'Send a hospitality brief', [['wall-panels/','Wall panels'],['headboards/','Headboards'],['embroidery/headboards/','Embroidered headboards'],['embroidery/','Embroidered wall panels'],['leather/','Leather and hide'],['embroidery/fabrics/','Embroidered fabric'],['wall-works/','Wall works'],['art-programmes/','Art programmes'],['inlay/','Inlay furniture'],['bespoke/','Bespoke rugs'],['materials/','Materials'],['process/','The process'],['trade/','Trade']])}`
 });
 
@@ -1101,14 +1100,14 @@ const guideDesc = slug => {
 const guidesHub = shell({
   path:'guides/', up:'../', crumbName:'Guides', pageType:'CollectionPage',
   title:'Briefing Guides for Designers and Architects | ARTILIER',
-  desc:'Specifier guides for rugs, embroidery, leather, stone, inlay furniture and wall works: what to send, what gets decided and how timing runs.',
+  desc:'Specifier guides for embroidery, rugs, leather, stone, inlay furniture and wall works: what to send, what gets decided and how timing runs.',
   lb:'Guides · For designers and architects', h1:'Briefing<br>', h1it:'guides.',
   lead:`<p class="bd">One guide per discipline. Each sets out what to send, what gets decided and in what order, and how long the studio’s own stages take.</p>`,
   nodes:[{ '@type':'ItemList','@id':`${HOST}/guides/#list`,'itemListElement':[...GUIDES.map(([slug, , , t]) => [slug, t]), ['strike-offs-and-sampling', 'Strike-offs and sampling']].map(([slug, t], i) => ({ '@type':'ListItem','position':i + 1,'name':t,'url':`${HOST}/guides/${slug}/` })) }],
   body:`
-${sec('Sampling', 'Before', 'production.', qa([[`<a href="../guides/strike-offs-and-sampling/">Strike-offs and sampling</a>`, 'How a bespoke rug is sampled before production: yarn, colour and a woven strike-off — what each shows, how to judge it, and how long it takes.']]), { dark:true })}
 ${sec('Six disciplines', 'What to send,', 'and when.', qa(GUIDES.map(([slug, , , t]) => [`<a href="../guides/${slug}/">${esc(t)}</a>`, `${esc(guideDesc(slug).replace(/^A guide for [^:]+: /, '').replace(/^./, c => c.toUpperCase()))}`])))}
-${ctaBlock('../', 'contact/', 'Discuss a project', [['bespoke/','Bespoke development'],['process/','Process'],['trade/','Working with us']])}`
+${sec('Rug sampling', 'Before', 'production.', qa([[`<a href="../guides/strike-offs-and-sampling/">Strike-offs and sampling</a>`, 'How a bespoke rug is sampled before production: yarn, colour and a woven strike-off — what each shows, how to judge it, and how long it takes.']]), { dark:true })}
+${ctaBlock('../', 'contact/', 'Discuss a project', [['development/','How we work'],['process/','Process'],['trade/','Working with us']])}`
 });
 
 /* ── application hubs and Europe (lead-generation push, 8 Dec 2026) ──
@@ -1345,7 +1344,7 @@ ${ctaBlock('../../', 'contact/', 'Discuss a European project', [...marketLinks('
    confirmed; fire, acoustic and CAD items are asked as requirements, never
    offered as data we hold. */
 const checks = (name, items) => `<div class="chips">${items.map(v => `<label><input type="checkbox" name="${name}" value="${esc(v)}"> ${esc(v)}</label>`).join('')}</div>`;
-const CRAFT_LIST = ['Rugs: construction and yarn', 'Hand embroidery', 'Leather and hide', 'Stone and shell inlay', 'Mother-of-pearl and bone inlay', 'Wall works'];
+const CRAFT_LIST = ['Hand embroidery', 'Stone and shell inlay', 'Leather and hide', 'Rugs: construction and yarn', 'Mother-of-pearl and bone inlay', 'Wall works and other crafts'];
 const sampleForm = `
 <form class="fx" id="sampleForm" action="${FORM_ENDPOINT}" method="post" data-enquiry data-endpoint="${FORM_ENDPOINT}" data-confirm novalidate>
   <input type="hidden" name="form_type" value="sample_request"><input type="hidden" name="sector" value="samples">
@@ -1357,7 +1356,7 @@ const sampleForm = `
     <div class="f"><label for="s-st">Studio or company *</label><input id="s-st" name="studio" type="text" required autocomplete="organization" maxlength="160"></div>
     <div class="f"><label for="s-sg">Project stage</label><select id="s-sg" name="project_stage"><option value="">Select</option><option>Concept</option><option>Design development</option><option>Specification or tender</option><option>Procurement</option></select></div>
   </div>
-  <div class="f"><label for="s-rt">Request</label><select id="s-rt" name="request_type"><option>Paid strike-off of our design</option><option>Paid samples of the crafts</option></select></div>
+  <div class="f"><label for="s-rt">Request</label><select id="s-rt" name="request_type"><option>Paid samples of the crafts</option><option>Paid sample or strike-off of our design</option></select></div>
   <fieldset><legend>Samples you want to see</legend>${checks('samples_wanted', CRAFT_LIST)}</fieldset>
   <div class="row">
     <div class="f"><label for="s-pj">Project and location</label><input id="s-pj" name="project_location" type="text" maxlength="160" placeholder="e.g. 120-key hotel, Dubai"></div>
@@ -1379,7 +1378,7 @@ const specForm = `
     <div class="f"><label for="p-st">Studio or company *</label><input id="p-st" name="studio" type="text" required autocomplete="organization" maxlength="160"></div>
     <div class="f"><label for="p-ro">Your role</label><select id="p-ro" name="role"><option value="">Select</option><option>Interior designer</option><option>Architect</option><option>FF&amp;E or procurement</option><option>Purchasing agent</option><option>Developer or operator</option><option>Other</option></select></div>
   </div>
-  <fieldset><legend>Products</legend>${checks('products', ['Rugs', 'Embroidered wall panels', 'Embroidered headboards', 'Embroidered fabric', 'Leather and hide panels', 'Stone inlay', 'Inlay furniture', 'Wall works'])}</fieldset>
+  <fieldset><legend>Products</legend>${checks('products', ['Embroidered wall panels', 'Embroidered headboards', 'Embroidered fabric', 'Stone inlay', 'Leather and hide panels', 'Rugs', 'Inlay furniture', 'Wall works and other crafts'])}</fieldset>
   <fieldset><legend>What the project needs</legend>${checks('documents_needed', ['Dimensions and construction', 'Lead times and sampling', 'Materials and care', 'Packing and shipping', 'Fire-testing requirement', 'Acoustic requirement', 'CAD or shop drawings'])}</fieldset>
   <div class="f"><label for="p-ms">Standards, quantities or notes *</label><textarea id="p-ms" name="brief" required maxlength="3000" rows="3" placeholder="Name any standard the project specifies, the quantities, and the date you need the documents by."></textarea></div>
   <button type="submit" class="cta" style="justify-content:center">Request the documents <span>→</span></button>
@@ -1398,7 +1397,7 @@ const samples = shell({
 ${sec('Samples', 'See it', 'in the hand.', `<div class="cols2">
     <div class="prose">
       <p>Tell us the project and what you want to see. We confirm which samples we can send for it, the sample fee and the timing before anything is dispatched. Samples are charged, and the quoted fee includes courier.</p>
-      <p>A sample of your own design is a separate step: a strike-off for rugs and, where one is required, for embroidery, or a sample for leather, stone, inlay and wall works. It is made for your approval before production. How each is made and judged is set out in <a href="../guides/strike-offs-and-sampling/">strike-offs and sampling</a>.</p>
+      <p>A sample of your own design is a separate step: a sample in the real material for embroidery, stone, leather, inlay and other crafts, or a strike-off for rugs. It is made for your approval before production. How each is made and judged is set out in <a href="../guides/strike-offs-and-sampling/">strike-offs and sampling</a>.</p>
     </div>
     <div>${sampleForm}</div>
   </div>`)}

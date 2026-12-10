@@ -140,12 +140,12 @@ ${relatedBlock([['process/','The full process'],['materials/','Material selectio
 const trade = page({
   slug:'trade', lb:'Trade',
   title:'Trade Studio for Interior Designers & Architects | ARTILIER',
-  desc:'Rugs, embroidery, leather, stone, inlay furniture and wall works for designers and architects. One studio from drawing to export, via Art Avenue Pvt. Ltd.',
-  h1:'A design-led studio,<br>working ', h1it:'trade only.',
-  lead:`<p class="bd">ARTILIER is built around the relationship between art, material and making. ARTILIER develops and makes rugs, hand embroidery, leather, stone, inlay furniture and wall works to commission for interior designers, architects and design practices working on high-end residential, villa and boutique hospitality projects.</p>
-    <div class="wp-meta"><span><b>Trade only</b></span><span>Designers · architects</span><span>Made to order</span></div>`,
-  service:{ name:'Trade rug programme', serviceType:'Trade rug supply and development for design practices',
-    description:'Rug development, specification, sampling, production, quality control and export coordination for interior designers, architects and design practices. Every rug is made to order in the construction, material, colourway and dimensions the project needs.' },
+  desc:'A master craft studio for designers, architects and hotels: embroidery, stone inlay, leather, rugs and more, from drawing to export via Art Avenue Pvt. Ltd.',
+  h1:'A master craft studio,<br>working ', h1it:'trade only.',
+  lead:`<p class="bd">ARTILIER is built around the relationship between art, material and making. Designers, architects and hotels bring us a drawing, a concept or an object, and we work out with them how to make it by hand. Our expertise is embroidery, rugs, stone inlay and leather, and we make a wider range of artisanal surfaces and design objects around them, for residential, villa and hospitality projects.</p>
+    <div class="wp-meta"><span><b>Trade only</b></span><span>Designers · architects · hotels</span><span>Made to order</span></div>`,
+  service:{ name:'Trade programme', serviceType:'Development and making of hand-made surfaces and objects for design practices',
+    description:'Development, sampling, production, quality control and export coordination of embroidery, stone inlay, leather, rugs and other hand-made work for interior designers, architects and hotels. Every piece is made to order.' },
   body:`
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Where we help</span><h2 class="d2">From specification<br>to <span class="it">site.</span></h2></div>
@@ -164,7 +164,7 @@ const trade = page({
   <div class="sec-hd"><div><span class="lb">Contracting</span><h2 class="d2">One supplier,<br>one point of <span class="it">coordination.</span></h2></div>
   <p class="bd">ARTILIER is the trade studio of Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. Orders are contracted, invoiced and exported through that entity — one supplier, one point of coordination, established export documentation.</p></div>
   <div class="facts">
-    <div><b>Clients</b><span>Trade only — designers · architects · galleries</span></div>
+    <div><b>Clients</b><span>Trade only — designers · architects · hotels · galleries</span></div>
     <div><b>Sectors</b><span>High-end residential · villas · boutique hospitality</span></div>
     <div><b>Studio</b><span>New Delhi, India</span></div>
     <div><b>Contracting</b><span>Invoiced &amp; exported by Art Avenue Pvt. Ltd.</span></div>
@@ -173,7 +173,7 @@ const trade = page({
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Costing</span><h2 class="d2">What we can say,<br>and <span class="it">when.</span></h2></div>
-  <p class="bd">There is no minimum order — we make single pieces as readily as multi-rug schedules. A woven strike-off takes 2–3 weeks once the design or sketch is approved. Lead times usually run 6–12 weeks from strike-off approval, extending to six months in some cases. Costing follows once construction, materials, dimensions and sampling requirements are understood, and becomes more precise as the artwork is resolved. Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and rugs are usually shipped rolled. Hand-made production can vary with construction, yarn availability and loom capacity, and we communicate changes as they arise. See <a href="${up}process/">the process</a> for where each of those decisions is taken.</p></div>
+  <p class="bd">There is no minimum order — we make single pieces as readily as a full hotel schedule. Timing depends on the craft and the piece: many pieces take six to eight weeks once the sample is approved, and larger or more complex work takes longer. Costing follows once construction, materials, dimensions and sampling requirements are understood, and becomes more precise as the artwork is resolved. Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and each piece is packed for the way it travels. Hand-made production can vary with materials and workshop capacity, and we communicate changes as they arise. See <a href="${up}process/">the process</a> for where each of those decisions is taken.</p></div>
 </section>
 <section class="sec dark">
   <div class="sec-hd"><div><span class="lb">Who we work with</span><h2 class="d2">Practices, not<br><span class="it">shoppers.</span></h2></div>
@@ -189,7 +189,7 @@ const trade = page({
   <div class="sec-hd"><div><span class="lb">Working internationally</span><h2 class="d2">Briefed from<br>anywhere, made in <span class="it">Delhi.</span></h2></div>
   <p class="bd">We work with design studios internationally; recent enquiries have come from the US, the UK, the Gulf and Europe. Market notes cover time zones, terminology and what to include in a brief: <a href="${up}trade/uae/">UAE</a> · <a href="${up}trade/saudi-arabia/">Saudi Arabia</a> · <a href="${up}trade/uk/">United Kingdom</a> · <a href="${up}trade/us/">United States</a> · <a href="${up}fr/" hreflang="fr" lang="fr">en français</a>.</p></div>
 </section>
-${relatedBlock([['bespoke/','Bespoke development'],['hospitality/','Hospitality & contract'],['process/','The process'],['materials/','Materials'],['collection/designs/','The collection']])}`
+${relatedBlock([['development/','How we work'],['hospitality/','Hospitality & contract'],['process/','The process'],['art-programmes/','Art programmes'],['collection/designs/','The rug collection']])}`
 });
 
 /* ── /materials/ ───────────────────────────────────────────────────── */
@@ -237,7 +237,7 @@ const PROC = [
 ];
 const process = page({
   slug:'process', lb:'Process',
-  title:'Our Process: Drawing, Strike-Off, Production | ARTILIER',
+  title:'Our Process: From an Idea to the Finished Piece | ARTILIER',
   desc:'How a hand-made piece usually comes together at ARTILIER: the idea, a conversation, usually a paid sample, then agreeing, making and sending it.',
   h1:'From an idea<br>to ', h1it:'delivery.',
   lead:`<p class="bd">This is how a project usually comes together. Not every one follows the same path: some need several samples, some none, and some ideas change direction along the way. See <a href="${up}development/">how we work</a> and <a href="${up}quality/">samples and the finished work</a>.</p>
@@ -252,22 +252,21 @@ const process = page({
 </section>
 <section class="sec dark">
   <div class="sec-hd"><div><span class="lb">Costing and timing</span><h2 class="d2">Time,<br>roughly <span class="it">speaking.</span></h2></div>
-  <p class="bd">Delivery dates are confirmed once we have reviewed the specification. There is no fixed minimum order. Costing becomes more precise as the artwork, construction, materials and sampling requirements are understood. Hand-made production can vary with construction, yarn availability and loom capacity — we communicate changes as they arise rather than after the fact.</p></div>
+  <p class="bd">Delivery dates are confirmed once we have reviewed the specification. There is no fixed minimum order. Costing becomes more precise as the artwork, construction, materials and sampling requirements are understood. Hand-made production can vary with materials and workshop capacity — we communicate changes as they arise rather than after the fact.</p></div>
   <div class="facts">
-    <div><b>Rugs</b><span>Usually 6–12 weeks from strike-off approval; up to 6 months in some cases</span></div>
-    <div><b>Embroidered wall panels &amp; headboards</b><span>3–4 months; up to 6 months for complex projects</span></div>
-    <div><b>Embroidered fabric</b><span>6–8 weeks; up to 6 months for complex work</span></div>
-    <div><b>Leather &amp; hide</b><span>2–4 months; up to 6 months for complex designs</span></div>
-    <div><b>Stone &amp; inlay</b><span>6–8 weeks after sample approval</span></div>
-    <div><b>Wall works</b><span>4–12 weeks from sample approval, depending on the material</span></div>
-    <div><b>Strike-off</b><span>For rugs, 2–3 weeks once the design is approved</span></div>
+    <div><b>Embroidered wall panels &amp; headboards</b><span>Often 3–4 months; longer for complex projects</span></div>
+    <div><b>Embroidered fabric</b><span>Often 6–8 weeks; longer for complex work</span></div>
+    <div><b>Stone &amp; inlay</b><span>Often 6–8 weeks after sample approval</span></div>
+    <div><b>Leather &amp; hide</b><span>Often 2–4 months; longer for complex designs</span></div>
+    <div><b>Other crafts and wall works</b><span>Often 4–12 weeks from sample approval, depending on the material</span></div>
+    <div><b>Rugs</b><span>Often 6–12 weeks from strike-off approval; the strike-off itself 2–3 weeks</span></div>
   </div>
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Where the work sits</span><h2 class="d2">Studio in Delhi,<br>made across <span class="it">India.</span></h2></div>
   <p class="bd">Studio, artwork development, sampling, finishing and quality control sit in New Delhi. Making runs through established workshops across India, selected for what each piece needs — more on that in <a href="${up}craft/">the craft</a>. Before you brief us, the <a href="${up}contact/">contact page</a> links a briefing guide for each discipline.</p></div>
 </section>
-${relatedBlock([['bespoke/','Start from your artwork'],['materials/','Material selection'],['craft/','The craft'],['trade/','Trade']])}`
+${relatedBlock([['development/','How we work'],['quality/','Samples and the finished work'],['craft/','The craft'],['trade/','Trade']])}`
 });
 
 /* ── /craft/ ───────────────────────────────────────────────────────── */
@@ -285,12 +284,18 @@ const centre = (n, lb, h2, h2it, intro, slots, { dark = false, inner = '', todo 
 const craft = page({
   slug:'craft', lb:'The craft',
   title:'The craft — six disciplines, made by hand in India | ARTILIER',
-  desc:'Rugs, hand embroidery, leather, stone, inlay furniture and wall works: developed and checked in New Delhi, made by hand in established workshops across India.',
+  desc:'Embroidery, stone inlay, leather, rugs, inlay furniture and wall works: developed and checked in New Delhi, made by hand in established workshops across India.',
   h1:'Made by hand,<br>and it ', h1it:'shows.',
-  lead:`<p class="bd">ARTILIER is a design-led studio in New Delhi bringing together interior design thinking, material understanding and hands-on manufacturing experience. We work across six disciplines — rugs, hand embroidery, leather, stone, inlay furniture and wall works — from workshops across India.</p>
+  lead:`<p class="bd">ARTILIER is a master craft studio in New Delhi bringing together interior design thinking, material understanding and hands-on manufacturing experience. Our expertise is embroidery, stone inlay, leather and rugs, with inlay furniture, wall works and a wider range of crafts around them, made with workshops across India.</p>
     <div class="wp-meta"><span><b>New Delhi</b></span><span>Made across India</span><span>Made to order</span></div>`,
   body:`
-${centre('rugs', '01 — Rug weaving', 'Looms across<br>', 'India.',
+${centre('embroidery', '01 — Embroidery', 'Worked on<br>the ', 'frame.',
+  `Zardozi, zari, aari, raffia and hand embroidery. Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi before it leaves — for wall panels, framed art, <a href="${up}embroidery/headboards/">headboards</a>, upholstery panels and drapery. <a href="${up}embroidery/">Embroidery at ARTILIER</a>.`,
+  [['e2','Embroidery — panel on the frame'], ['pj-germany-3','Embroidery — metal thread close-up'], ['e6','Embroidery — embroiderers at the frame']])}
+${centre('stone-inlay', '02 — Stone, inlay & mother-of-pearl', 'The master<br>', 'atelier.',
+  `Semi-precious stone, marble and shell are cut piece by piece and inlaid in the atelier, with mother-of-pearl and abalone set alongside stone. Inlay furniture is made in the workshops we work with: mother-of-pearl or bone cut by hand and laid piece by piece into a coloured resin ground over the carcass, then sanded and finished. <a href="${up}stone/">Stone</a> · <a href="${up}inlay/">Inlay furniture</a>.`,
+  [['st3','Stone — mother-of-pearl laid beside rose quartz','q'], ['ip3','Inlay — mother-of-pearl geometric detail','q'], ['ip4','Inlay — bone fish-scale detail','q'], ['st1','Stone — malachite set into marble','q']], { dark:true })}
+${centre('rugs', '03 — Rug weaving', 'Looms across<br>', 'India.',
   `Weaving runs through established rug workshops across India, selected for the construction each rug needs rather than for convenience. Construction, yarn, knot count, pile height, colour separation and scale are worked through with the weaving workshop, and yarn, spin and dye lot are approved in the hand before a loom is set. <a href="${up}materials/">Rug materials</a>.`,
   [['cn1','Rug weaving — at the loom','q'], ['w19','Rug weaving — hand tools and yarn','q'], ['m3','Rug weaving — yarn colour library','q'], ['cn2','Rug weaving — finishing','q']],
   { inner:`
@@ -300,13 +305,6 @@ ${centre('rugs', '01 — Rug weaving', 'Looms across<br>', 'India.',
     <div class="pstep"><span class="pn">03</span><span class="pt">Flatweave</span><span class="pd">Low profile, woven flat. Suited to specific applications and design requirements — lighter, reversible in some constructions, and a different surface underfoot. <a href="${up}collection/flatweave/">See the designs</a>.</span></div>
   </div>
   <p class="bd" style="margin-top:22px">Which construction a design wants is a technical decision, not a style one. We make the recommendation from the artwork, the detail it carries, the traffic it will take and the budget — and prove it in sampling before production.</p>` })}
-${centre('embroidery', '02 — Embroidery', 'Worked on<br>the ', 'frame.',
-  `Zardozi, zari, aari, raffia and hand embroidery. Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi before it leaves — for wall panels, framed art, <a href="${up}embroidery/headboards/">headboards</a>, upholstery panels and drapery. <a href="${up}embroidery/">Embroidery at ARTILIER</a>.`,
-  [['e2','Embroidery — panel on the frame'], ['pj-germany-3','Embroidery — metal thread close-up'], ['e6','Embroidery — embroiderers at the frame']],
-  { dark:true })}
-${centre('stone-inlay', '03 — Stone, inlay & mother-of-pearl', 'The master<br>', 'atelier.',
-  `Semi-precious stone, marble and shell are cut piece by piece and inlaid in the atelier, with mother-of-pearl and abalone set alongside stone. Inlay furniture is made in our own workshops: mother-of-pearl or bone cut by hand and laid piece by piece into a coloured resin ground over the carcass, then sanded and finished. <a href="${up}stone/">Stone</a> · <a href="${up}inlay/">Inlay furniture</a>.`,
-  [['st3','Stone — mother-of-pearl laid beside rose quartz','q'], ['ip3','Inlay — mother-of-pearl geometric detail','q'], ['ip4','Inlay — bone fish-scale detail','q'], ['st1','Stone — malachite set into marble','q']])}
 ${centre('new-delhi', '04 — New Delhi · Studio, sampling & quality', 'Developed and<br>checked in ', 'Delhi.',
   `Studio, artwork development, sampling, finishing and quality control sit in New Delhi. Leather and wall works are developed here too: pattern, cutting and colour-matching for leather, and form, material and finish for wall works in ceramic, metal, plaster, wood and natural fibre, are worked out against the drawing in our New Delhi studio. Each piece is checked against the specification and the approved sample, then finished and packed in Delhi. <a href="${up}leather/">Leather</a> · <a href="${up}wall-works/">Wall works</a> · <a href="${up}process/">The process</a>.`,
   [['bs1','Studio — specification drawing'], ['b1','Studio — finished pieces laid out for inspection'], ['wd1','Studio — rugs laid out in New Delhi']],
@@ -319,7 +317,7 @@ ${centre('new-delhi', '04 — New Delhi · Studio, sampling & quality', 'Develop
   </div>` })}
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Beyond</span><h2 class="d2">Built around making,<br>not one <span class="it">product.</span></h2></div>
-  <p class="bd">ARTILIER is built around art, material and making rather than around a single product. Rugs, hand embroidery, leather, stone, inlay furniture and wall works are where the studio works today; design objects follow. The constant is the model: made to order by hand, developed from Delhi, sold trade only. <a href="${up}trade/">How we work with practices</a>.</p></div>
+  <p class="bd">ARTILIER is built around art, material and making rather than around a single product. Embroidery, stone inlay, leather and rugs are at the centre, with inlay furniture, wall works, marquetry, cladding and other artisanal design objects around them. The constant is the model: made to order by hand, developed from Delhi, sold trade only. <a href="${up}trade/">How we work with practices</a>.</p></div>
 </section>
 ${relatedBlock([['collection/designs/','The collection'],['embroidery/','Embroidery'],['leather/','Leather'],['stone/','Stone'],['inlay/','Inlay furniture'],['wall-works/','Wall works'],['process/','The process'],['materials/','Materials'],['bespoke/','Bespoke development']])}`
 });

@@ -140,7 +140,7 @@ const crumb = items => `
     ? `<span aria-current="page">${esc(it.name)}</span>`
     : `<a href="${it.href}">${esc(it.name)}</a><span aria-hidden="true">/</span>`).join('')}</div>`;
 
-const FOOT_FR = {'Collection': 'Collection', 'Europe': 'Europe', 'India': 'Inde', 'Samples and specification': 'Échantillons et spécifications',
+const FOOT_FR = {'Collection': 'Collection', 'What we make': 'Nos métiers', 'Europe': 'Europe', 'India': 'Inde', 'Samples and specification': 'Échantillons et spécifications',
   'Wall works': 'Œuvres murales',
   'Hand-knotted rugs': 'Tapis noués main',
   'Hand-tufted rugs': 'Tapis tuftés main',
@@ -222,19 +222,19 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
         ? 'Art. Made Material. Studio d’artisanat d’art à New Delhi. Tapis, broderie à la main, cuir et pierre, réalisés à la commande pour les designers, architectes et galeries — une pièce unique ou une collection entière, sur nos dessins ou les vôtres.'
         : 'Art. Made Material. A master craft studio in New Delhi. Designers, architects and hotels bring us a drawing, a concept or an object, and we work out with them how to make it by hand. Embroidery, rugs, stone inlay and leather, and a wider range of artisanal surfaces and objects. A studio of Art Avenue Pvt. Ltd. Trade only.'}</p>
     </div>
-    <div class="f-col"><h5 aria-level="3">${T('Collection')}</h5><ul>
+    <div class="f-col"><h5 aria-level="3">${T('What we make')}</h5><ul>
+      <li><a href="${up}embroidery/">${T('Embroidery')}</a></li>
+      <li><a href="${up}embroidery/headboards/">${T('Embroidered headboards')}</a></li>
+      <li><a href="${up}embroidery/fabrics/">${T('Embroidered fabric')}</a></li>
+      <li><a href="${up}stone/">${T('Stone')}</a></li>
+      <li><a href="${up}leather/">${T('Leather')}</a></li>
+      <li><a href="${up}inlay/">${T('Inlay furniture')}</a></li>
+      <li><a href="${up}wall-works/">${T('Wall works')}</a></li>
       <li><a href="${up}collection/hand-knotted/">${T('Hand-knotted rugs')}</a></li>
       <li><a href="${up}collection/hand-tufted/">${T('Hand-tufted rugs')}</a></li>
       <li><a href="${up}collection/flatweave/">${T('Flatweave rugs')}</a></li>
       <li><a href="${up}collection/designs/">${T('All designs')}</a></li>
       <li><a href="${up}materials/">${T('Rug materials')}</a></li>
-      <li><a href="${up}embroidery/">${T('Embroidery')}</a></li>
-      <li><a href="${up}embroidery/headboards/">${T('Embroidered headboards')}</a></li>
-      <li><a href="${up}embroidery/fabrics/">${T('Embroidered fabric')}</a></li>
-      <li><a href="${up}leather/">${T('Leather')}</a></li>
-      <li><a href="${up}stone/">${T('Stone')}</a></li>
-      <li><a href="${up}inlay/">${T('Inlay furniture')}</a></li>
-      <li><a href="${up}wall-works/">${T('Wall works')}</a></li>
     </ul></div>
     <div class="f-col"><h5 aria-level="3">${T('Studio')}</h5><ul>
       <li><a href="${up}bespoke/">${T('Bespoke development')}</a></li>
