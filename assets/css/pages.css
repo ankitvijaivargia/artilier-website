@@ -247,3 +247,10 @@
 .cx-n{margin-top:12px;font-size:13px;line-height:1.55;color:var(--tx-2)}
 @media (max-width:1000px){.vals.v3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.vals.v3 .val{border-right:1px solid var(--sand);border-bottom:1px solid var(--sand)}.vals.v3 .val:nth-child(2n){border-right:0}}
 @media (max-width:640px){.vals.v3{grid-template-columns:1fr}.vals.v3 .val{border-right:0}}
+/* wider range grid (home, Dec 2026) */
+.range-g{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--sand)}
+.range-g li{padding:18px 22px 20px 0;border-bottom:1px solid var(--sand);font-size:14px;line-height:1.5;color:var(--tx-2)}
+.range-g b{display:block;font-family:var(--d);font-weight:400;font-size:20px;line-height:1.2;color:var(--ink);margin-bottom:4px}
+.range-g b a{color:inherit}
+@media (max-width:1000px){.range-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.range-g{grid-template-columns:1fr}}

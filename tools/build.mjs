@@ -220,7 +220,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <h4 aria-level="2">ARTILIER</h4>
       <p>${lang === 'fr'
         ? 'Art. Made Material. Studio d’artisanat d’art à New Delhi. Tapis, broderie à la main, cuir et pierre, réalisés à la commande pour les designers, architectes et galeries — une pièce unique ou une collection entière, sur nos dessins ou les vôtres.'
-        : 'Art. Made Material. A studio in New Delhi for hand-made surfaces in interiors. Bring us an idea, and we will find out with you what the craft can make. A studio of Art Avenue Pvt. Ltd. Trade only.'}</p>
+        : 'Art. Made Material. A master craft studio in New Delhi. Designers, architects and hotels bring us a drawing, a concept or an object, and we work out with them how to make it by hand. Embroidery, rugs, stone inlay and leather, and a wider range of artisanal surfaces and objects. A studio of Art Avenue Pvt. Ltd. Trade only.'}</p>
     </div>
     <div class="f-col"><h5 aria-level="3">${T('Collection')}</h5><ul>
       <li><a href="${up}collection/hand-knotted/">${T('Hand-knotted rugs')}</a></li>
@@ -335,7 +335,7 @@ const slotImg = (id, ph, up, eager = false, sizes = 'grid') => {
 const ORG = {
   '@type':'Organization','@id':`${HOST}/#organization`,'name':'ARTILIER','alternateName':['Artilier'],'url':`${HOST}/`,
   'email':'studio@artilier.co','sameAs':['https://www.linkedin.com/company/artilier/','https://www.instagram.com/artilier.co/','https://www.pinterest.com/artilierco/','https://www.facebook.com/artilier.co','https://www.behance.net/artilierstudio1'],
-  'description':"A studio in New Delhi for hand-made surfaces in interiors: embroidery, sculpted paper, woven textiles, rugs, leather and hide, inlay and marquetry, explored with designers and made by specialist workshops across India. A studio of Art Avenue Pvt. Ltd., which contracts, invoices and ships the work. Trade only.",
+  'description':"A master craft studio in New Delhi. Designers, architects and hotels bring a drawing, a concept or an object, and ARTILIER works out how to make it by hand: embroidery, rugs, stone inlay and leather, and a wider range of artisanal surfaces and design objects, made with specialist workshops across India. A studio of Art Avenue Pvt. Ltd., which contracts, invoices and ships the work. Trade only.",
   'founder':[{'@type':'Person','name':'Ankit Vijaivargia','jobTitle':'Founder — Commercial, Manufacturing & Development','sameAs':['https://www.linkedin.com/in/ankitvijaivargia/']},{'@type':'Person','name':'Payal Samal','jobTitle':'Co-Founder and Design Head — Interior Designer'}],
 
   'address':{'@type':'PostalAddress','addressLocality':'New Delhi','addressCountry':'IN'},
