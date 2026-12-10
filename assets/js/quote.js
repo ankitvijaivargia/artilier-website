@@ -23,14 +23,10 @@
     const mn = document.getElementById('mnav');
     if (mn && !mn.hasAttribute('hidden')) { const b = document.getElementById('burger'); if (b) b.click(); }
     const need = el && el.getAttribute('data-quote');
-    /* data-quote="strike-off" (or "sample-kit") switches the request to a paid
-       strike-off; any other value preselects the craft. */
-    const rt = v => { const r = dlg.querySelector(`input[name=request_type][value="${v}"]`); if (r) r.checked = true; };
-    if (need === 'strike-off' || need === 'sample-kit') rt('Paid strike-off or sample kit');
-    else if (need) { rt('Free make-ability review'); const sel = dlg.querySelector('select[name=sector]'); if (sel && [...sel.options].some(o => o.value === need)) sel.value = need; }
+    if (need) { const sel = dlg.querySelector('select[name=sector]'); if (sel && [...sel.options].some(o => o.value === need)) sel.value = need; }
     dlg.showModal();
     document.body.classList.add('qd-open');
-    const first = dlg.querySelector('input[name=request_type]:checked') || dlg.querySelector('input[name=name]'); if (first) first.focus();
+    const first = dlg.querySelector('input[name=name]'); if (first) first.focus();
     if (window.artilierTrack) window.artilierTrack('quote_drawer_open', { cta_page: location.pathname.slice(0, 100), need: need || undefined }, 'qd|' + Date.now());
   };
   const close = () => { dlg.close(); };

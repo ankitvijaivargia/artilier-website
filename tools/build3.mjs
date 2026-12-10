@@ -121,7 +121,7 @@ const enquiryForm = (id = 'contactForm') => `
   <div class="row">
     <div class="f"><label for="c-ct">What do you need?</label>
       <select id="c-ct" name="enquiry">
-        <option>Make-ability review of a drawing (free)</option>
+        <option>Talk through an idea or drawing</option>
         <option>Bespoke rug from my own artwork</option><option>A design from the collection, re-sized</option>
         <option>A design from the collection, re-coloured</option><option>Several rugs for one project</option>
         <option>Embroidery — wall panels or framed art</option><option>Embroidered headboards</option><option>Embroidered fabric by the metre</option><option>Embroidery — upholstery panels or soft furnishings</option><option>Leather — wall panels, headboards or trims</option><option>Stone — inlay, table tops or furniture</option><option>Inlay furniture — mother-of-pearl or bone</option><option>Wall works — wall art or relief panels</option>
@@ -163,18 +163,18 @@ const enquiryForm = (id = 'contactForm') => `
   <div class="f"><label for="c-fl">Link to drawings, BOQ or moodboard</label><input id="c-fl" name="files_link" type="text" inputmode="url" maxlength="500" placeholder="WeTransfer, Dropbox or Google Drive link"><span class="f-hint">Or email files to <a href="mailto:studio@artilier.co">studio@artilier.co</a> with your name in the subject and we will match them to this enquiry.</span></div>
   <label class="f-check" style="display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.5;margin:4px 0 18px"><input type="checkbox" name="nda_requested" value="yes" style="margin-top:4px"> <span>Send me a mutual NDA before I share drawings. Your designs stay yours; we do not show them without your written consent.</span></label>
   <button type="submit" class="cta" style="justify-content:center">Send the enquiry <span>→</span></button>
-  <p class="f-note" style="text-align:center;margin-top:-4px">Contracted &amp; exported by Art Avenue Pvt. Ltd. · Written make-ability review in 5 working days</p>
+  <p class="f-note" style="text-align:center;margin-top:-4px">Trade only · ARTILIER is a studio of Art Avenue Pvt. Ltd.</p>
   <p class="f-status" id="${id}Status" role="status" aria-live="polite"></p>
-  <p class="f-note">Trade only, no fixed minimum order. We read every enquiry ourselves and reply individually. Rug lead times usually run 6–12 weeks from strike-off approval; embroidered wall panels and headboards typically take 3–4 months, embroidered fabric 6–8 weeks. Costing follows once construction, materials, dimensions and sampling are understood. Your details are used only to reply to this enquiry.</p>
+  <p class="f-note">Trade only, no fixed minimum order. We read every enquiry ourselves and reply personally. Cost and timing follow once we understand the piece. Your details are used only to reply to this enquiry.</p>
 </form>`;
 
 const contact = shell({
   path:'contact/', up:'../', pageType:'ContactPage',
   title:'Start a Project — Trade Enquiries | ARTILIER',
   desc:'Brief a rug, embroidery, leather, stone, inlay furniture or wall works commission. Trade enquiries from designers and architects, answered from New Delhi.',
-  lb:'Contact · Start a project', h1:'Start a<br>', h1it:'project.',
-  lead:`<p class="bd">Send a drawing, artwork or reference with the sizes. Within five working days we return a written make-ability review, free of charge: whether it can be made by hand, the technique and materials we recommend, the risks, and what we would sample first.</p>
-    <div class="wp-meta"><span><b>Free review in 5 working days</b></span><span>NDA on request</span><span>Trade only</span></div>
+  lb:'Contact · Discuss a project', h1:'Discuss a<br>', h1it:'project.',
+  lead:`<p class="bd">Tell us what you have in mind: a drawing, a photograph, a material, a pattern, or an idea that isn’t a design yet. We read every enquiry ourselves, and we’ll come back with questions, thoughts on which craft could carry it, and what might be difficult.</p>
+    <div class="wp-meta"><span><b>Discussed individually</b></span><span>NDA on request</span><span>Trade only</span></div>
     <div class="guide-opts" role="navigation" aria-labelledby="guides-h" data-guides style="margin-top:34px">
       <span class="lb" id="guides-h" style="display:block;margin-bottom:14px">Before you brief us · Specifier guides</span>
       <div class="backhome-l">${GUIDES.map(([slug, key, , t]) => `<a href="../guides/${slug}/" data-guide="${key}">${t} →</a>`).join('')}</div>
@@ -188,7 +188,7 @@ const contact = shell({
       <h2 class="d2">Send what you<br><span class="it">have.</span></h2>
       <div class="prose" style="margin-top:22px">
         <p>Artwork or drawing, rug sizes, colour scheme, construction preference, quantity, project location and target date all help — but none is required to start. If information is missing, we tell you what needs resolving before anything can be costed properly.</p>
-        <p>What comes back, within five working days of receiving drawings and sizes: a written make-ability review covering technique and material, the questions we need answered, the risks, and what we would sample first. Where there is enough information, an indicative price and lead-time range follows. The next step is a paid strike-off, its fee credited against the order. See <a href="../development/">from drawing to strike-off</a>.</p>
+        <p>What comes back: our honest view of how it could be made, which craft and material we would try, what we need to know, and where there is enough to go on, a rough idea of cost. Usually the next step is a paid sample, its fee credited against the order if the project goes ahead. See <a href="../development/">how we work</a>.</p>
       </div>
       <div class="contact-opts">
         <a href="mailto:studio@artilier.co"><b>Email</b>studio@artilier.co</a>
@@ -217,37 +217,29 @@ ${sec('Before you write', 'Questions we are', 'often asked.', qa([
 const about = shell({
   path:'about/', up:'../', pageType:'AboutPage',
   title:'About ARTILIER: the Studio of Art Avenue Pvt. Ltd.',
-  desc:'ARTILIER is the architectural surface studio of Art Avenue Pvt. Ltd., the registered company that contracts, invoices and exports every order. Trade only.',
-  lb:'About the studio', h1:'The studio,<br>and the company ', h1it:'behind it.',
-  lead:`<p class="bd">ARTILIER is the architectural surface studio of Art Avenue Pvt. Ltd., the registered manufacturing and export company that contracts, invoices and exports every order. It is a trade-only B2B studio and export atelier: hand-made surfaces for interiors, developed from the designer’s drawing, led by embroidery.</p>
+  desc:'A small studio in New Delhi for hand-made surfaces in interiors, working with specialist workshops across India. A studio of Art Avenue Pvt. Ltd. Trade only.',
+  lb:'About the studio', h1:'A studio for<br>hand-made ', h1it:'surfaces.',
+  lead:`<p class="bd">ARTILIER is a small studio in New Delhi for hand-made surfaces in interiors. We work with designers, architects and hospitality studios who want something on a wall, a bed, a floor or a piece of furniture that a catalogue can’t give them.</p>
     <div class="wp-meta"><span><b>Studio: ARTILIER</b></span><span>Company: Art Avenue Pvt. Ltd.</span><span>Trade only</span></div>`,
   nodes:[
-    { '@type':'Person','@id':`${HOST}/about/#ankit`,'name':'Ankit Vijaivargia','jobTitle':'Founder — Commercial, Manufacturing & Development','sameAs':['https://www.linkedin.com/in/ankitvijaivargia/'],'worksFor':{'@id':`${HOST}/#organization`} },
+    { '@type':'Person','@id':`${HOST}/about/#ankit`,'name':'Ankit Vijaivargia','jobTitle':'Founder','sameAs':['https://www.linkedin.com/in/ankitvijaivargia/'],'worksFor':{'@id':`${HOST}/#organization`} },
     { '@type':'Person','@id':`${HOST}/about/#payal`,'name':'Payal Samal','jobTitle':'Co-Founder and Design Head — Interior Designer','worksFor':{'@id':`${HOST}/#organization`} }
   ],
   body:`
-${sec('How the studio is built', 'ARTILIER is new.<br>The experience behind it', "isn't.", `<div class="facts">
-    <div><b>Experience</b><span>The founder’s decade of custom manufacturing</span></div>
-    <div><b>Design direction</b><span>Led by an interior designer</span></div>
-    <div><b>Studio</b><span>New Delhi: client partnerships, development, sampling and quality control. Meetings by appointment; there is no public showroom</span></div>
-    <div><b>Making</b><span>Established workshops across India, chosen for each craft</span></div>
-    <div><b>Contracting</b><span>Art Avenue Pvt. Ltd., a company registered in India, CIN U17299RJ2021PTC077415: contracts, invoices, exports</span></div>
-    <div><b>International</b><span>Embroidered wall panels made for a hotel suite in Germany (2025), as manufacturer to a design practice; enquiries from studios in the US, the UK, the Gulf and Europe</span></div>
-  </div>`, { intro:'That combination is what closes the gap between a drawing and an embroidered wall, a headboard or a rug that can actually be made well — where artwork, technique, thread or yarn, colour, proportion, cost and finishing all have to come together.' })}
-${sec('The people', 'Two perspectives.', 'One studio.', `<div class="cols2">
-    <div class="prose"><h3>Ankit Vijaivargia</h3><p><b>Founder.</b> Ankit brings over a decade of experience in custom manufacturing. He leads international studio partnerships, commercial scoping, workshop accountability and the make-ability reviews: what a design will take to make, in thread and yarn, stitch and construction, backing and mounting, sampling, costing and quality control. He stays on it from the first drawing to the finished piece.</p></div>
-    <div class="prose"><h3>Payal Samal</h3><p><b>Co-Founder · Design Head · Interior Designer.</b> Payal is an interior designer by profession. She reads a project from the specifying designer’s side: architectural elevations, proportion, lighting conditions and the material palette, and how a surface will sit in the room. She leads the studio’s design direction and the development of bespoke artwork.</p></div>
-  </div>`, { dark:true, intro:'Every artwork, drawing and specification passes through both: one person who has spent over a decade making things, and one who designs the interiors those things go into.' })}
-${sec('What we do', 'Hand-made surfaces,', 'developed and made.', list([
-  '<b>Embroidery, first</b> — hand-embroidered wall panels, wallcoverings, headboards and textile panels, developed from the designer’s artwork. <a href="../embroidery/">Embroidery</a>',
-  '<b>Rugs and flatweaves</b> — from the designer’s artwork or the collection, re-coloured and re-sized to the project. <a href="../collection/">Rugs</a>',
-  '<b>Hair-on hide and leather</b> — panels, headboards and trims. <a href="../leather/">Leather</a>',
-  '<b>Bone and mother-of-pearl inlay</b> — tables, chests and consoles made to the drawing. <a href="../inlay/">Inlay furniture</a>',
-  '<b>Other surface work</b> — stone inlay, wall works and cladding, made through specialist workshops by enquiry and sampled before any commitment.'
+${sec('The studio', 'Why we', 'exist.', `<div class="prose"><p>We don’t own one factory that does everything. Embroidery, weaving, hide and inlay are separate crafts with their own masters, and we work with the workshops whose people do that work every day. Our part is understanding what you’re after, knowing which craft can carry it, and staying with the work from the first conversation to the finished piece.</p><p>Sometimes that means making a design exactly as drawn. Sometimes it means suggesting another technique, or telling you honestly that something isn’t practical. <a href="../workshops/">The workshops</a>.</p></div>`)}
+${sec('The people', 'Two of us,', 'two perspectives.', `<div class="cols2">
+    <div class="prose"><h3>Ankit Vijaivargia</h3><p><b>Founder.</b> Ankit has spent over a decade in custom manufacturing. He knows how thread, yarn, hide and shell behave, what a design will take to make, and when it’s worth trying another way. He looks after the workshops, the costing and the conversation about what’s possible.</p></div>
+    <div class="prose"><h3>Payal Samal</h3><p><b>Co-Founder and Design Head.</b> Payal is an interior designer. She reads a brief from the designer’s side: the elevation, the proportions, the light in the room and the materials around the piece. She leads the studio’s design direction and the development of bespoke artwork.</p></div>
+  </div>`, { dark:true })}
+${sec('What we work with', 'Areas', 'of craft.', list([
+  '<b>Embroidered surfaces</b>: wall panels, wallcoverings, headboards and textile panels. <a href="../embroidery/">Embroidery</a>',
+  '<b>Rugs</b>: hand-tufted, flatwoven and hand-knotted, from your artwork or our collection. <a href="../collection/">Rugs</a>',
+  '<b>Leather and hide</b>: panels, headboards and trims. <a href="../leather/">Leather and hide</a>',
+  '<b>Inlay and marquetry</b>: bone and mother-of-pearl furniture; straw marquetry and other techniques we can explore. <a href="../inlay/">Inlay</a>',
+  '<b>Sculpted paper, woven and printed textiles</b>: areas we are exploring with specialist workshops, always starting with a trial. <a href="../art-programmes/">Art programmes</a>'
 ]))}
-${sec('ARTILIER and Art Avenue Pvt. Ltd.', 'One studio,', 'one accountable company.', `<div class="prose"><p>ARTILIER is where design development, sampling and the client relationship sit. Art Avenue Pvt. Ltd. (CIN U17299RJ2021PTC077415), the registered manufacturing and export company behind it, contracts, invoices and exports every order, and is responsible to the client for the work of every workshop it engages. A project has one supplier, one point of coordination and established export documentation.</p><p>Workshop names and locations are shared under a confidentiality agreement when a project needs them, not published. See <a href="../workshops/">the workshops</a>.</p></div>`)}
-${sec('Where the work sits', 'Studio in Delhi,', 'made across India.', `<div class="prose"><p>Development, sampling, finishing and quality control sit in the New Delhi studio. Making runs through established workshops across India, chosen for the craft each piece needs. The specification and the approved reference sample are held and checked in one place. More in <a href="../development/">from drawing to strike-off</a>, <a href="../quality/">quality and sign-off</a> and <a href="../process/">the process</a>.</p></div>`, { dark:true })}
-${ctaBlock('../', 'contact/?type=review', 'Send a drawing for review', [['development/','From drawing to strike-off'],['quality/','Quality and sign-off'],['trade/','Working with us']])}`
+${sec('The company', 'Who you', 'contract with.', `<div class="prose"><p>ARTILIER is a studio of Art Avenue Pvt. Ltd. (CIN U17299RJ2021PTC077415), a manufacturing and export company registered in India, which contracts, invoices and ships our work. We work trade only, and meet clients at the New Delhi studio by appointment; there is no public showroom.</p><p>Workshop names are shared when a project needs them, under confidentiality.</p></div>`, { dark:true })}
+${ctaBlock('../', 'contact/', 'Discuss a project', [['development/','How we work'],['quality/','Samples and the finished work'],['trade/','Working with us']])}`
 });
 
 /* ── /projects/ and /projects/<slug>/ ─────────────────────────────── */
@@ -275,7 +267,7 @@ const projects = shell({
   lead:`<p class="bd">Completed work — the brief, what we developed for it and how it was made. Some projects are shown without naming the client or the property.</p>`,
   body: hasProjects ? `
 <section class="sec"><div class="cg">${projectsData.map((p, i) => `<figure class="cgi">${p.hero ? `<a href="${esc(p.slug)}/" aria-hidden="true" tabindex="-1">${slotImg(p.hero, p.name, '../', i < 3)}</a>` : ''}<figcaption><b><a href="${esc(p.slug)}/">${esc(p.name)}</a></b><span>${esc(pCaption(p))}</span></figcaption>${p.designer ? `<p class="bd-s">With ${esc(p.designer)}</p>` : ''}</figure>`).join('')}</div></section>
-${ctaBlock('../', 'contact/', 'Start a project', [['embroidery/','Embroidery'],['hospitality/','Hospitality'],['bespoke/','Bespoke development']])}` : `
+${ctaBlock('../', 'contact/', 'Discuss a project', [['embroidery/','Embroidery'],['hospitality/','Hospitality'],['bespoke/','Bespoke development']])}` : `
 <section class="sec">
   <div class="empty-note">
     <span class="lb">Being documented</span>
@@ -283,7 +275,7 @@ ${ctaBlock('../', 'contact/', 'Start a project', [['embroidery/','Embroidery'],[
     <p>Until then, the clearest view of our work is <a href="../collection/designs/">the rug collection</a>, <a href="../embroidery/">our embroidery</a> and how we <a href="../bespoke/">develop pieces from a designer’s artwork</a>. If you would like to discuss work relevant to your project, <a href="../contact/">write to us</a>.</p>
   </div>
 </section>
-${ctaBlock('../', 'contact/', 'Start a project', [['collection/','Rugs'],['collection/designs/','Rug designs'],['embroidery/','Embroidery'],['leather/','Leather'],['stone/','Stone'],['inlay/','Inlay furniture'],['bespoke/','Bespoke development']])}`
+${ctaBlock('../', 'contact/', 'Discuss a project', [['collection/','Rugs'],['collection/designs/','Rug designs'],['embroidery/','Embroidery'],['leather/','Leather'],['stone/','Stone'],['inlay/','Inlay furniture'],['bespoke/','Bespoke development']])}`
 });
 
 /* Gallery rhythm in a 12-column grid: wide+narrow, narrow+wide, three narrow,
@@ -331,7 +323,7 @@ ${(p.brief || p.developed) ? `<section class="sec"><div class="cols2">${[['The b
 ${media.length ? `<section class="sec gal-sec"><div class="gal">${media.map((id, i) => `<figure${galW(i) ? ' class="w"' : ''}>${slotImg(id, p.name + ' — detail', UP, false, galW(i) ? 'wide' : 'gal')}<figcaption data-mf="${esc(id)}"></figcaption></figure>`).join('')}</div></section>` : ''}
 ${designs.length ? `<section class="sec"><div class="sec-hd"><div><span class="lb">In the collection</span><h2 class="d2">Designs in this<br><span class="it">project.</span></h2></div>
   <p class="bd">${designs.map(d => `<a href="${UP}collection/${esc(d.slug)}/">${esc(d.name)}</a>`).join(' · ')}</p></div></section>` : ''}
-${ctaBlock(UP, 'contact/', 'Start a project', [['projects/','All projects'],['bespoke/','Bespoke development'],['embroidery/','Embroidery']])}
+${ctaBlock(UP, 'contact/', 'Discuss a project', [['projects/','All projects'],['bespoke/','Bespoke development'],['embroidery/','Embroidery']])}
 </main>` + footer(UP);
 };
 
@@ -579,7 +571,7 @@ ${sec('Questions', 'From UAE', 'practices.', qa([
   common.pricing,
   ['Can you make a rug for a majlis or a very large room?', 'Every rug is made to order, so the size follows the room rather than a standard size. Send the floor plan: proportions are resolved with you before sampling, and any size limit for the chosen construction is confirmed at that stage.'],
   ['Carpet or rug — does the wording matter?', 'No. Brief us in the term your drawings use — tailor-made carpet, bespoke rug or made-to-measure rug; we confirm the construction, size and finish in the specification.']]), { dark:true })}
-${ctaBlock(UP2, 'contact/?type=residential', 'Start a UAE project', [...marketLinks('uae'), ['hospitality/','Hospitality'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
+${ctaBlock(UP2, 'contact/?type=residential', 'Discuss a UAE project', [...marketLinks('uae'), ['hospitality/','Hospitality'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
 });
 
 const ksa = market({
@@ -621,7 +613,7 @@ ${sec('Questions', 'From Saudi', 'practices.', qa([
   common.time,
   saImport,
   common.pricing]), { dark:true })}
-${ctaBlock(UP2, 'contact/?type=hospitality', 'Start a Saudi project', [...marketLinks('saudi-arabia'), ['hospitality/','Hospitality'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
+${ctaBlock(UP2, 'contact/?type=hospitality', 'Discuss a Saudi project', [...marketLinks('saudi-arabia'), ['hospitality/','Hospitality'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
 });
 
 const uk = market({
@@ -659,7 +651,7 @@ ${sec('Questions', 'From UK', 'practices.', qa([
   common.time,
   ukDuty('carpets and rugs (chapter 57)', ''),
   common.pricing]))}
-${ctaBlock(UP2, 'contact/?type=bespoke', 'Start a UK project', [...marketLinks('uk'), ['bespoke/','Bespoke development'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
+${ctaBlock(UP2, 'contact/?type=bespoke', 'Discuss a UK project', [...marketLinks('uk'), ['bespoke/','Bespoke development'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
 });
 
 const us = market({
@@ -686,7 +678,7 @@ ${sec('Questions', 'From US', 'practices.', qa([
   ['Can a Hamptons rug be timed to the season?', 'Tell us the date the rug must be on site. Lead times usually run 6–12 weeks from strike-off approval and can extend to six months in some cases, so the earlier the brief, the more options remain open.'],
   common.contract,
   common.pricing]))}
-${ctaBlock(UP2, 'contact/?type=residential', 'Start a US project', [...marketLinks('us'), ['collection/designs/','The collection'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
+${ctaBlock(UP2, 'contact/?type=residential', 'Discuss a US project', [...marketLinks('us'), ['collection/designs/','The collection'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
 });
 
 /* ── /fr/ — French trade page ──────────────────────────────────────── */
@@ -844,7 +836,7 @@ const notFound = head({ title:'Page not found | ARTILIER', desc:'This page does 
   <span class="lb">404 · Page not found</span>
   <h1 class="d1">This page is<br><span class="it">not here.</span></h1>
   <p class="bd" style="max-width:52ch">The address may have changed. Everything ARTILIER makes is still a click away.</p>
-  <div class="links"><a href="/collection/designs/">The collection</a><a href="/bespoke/">Bespoke development</a><a href="/hospitality/">Hospitality</a><a href="/trade/">Trade</a><a href="/contact/">Start a project</a></div>
+  <div class="links"><a href="/collection/designs/">The collection</a><a href="/bespoke/">Bespoke development</a><a href="/hospitality/">Hospitality</a><a href="/trade/">Trade</a><a href="/contact/">Discuss a project</a></div>
 </section>
 </main>` + footer('/');
 
@@ -889,7 +881,7 @@ const embUae = embMarket({
   serviceName:'Bespoke hand embroidery for UAE and Gulf interiors',
   area:[country('United Arab Emirates','AE'), country('Qatar','QA'), country('Kuwait','KW'), country('Bahrain','BH'), country('Oman','OM')],
   serviceDesc:'Hand-embroidered wall panels, framed art, headboards, upholstery panels, cushions and drapery in zardozi, zari, aari, raffia and hand embroidery, for residential, hospitality and gallery projects in the UAE and the wider Gulf.',
-  rugs:'trade/uae/', rugsLabel:'Rugs for UAE projects', cta:'Start a UAE embroidery project',
+  rugs:'trade/uae/', rugsLabel:'Rugs for UAE projects', cta:'Discuss a UAE embroidery project',
   body:`
 ${sec('Where it is used', 'From the majlis', 'to the suite.', list([
   '<b>Majlis and reception rooms</b> — hand-embroidered wallcoverings made wall to wall, or wall panels and framed pieces sized to the wall',
@@ -926,7 +918,7 @@ const embKsa = embMarket({
   meta:['Saudi projects','Residential · hospitality · cultural','No fixed minimum'],
   serviceName:'Bespoke hand embroidery for Saudi Arabia interiors', area:[country('Saudi Arabia','SA')],
   serviceDesc:'Hand-embroidered wall panels, framed art, headboards, upholstery panels, cushions and drapery in zardozi, zari, aari, raffia and hand embroidery, for residential, hospitality and cultural projects in Saudi Arabia.',
-  rugs:'trade/saudi-arabia/', rugsLabel:'Rugs for Saudi projects', cta:'Start a Saudi embroidery project',
+  rugs:'trade/saudi-arabia/', rugsLabel:'Rugs for Saudi projects', cta:'Discuss a Saudi embroidery project',
   body:`
 ${sec('Where it is used', 'Panels, headboards,', 'whole schemes.', list([
   '<b>Residences</b> — wall-to-wall embroidered wallcoverings, majlis wall panels, framed works, <a href="'+UP2+'embroidery/headboards/">headboards</a> and soft furnishings',
@@ -956,7 +948,7 @@ const embUk = embMarket({
   meta:['London & UK','Made to commission','No fixed minimum'],
   serviceName:'Bespoke hand embroidery for UK interior designers', area:[country('United Kingdom','GB')],
   serviceDesc:'Hand-embroidered wall panels, framed art, headboards, upholstery panels, cushions and drapery in zardozi, zari, aari, raffia and hand embroidery, for residential, hospitality and gallery projects in London and the UK.',
-  rugs:'trade/uk/', rugsLabel:'Rugs for UK projects', cta:'Start a UK embroidery project',
+  rugs:'trade/uk/', rugsLabel:'Rugs for UK projects', cta:'Discuss a UK embroidery project',
   body:`
 ${sec('Where it is used', 'Made for the drawing,', 'not the catalogue.', list([
   '<b>Residential</b> — hand-embroidered wallcoverings for dining rooms and halls, <a href="'+UP2+'embroidery/headboards/">embroidered headboards</a>, cushion fronts and curtain borders, each made to the room',
@@ -986,7 +978,7 @@ const embUs = embMarket({
   meta:['New York & US','Made to commission','No fixed minimum'],
   serviceName:'Bespoke hand embroidery for US interior designers', area:[country('United States','US')],
   serviceDesc:'Hand-embroidered wall panels, framed art, headboards, upholstery panels, cushions and drapery in zardozi, zari, aari, raffia and hand embroidery, for residential, hospitality and gallery projects in New York and the United States.',
-  rugs:'trade/us/', rugsLabel:'Rugs for US projects', cta:'Start a US embroidery project',
+  rugs:'trade/us/', rugsLabel:'Rugs for US projects', cta:'Discuss a US embroidery project',
   body:`
 ${sec('Where it is used', 'Apartments, houses,', 'galleries.', list([
   '<b>Apartments and townhouses</b> — hand-embroidered wallcoverings made wall to wall, wall panels, <a href="'+UP2+'embroidery/headboards/">headboards</a> and cushion fronts sized to the room',
@@ -1116,7 +1108,7 @@ const guidesHub = shell({
   body:`
 ${sec('Sampling', 'Before', 'production.', qa([[`<a href="../guides/strike-offs-and-sampling/">Strike-offs and sampling</a>`, 'How a bespoke rug is sampled before production: yarn, colour and a woven strike-off — what each shows, how to judge it, and how long it takes.']]), { dark:true })}
 ${sec('Six disciplines', 'What to send,', 'and when.', qa(GUIDES.map(([slug, , , t]) => [`<a href="../guides/${slug}/">${esc(t)}</a>`, `${esc(guideDesc(slug).replace(/^A guide for [^:]+: /, '').replace(/^./, c => c.toUpperCase()))}`])))}
-${ctaBlock('../', 'contact/', 'Start a project', [['bespoke/','Bespoke development'],['process/','Process'],['trade/','Working with us']])}`
+${ctaBlock('../', 'contact/', 'Discuss a project', [['bespoke/','Bespoke development'],['process/','Process'],['trade/','Working with us']])}`
 });
 
 /* ── application hubs and Europe (lead-generation push, 8 Dec 2026) ──
@@ -1342,7 +1334,7 @@ ${sec('Questions', 'From European', 'practices.', qa([
   ['Can we approve samples before production?', 'Yes. Rugs are proved in a strike-off; embroidery has a strike-off where one is required; leather, stone, inlay and wall works have a sample. Each is approved before production.'],
   ['What are the lead times?', 'Rugs usually take 6–12 weeks from strike-off approval. Embroidered wall panels and headboards typically take 3–4 months, embroidered fabric 6–8 weeks, leather 2–4 months, stone and inlay furniture 6–8 weeks after sample approval, and wall works 4–12 weeks from sample approval.']
 ]), { dark:true })}
-${ctaBlock('../../', 'contact/', 'Start a European project', [...marketLinks('europe'), ['fr/','Français'], ['wall-panels/','Wall panels'], ['headboards/','Headboards']])}`
+${ctaBlock('../../', 'contact/', 'Discuss a European project', [...marketLinks('europe'), ['fr/','Français'], ['wall-panels/','Wall panels'], ['headboards/','Headboards']])}`
 });
 
 /* ── /samples/: sample requests and technical documents (8 Dec 2026) ──
@@ -1373,7 +1365,7 @@ const sampleForm = `
   </div>
   <div class="f"><label for="s-ms">What the samples are for *</label><textarea id="s-ms" name="brief" required maxlength="3000" rows="3" placeholder="The rooms, the scheme, colours or a reference you want us to match."></textarea></div>
   <button type="submit" class="cta" style="justify-content:center">Request samples <span>→</span></button>
-  <p class="f-note" style="text-align:center;margin-top:-4px">Strike-offs and samples are paid trade requests, quoted with courier included. A strike-off fee is credited against the production order. The make-ability review is free.</p>
+  <p class="f-note" style="text-align:center;margin-top:-4px">Samples are paid, with courier included. If the project goes ahead, the sample fee is credited against the order.</p>
   <p class="f-status" id="sampleFormStatus" role="status" aria-live="polite"></p>
 </form>`;
 const specForm = `
@@ -1456,135 +1448,96 @@ ${sec('Questions', 'From practices', 'in India.', qa([
   ['Is there a minimum order?', 'No fixed minimum order quantity. A single piece is welcome.'],
   ['Do you sell to homeowners?', 'No. ARTILIER works trade only, with architects, interior designers and hospitality teams.']
 ]))}
-${ctaBlock('../../', 'contact/', 'Start a project in India', [['samples/','Samples and specification'], ['wall-panels/','Wall panels'], ['headboards/','Headboards'], ['trade/','Trade terms']])}`
+${ctaBlock('../../', 'contact/', 'Discuss a project in India', [['samples/','Samples and specification'], ['wall-panels/','Wall panels'], ['headboards/','Headboards'], ['trade/','Trade terms']])}`
 });
 
 /* ── /development/ and /quality/ (Dec 2026 positioning: hand-made surfaces,
    embroidery first). Every statement restates owner-confirmed terms: free
-   make-ability review in 5 working days, paid strike-off credited against
+   (comment superseded 10 Dec 2026: human voice, no fixed review time) paid strike-off credited against
    the order (fee never published), 2–3 weeks, reference sample, checks in
    New Delhi, export through Art Avenue Pvt. Ltd. No certifications, fire
    results, tolerances or client names are asserted. Images: Germany hotel-
    suite panels only (made as manufacturer to a design practice, 2025). */
-const B_LABEL = 'Made by the studio for a design practice · Germany · 2025';
+const B_LABEL = 'Made for a design practice · Germany · 2025';
 const devGal = [['pj-germany-6','The design outlined in metallic thread on the frame'],['pj-germany-4','Metallic thread laid over cotton-cord padding, the drawing still visible'],['pj-germany-3','Shell motif and scrollwork being couched'],['pj-germany-8','The finished panel']];
 const development = shell({
-  path:'development/', up:'../', crumbName:'From drawing to strike-off',
-  title:'From Drawing to Strike-Off: Bespoke Development | ARTILIER',
-  desc:'How a designer’s drawing becomes an approved sample: a free make-ability review in five working days, then a paid strike-off credited against the order.',
-  lb:'Development · From drawing to strike-off', h1:'From drawing<br>to ', h1it:'strike-off.',
-  lead:`<p class="bd">Most of the work in a hand-made surface happens before production: choosing the technique, the materials, the scale and the colour, and proving them in a sample you can hold. This is the part we are paid for first, and the part that protects your project.</p>
-    <div class="wp-meta"><span><b>Free review · 5 working days</b></span><span>Paid strike-off, credited</span><span>Reference sample kept by both</span></div>
-    <ol class="dev-seq" aria-label="How a drawing becomes production">
-      <li><b>Designer drawing</b><span>Your elevation, artwork or CAD, with sizes</span></li>
-      <li><b>Strike-off V1</b><span>Made in the real technique, returned with written correction notes</span></li>
-      <li><b>Approved strike-off V2</b><span>Signed, and kept in two identical pieces: one with you, one with us</span></li>
-      <li><b>Production piece</b><span>Made and checked against V2</span></li>
-    </ol>`,
-  nodes:[ service('development/', 'Bespoke development and sampling of hand-made surfaces', 'Make-ability review, strike-off and sample development', 'Written make-ability review of a designer’s drawing, followed by a paid strike-off or development sample approved in the hand before production, for embroidered wall panels, headboards, rugs, hide and inlay.', 'Interior designers, architects and hospitality design studios') ],
+  path:'development/', up:'../', crumbName:'How we work',
+  title:'How We Work: From an Idea to a Hand-Made Piece | ARTILIER',
+  desc:'How a designer’s idea becomes a hand-made surface: a conversation, the right craft, usually a paid sample, then production when the piece is right.',
+  lb:'How we work', h1:'It starts with<br>a ', h1it:'conversation.',
+  lead:`<p class="bd">Every project is different, because every material and every workshop is. This is how things usually unfold, and where they tend not to.</p>
+    <div class="wp-meta"><span><b>Discussed individually</b></span><span>Usually a sample first</span><span>Trade only</span></div>`,
+  nodes:[ service('development/', 'Development of hand-made surfaces from a designer’s idea', 'Craft and material development, sampling and production', 'Conversation about the design intent, choice of craft and material with specialist workshops, paid samples or material trials where they help, and production once the sample and the project are agreed.', 'Interior designers, architects and hospitality design studios') ],
   body:`
-${sec('Stage 1 · 5 working days', 'A make-ability', 'review, free.', `<div class="cols2">
-    <div class="prose"><p>Send the drawing, artwork or reference with sizes. Within five working days of receiving them we return a written review, one or two pages, from our design head and our production lead.</p><p>If you need a confidentiality agreement before sharing drawings, ask for one and we send a mutual NDA first.</p></div>
-    ${list(['<b>Can it be made by hand</b>, as drawn or with changes','<b>Technique and materials</b> we recommend, and the alternatives','<b>What the drawing does not yet tell us</b>: references, density, edges, mounting, any testing the project needs','<b>Risks</b> and how we would manage them','<b>What we would sample first</b>, and why','<b>An indicative range</b> for the sample, production and lead time, where there is enough information'])}
-  </div>`)}
-${sec('Stage 2 · about 2–3 weeks', 'A paid strike-off', 'you approve in the hand.', `<div class="cols2">
-    <div class="prose"><p>A strike-off is a section of the real design, made in the real technique and materials, at full scale. It is how you judge colour against the ground, the density of the stitch, the height of padded work and the finish of the edges before anything is made in quantity.</p><p>It typically takes 2–3 weeks once the drawing and colour references are confirmed, depending on the material and technique. The fee includes courier and is credited in full against the production order. The number of revision rounds is agreed in the quotation.</p></div>
-    <div class="prose"><p>On approval you sign a short approval form. The approved sample is signed and made, or cut, in two identical pieces: you keep one and we keep one in the studio. That reference, with the signed specification, is what production is checked against. Nothing else.</p><p>Read more in the guide to <a href="../guides/strike-offs-and-sampling/">strike-offs and sampling</a>.</p></div>
-  </div>`, { dark:true })}
-${sec('On the frame', 'From the drawing', 'to the panel.', `<div class="gal">${devGal.map(([id, ph]) => `<figure class="q">${slotImg(id, ph, '../', false, 'quarter')}<figcaption>${esc(ph)}. ${B_LABEL}.</figcaption></figure>`).join('')}</div>`, { intro:'Embroidered wall panels for a hotel suite, made in 2025 as manufacturer to a design practice. Neither the practice nor the hotel is named. <a href="../projects/hotel-suite-germany/">The project record</a>.' })}
-${sec('Stage 3', 'A pilot', 'or feature piece.', `<div class="prose"><p>Before a full schedule, one piece or one room’s set is made to the approved sample: a single feature wall, a headboard for one room type, one rug. It shows how the approved strike-off scales, and it limits what either side commits until it has been seen.</p></div>`)}
-${sec('Stage 4', 'Production,', 'in agreed milestones.', `<div class="cols2">
-    ${list([
-  '<b>Specification sheet</b>: size, construction, materials, colour references, edges, reverse, fixing and packing, signed before production.',
-  '<b>First article</b>: on multi-unit and hospitality schedules, the first finished piece is photographed and measured against the reference and approved by you before the batch is made.',
-  '<b>Weekly progress</b>: dated photographs and a short report until dispatch. Changes to the date are reported as soon as they are known.',
-  '<b>Live walk-through</b>: on active projects, a 30-minute video walk-through of the work in the workshop, booked with us.'
-])}
-    <div class="prose"><h3>Payment terms</h3><p><b>Standard:</b> 50% on purchase order; 50% before dispatch, once you have approved the pre-dispatch QC report.</p><p><b>Hospitality schedules, on request:</b> 50% on purchase order; 20% on approval of the first-article photographs and measurements; 30% before dispatch, once you have approved the QC report.</p><p>Terms are confirmed in each quotation.</p></div>
-  </div>`, { dark:true })}
-${sec('Stage 5', 'Export delivery', 'and close-out.', `<div class="prose"><p>Final inspection against the reference sample, with an independent inspection at your option; a QC report with photographs before the balance is due; export crating, with the export documents issued by Art Avenue Pvt. Ltd. Quotes are ex-works, or FOB / CIF for sea freight and FCA / CIP for air. On arrival the delivery is checked against the packing list, and the reference sample and specification stay on file for repeat orders. See <a href="../quality/">quality and sign-off</a>.</p></div>`)}
-${sec('What we develop', 'Surfaces,', 'led by embroidery.', list([
-  '<a href="../embroidery/">Embroidered wall panels and wallcoverings</a>, <a href="../embroidery/headboards/">headboards</a> and framed textile panels',
-  '<a href="../collection/">Rugs and flatweaves</a> from your artwork',
-  '<a href="../leather/">Hair-on hide</a> panels and headboards',
-  '<a href="../inlay/">Bone and mother-of-pearl inlay</a> tops and furniture made to the drawing',
-  'Other surface work by enquiry, sampled before any commitment. We do not offer furniture prototyping.'
+${sec('First', 'Tell us', 'what you’re after.', `<div class="prose"><p>Tell us what you’re trying to achieve: the room, the surface, the feeling, the constraints. A drawing helps, but a photograph, a piece of fabric or a sketch on paper is enough to begin.</p><p>If you’d like an NDA before sharing anything, ask and we’ll send a mutual one.</p></div>`)}
+${sec('Then', 'We look for', 'the right craft.', `<div class="prose"><p>The same motif could be embroidered, woven, cut in hide or set in shell, and each gives a different result. We talk to the workshops who would make it, and come back with what we think will work, what might be difficult, and roughly what it could cost.</p><p>How long that takes depends on the idea. We’ll tell you when we expect to have something useful to show you.</p></div>`, { dark:true })}
+${sec('Usually', 'A sample', 'in the real material.', `<div class="prose"><p>For most pieces we make a sample in the real technique and material, so you can see how the thread sits on the ground or how the wool takes the colour. Some ideas need two or three rounds. Some need a trial of the material before anyone draws a full design.</p><p>A sample is paid, and its fee is credited against the order if the project goes ahead. It doesn’t commit either of us to production. Sometimes it tells us the idea needs to go another way. Read more in the guide to <a href="../guides/strike-offs-and-sampling/">strike-offs and sampling</a>.</p></div>`)}
+${sec('On the frame', 'From the drawing', 'to the panel.', `<div class="gal">${devGal.map(([id, ph]) => `<figure class="q">${slotImg(id, ph, '../', false, 'quarter')}<figcaption>${esc(ph)}. ${B_LABEL}.</figcaption></figure>`).join('')}</div>`, { intro:'Embroidered wall panels for a hotel suite, made in 2025 for a design practice. Neither the practice nor the hotel is named. <a href="../projects/hotel-suite-germany/">The project record</a>.' })}
+${sec('When it’s right', 'Then', 'we make it.', `<div class="prose"><p>Once you’re happy with the sample and the project makes sense, we agree quantities, price, timing and payment terms in a quotation. We keep a piece of the approved sample, and the work is made to it.</p><p>Hand-made pieces carry small differences from one to the next. That is part of the work, and the sample shows you what to expect. If something isn’t right, we talk it through and put it right under the terms we agreed. See <a href="../quality/">samples and the finished work</a>.</p></div>`, { dark:true })}
+${sec('The commercial side', 'Said', 'plainly.', list([
+  'ARTILIER is a studio of Art Avenue Pvt. Ltd., which contracts, invoices and exports the work.',
+  'Samples are charged, with courier included.',
+  'Prices, timing and payment terms are agreed for each project in the quotation.',
+  'We usually quote ex-works or free on board, and can arrange freight to your port or airport.',
+  'Your designs stay yours. We don’t show them without your permission.'
 ]))}
-${ctaBlock('../', 'contact/?type=review', 'Send a drawing for a free make-ability review', [['quality/','Quality and sign-off'],['workshops/','The workshops'],['samples/','Paid strike-offs and samples']])}`
+${ctaBlock('../', 'contact/', 'Discuss a project', [['quality/','Samples and the finished work'],['workshops/','The workshops'],['samples/','Samples and specification']])}`
 });
 
 const quality = shell({
-  path:'quality/', up:'../', crumbName:'Quality and sign-off',
-  title:'Quality Control and Sample Sign-Off | ARTILIER',
-  desc:'How ARTILIER holds production to the sample you approved: a reference sample kept by both sides, first-article approval, studio checks and optional inspection.',
-  lb:'Quality · Sample sign-off', h1:'Made to the sample<br>you ', h1it:'approved.',
-  lead:`<p class="bd">A hand-made piece will never be identical to another. What we control is the standard it is judged against: the signed specification and the reference sample you approved. Every check below is made against those two things.</p>
-    <div class="wp-meta"><span><b>Reference sample</b></span><span>First-article approval</span><span>Pre-dispatch QC report</span></div>`,
-  nodes:[ service('quality/', 'Quality control and sample sign-off', 'Quality control of hand-made production against an approved reference sample', 'Reference samples kept by client and studio, first-article approval on repeat orders, mid-production and final inspection in New Delhi, independent inspection at the client’s option.', 'Interior designers, architects and hospitality design studios') ],
+  path:'quality/', up:'../', crumbName:'Samples and the finished work',
+  title:'Samples and the Finished Work: Hand-Made Quality | ARTILIER',
+  desc:'How an approved sample guides hand-made production, what natural variation to expect, and how we handle anything that isn’t right. Trade only.',
+  lb:'Samples and the finished work', h1:'Made to the sample<br>you ', h1it:'approved.',
+  lead:`<p class="bd">A hand-made piece is never identical to the next. What keeps a project on course is the sample you approved and a clear written description of the piece, both agreed before production starts.</p>
+    <div class="wp-meta"><span><b>The approved sample</b></span><span>Natural variation, shown in advance</span><span>Trade only</span></div>`,
+  nodes:[ service('quality/', 'Sample approval and finishing of hand-made production', 'Sample approval, production follow-up and finishing', 'Production of hand-made surfaces to a sample approved by the client, with natural variation shown in the sample and any problems resolved under the terms of the quotation.', 'Interior designers, architects and hospitality design studios') ],
   body:`
-${sec('The standard', 'Two documents,', 'one sample.', `<div class="cols2">
-    <div class="prose"><h3>The specification sheet</h3><p>Size, construction, technique, materials, colour references, edges, reverse and fixing, packing, and any requirement you state, such as fire, cleaning or acoustic performance. You sign it before production.</p></div>
-    <div class="prose"><h3>The reference sample</h3><p>The approved strike-off, in two matching pieces with the same code: one with you, one sealed in our studio. Production, the first article and the final inspection are all judged against it. If it changes, a new sample is approved and given a new code.</p></div>
+${sec('The sample', 'What the work', 'is made to.', `<div class="cols2">
+    <div class="prose"><p>When you approve a sample, we keep a matching piece. The work is made to it, and to a written description of the piece: size, materials, colours, edges, backing and packing. If the design changes later, we make and approve a new sample.</p></div>
+    <div class="prose"><p>On larger orders we can photograph the first finished pieces for you before the rest are made, and send photographs before dispatch. Tell us what you need to see, and we agree it in the quotation.</p></div>
   </div>`)}
-${sec('The checks', 'Where we look,', 'and when.', `<div class="proc">
-    ${[['01','First article','On repeat orders, the first finished piece is photographed front, reverse and edges beside the reference, measured, and approved by you before the rest are made.'],['02','Mid-production','Each piece is checked on the frame or loom: colour against the reference, motif placement against the drawing, stitch tension, padding.'],['03','Final inspection','Dimensions, colour, pattern, stitch quality, security of beads and metal work, ground free of marks, edges, reverse, mounting, labelling.'],['04','Packing','Photographed before closing, packed as the specification says, labelled per piece with orientation.']].map(([n,t,d]) => `<div class="pstep"><span class="pn">${n}</span><span class="pt">${t}</span><span class="pd">${d}</span></div>`).join('\n    ')}
-  </div>`, { dark:true, intro:'The inspection record, with photographs, is sent to you before the balance is due.' })}
-${sec('Tolerances', 'Judged against', 'the reference.', `<div class="prose"><p>Hand embroidery, hand weaving, hide and inlay do not repeat to machine tolerances. Each quotation states the dimensional tolerances for its craft and size. Where a tolerance cannot fairly describe the work, such as colour in hand-dyed yarn, the grain of hide or the figure of shell and bone, the approved reference sample governs acceptance, and natural variation is disclosed on the specification sheet before production.</p></div>`)}
-${sec('Pre-dispatch QC', 'The report', 'you approve.', list([
-  '<b>Full-product photographs</b> of every piece, front and reverse.',
-  '<b>Macro detail photographs</b> of stitch, pile, joins and edges beside the reference.',
-  '<b>Measurements</b>, photographed with the tape against each piece.',
-  '<b>Backing and hardware</b>: mounting, fixing points, labels and orientation.',
-  '<b>Finish</b>: surface, edges, cleanliness, security of beads and metal work.',
-  '<b>Packing and crating</b>, photographed before closing.',
-  'Piece-by-piece inspection is the default for panels, headboards, rugs and inlay furniture. For long runs of small items, the sampling method is agreed in the quotation.'
+${sec('Natural variation', 'What hand-made', 'means.', `<div class="prose"><p>Hand-dyed thread and wool vary from batch to batch. Hide changes in colour and grain across one animal. Shell and bone each have their own figure. Stitches and knots are placed by hand. The sample shows you the range to expect; we would rather show you that honestly than promise a uniformity hand-made work cannot give.</p><p>Measurements and tolerances depend on the craft and the size, and are agreed for each project.</p></div>`, { dark:true })}
+${sec('If something isn’t right', 'We talk it', 'through.', `<div class="prose"><p>Tell us with photographs as soon as you can. We look at it against the sample and what we agreed, and work out with you how to put it right. How defects, transit damage, natural variation and changes after approval are handled is set out in your quotation.</p><p>Art Avenue Pvt. Ltd. contracts and invoices the work, so there is one company to deal with throughout.</p></div>`)}
+${sec('Seeing the work', 'If you’d like', 'to look.', list([
+  '<b>Video from the workshop</b>, booked with us, while your pieces are being made. See <a href="../workshops/">the workshops</a>.',
+  '<b>An inspection company</b> of your choice, at your cost, before dispatch.',
+  '<b>A visit</b> to the New Delhi studio, by appointment.'
 ]), { dark:true })}
-${sec('Your options', 'Inspect it', 'yourself.', list([
-  '<b>Live video</b>: a 30-minute walk-through from the workshop floor during production, booked with us. See <a href="../workshops/">the workshops</a>.',
-  '<b>Independent inspection</b> by an inspection company of your choice, at your cost, before dispatch.',
-  '<b>Visit</b> the New Delhi studio by appointment.'
-]))}
-${sec('If something is wrong', 'Reported,', 'then put right.', `<div class="prose"><p>Where a piece falls outside the signed specification and the reference sample, report it with photographs within the period stated in the quotation, and we agree the correction with you. The quotation sets out how manufacturing defects, deviation from the reference, transit damage, natural material variation and changes requested after approval are each handled. Natural variation in hide, shell, bone and stone, and in hand-dyed thread and yarn within what the reference shows, is part of the material, not a defect.</p><p>Art Avenue Pvt. Ltd. contracts, invoices and exports every order, and is responsible to you for the work of every workshop it engages.</p></div>`)}
-${sec('Confidentiality', 'Your design', 'stays yours.', list([
-  '<b>Mutual NDA</b> available before you share drawings.',
-  '<b>Your design IP</b>: you keep ownership of your original designs.',
-  '<b>No public use</b> of confidential client designs without your written consent.',
-  '<b>Workshop identities</b> are disclosed under agreed confidentiality arrangements, when the project needs it.'
-]))}
-${sec('Fire and compliance', 'What we do', 'not claim.', `<div class="prose"><p>We do not hold product certifications, and no fire test is claimed for any product on this site. Requirements differ by use: framed wall art and residential pieces are not treated like contract upholstery.</p><p>For UK and other regulated hospitality projects, we typically supply finished decorative panels to the project’s contract upholsterer, who builds the upholstered item that must meet the project’s standard, such as BS 5852 Crib 5 for UK contract seating. Where a wall surface needs a reaction-to-fire class, such as EN 13501-1, any treatment and third-party testing are agreed in writing for that project before an order is accepted. The ability to arrange testing is not a guarantee of a result.</p></div>`, { dark:true })}
-${ctaBlock('../', 'contact/?type=review', 'Send a drawing for review', [['development/','From drawing to strike-off'],['process/','The process'],['about/','The studio and the company']])}`
+${sec('Fire and compliance', 'What we', 'don’t claim.', `<div class="prose"><p>We don’t hold product certifications, and no fire test is claimed for any product on this site. Framed wall art and residential pieces are not treated like contract upholstery.</p><p>For regulated hospitality projects we often supply finished decorative panels to the project’s contract upholsterer, who builds the upholstered item that must meet the project’s standard, such as BS 5852 Crib 5 for UK contract seating. Where a wall surface needs a reaction-to-fire class, such as EN 13501-1, any treatment and third-party testing are agreed in writing for that project before an order is accepted. Arranging a test is not a guarantee of a result.</p></div>`)}
+${ctaBlock('../', 'contact/', 'Discuss a project', [['development/','How we work'],['workshops/','The workshops'],['about/','About the studio']])}`
 });
 
 /* ── write ─────────────────────────────────────────────────────────── */
-/* /contact/: no sticky "Start a project" bar — it linked to the page itself
+/* /contact/: no sticky "Discuss a project" bar — it linked to the page itself
    and covered the form on phones (SEO audit, 27 Nov 2026). */
 const contactPage = contact.replace(/<a class="mcta" id="mcta"[^>]*>[\s\S]*?<\/a>\n?/, '');
 /* ── /workshops/ (10 Dec 2026): how the workshop network works. No names,
    towns or artisan directory: identities are disclosed under confidentiality
-   when a project needs them (owner rule). */
+   when a project needs them (owner rule). Human voice (approved 10 Dec). */
 const workshops = shell({
   path:'workshops/', up:'../', crumbName:'The workshops',
-  title:'Specialist Craft Workshops and Live Walk-Throughs | ARTILIER',
-  desc:'ARTILIER works through specialist workshops across India, accountable to Art Avenue Pvt. Ltd. Book a 30-minute live video walk-through for an active project.',
-  lb:'Workshops · How the work is made', h1:'Specialist workshops,<br>one ', h1it:'accountable company.',
-  lead:`<p class="bd">ARTILIER develops each surface in its New Delhi studio and makes it through specialist manufacturing and artisan workshops across India, chosen for the craft the piece needs. Art Avenue Pvt. Ltd. contracts every order and is responsible to you for the work of every workshop it engages.</p>
-    <div class="wp-meta"><span><b>Chosen per craft</b></span><span>Checked against your reference</span><span>Live walk-through on request</span></div>`,
-  nodes:[ service('workshops/', 'Live workshop video walk-throughs for active projects', 'Production visibility for trade clients', 'A 30-minute live video walk-through of work in progress at the workshop making an active project, booked with the studio.', 'Interior designers, architects and hospitality design studios') ],
+  title:'The Craft Workshops Behind ARTILIER | ARTILIER',
+  desc:'ARTILIER works with embroiderers, weavers, leather workers and inlay craftsmen in workshops across India. Video visits can be arranged for active projects.',
+  lb:'The workshops', h1:'The people who<br>', h1it:'make the work.',
+  lead:`<p class="bd">We don’t own one factory that does everything. Embroidery, weaving, hide and inlay are separate crafts with their own masters, and we work with the workshops whose people do that work every day.</p>
+    <div class="wp-meta"><span><b>Chosen for each craft</b></span><span>Video visits on request</span><span>Trade only</span></div>`,
+  nodes:[ service('workshops/', 'Video visits to the workshop for active projects', 'Production visibility for trade clients', 'A live video visit to the workshop making an active project, arranged with the studio.', 'Interior designers, architects and hospitality design studios') ],
   body:`
-${sec('How it works', 'The studio develops,', 'the workshop makes.', `<div class="cols2">
-    <div class="prose"><p>Embroidery, weaving, hide and inlay are separate crafts with separate masters. We do not run one factory that does everything. Each project goes to the workshop whose people already do that work every day, and stays with the studio for everything else: the specification, the strike-off, the reference sample and the checks.</p></div>
-    ${list(['<b>One contract</b>: with Art Avenue Pvt. Ltd., whichever workshops make the pieces','<b>One reference</b>: every workshop works to the same approved strike-off and signed specification','<b>One set of checks</b>: first article, mid-production and final inspection, recorded in the QC report you approve. See <a href="../quality/">quality and sign-off</a>'])}
+${sec('How it works', 'Different crafts,', 'different hands.', `<div class="cols2">
+    <div class="prose"><p>An embroiderer who works in metallic thread every day works differently from one who works in raffia. A weaver’s loom decides what a flatweave can do. Part of our job is knowing who is right for a piece, and talking it through with them before we promise you anything.</p></div>
+    <div class="prose"><p>Every workshop on a project works to the sample you approved. Art Avenue Pvt. Ltd. contracts and invoices the work, whichever workshops make it, so you deal with one company.</p></div>
   </div>`)}
-${sec('Live walk-through', 'See the work', 'on the frame.', `<div class="cols2">
-    <div class="prose"><p>For active projects, book a 30-minute live video walk-through of your pieces in production: the frame or loom, the materials against your reference, and the people making them. Ask for one when you approve the strike-off, or at any point during production.</p></div>
-    <div class="prose"><p><a href="../contact/?type=walkthrough" class="cta" data-quote="review">Book a 30-minute walk-through <span>→</span></a></p></div>
+${sec('See the work', 'A video visit', 'to the workshop.', `<div class="cols2">
+    <div class="prose"><p>For active projects we can arrange a live video call from the workshop: the frame or the loom, the materials against your sample, and the people making your pieces. Ask when you approve the sample, or at any point while the work is being made.</p></div>
+    <div class="prose"><p><a href="../contact/" class="cta" data-quote="">Ask about a visit <span>→</span></a></p></div>
   </div>`, { dark:true })}
-${sec('Confidentiality', 'What is disclosed,', 'and when.', list([
-  'We do not publish a directory of workshops or artisans.',
-  'Workshop identities and locations are disclosed when a project needs them, under agreed confidentiality arrangements.',
-  'Your drawings are shared with the workshop making them, and with no one else. A mutual NDA is available before you send them.'
+${sec('Confidentiality', 'What we share,', 'and when.', list([
+  'We don’t publish a directory of workshops or artisans.',
+  'Workshop names and locations are shared when a project needs them, under confidentiality.',
+  'Your drawings go to the workshop making them, and no one else. A mutual NDA is available before you send them.'
 ]))}
-${ctaBlock('../', 'contact/?type=review', 'Send a drawing for a free make-ability review', [['development/','From drawing to strike-off'],['quality/','Quality and sign-off'],['about/','The studio and the company']])}`
+${ctaBlock('../', 'contact/', 'Discuss a project', [['development/','How we work'],['quality/','Samples and the finished work'],['about/','About the studio']])}`
 });
 
 const artProgrammes = shell({
@@ -1592,7 +1545,7 @@ const artProgrammes = shell({
   title:'Hand-Made Art Programmes for Hotels | ARTILIER',
   desc:'Hand-made artworks for hotel art programmes: embossed and relief paper, screen print on linen, raffia, embroidered and felt works, and objects. Sampled first.',
   lb:'Art programmes · For art consultancies', h1:'Hand-made art,<br>made to ', h1it:'edition scale.',
-  lead:`<p class="bd">For art consultancies and hotel art programmes: one work, or a hundred for every guest room, made by hand from your composition. Each programme starts with a sample of one work, approved in the hand, and every piece in the run is checked against it.</p>
+  lead:`<p class="bd">For art consultancies and hotel art programmes: one work, or a hundred for every guest room, made by hand from your composition. Each programme usually starts with a sample of one work, and the run is made to the sample you approve.</p>
     <div class="wp-meta"><span><b>From your composition</b></span><span>Sample of one work first</span><span>One piece to a full edition</span></div>`,
   nodes:[ service('art-programmes/', 'Hand-made artwork production for hotel art programmes', 'Artwork and edition production', 'Production of hand-made artworks and editions for hotel art programmes from a consultancy’s compositions: embossed and relief paper, screen print on linen, raffia and natural fibre, embroidered and felt works, and decorative objects, sampled before production.', 'Art consultancies and hospitality art programmes') ],
   body:`
@@ -1604,15 +1557,15 @@ ${sec('Techniques', 'What we make', 'for art programmes.', list([
   '<b>Objects</b>: vessels and decorative pieces in coiled fibre and other hand techniques, made to the design.'
 ]))}
 ${sec('How it runs', 'One sample,', 'then the edition.', `<div class="cols2">
-    <div class="prose"><p>Send the compositions, renders or references, with sizes and quantities. We return a make-ability review within five working days: the technique we recommend, what we would sample, and an indicative range for one piece and for the run.</p><p>Large works are made in panels sized to the material and the composition, with joins placed where the design allows.</p></div>
-    ${list(['<b>Sample</b> of one work, or a full-size section, approved before production','<b>Reference</b> kept by both sides; the run is checked against it','<b>Variation by design</b>: identical across the edition, or varied within limits you set','<b>Packed for export</b>, ready to hang; fixing points matched to your installer'])}
+    <div class="prose"><p>Send the compositions, renders or references, with sizes and quantities. We come back with the technique we would try, what we would sample, and a rough idea of cost for one piece and for the run. Paper and print are new for us, so every programme here starts with a trial.</p><p>Large works are made in panels sized to the material and the composition, with joins placed where the design allows.</p></div>
+    ${list(['<b>Sample</b> of one work, or a full-size section, approved before production','<b>Reference</b>: we keep a matching piece, and the run is made to it','<b>Variation by design</b>: identical across the edition, or varied within limits you set','<b>Packed for export</b>, ready to hang; fixing points matched to your installer'])}
   </div>`, { dark:true })}
 ${sec('What we do not claim', 'Plainly', 'stated.', list([
   'We do not supply frames, glazing or display stands unless agreed in the quotation.',
   'We do not hold product certifications. Fire, light-fastness or archival requirements are assessed and agreed in writing before an order is accepted.',
   'We publish photographs only of work we have made. Samples for this range are shown on request.'
 ]))}
-${ctaBlock('../', 'contact/?type=review', 'Send a composition for review', [['development/','From drawing to strike-off'],['quality/','Quality and sign-off'],['hospitality/','Hospitality']])}`
+${ctaBlock('../', 'contact/', 'Discuss a programme', [['development/','How we work'],['quality/','Samples and the finished work'],['hospitality/','Hospitality']])}`
 });
 
 const built = { 'workshops/index.html':workshops, 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality, 'wall-panels/index.html':wallPanels, 'headboards/index.html':headboards, 'headboards/uae-gulf/index.html':headboardsGulf, 'trade/europe/index.html':europe, 'samples/index.html':samples, 'trade/india/index.html':india, 'development/index.html':development, 'quality/index.html':quality, 'art-programmes/index.html':artProgrammes,

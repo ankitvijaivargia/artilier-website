@@ -88,7 +88,7 @@ const head = ({ title, desc, canonical, ogTitle, ogDesc, up, schema, robots, lan
 
 const home = up => up || './';
 const NAV_FR = { 'Collection':'Collection','Rugs':'Tapis','Embroidery':'Broderie','Leather':'Cuir','Stone':'Pierre','Wall works':'Œuvres murales','Rug designs':'Modèles de tapis','Projects':'Projets','The rug collection':'La collection de tapis','Bespoke':'Sur mesure','Collaborations':'Collaborations','Hospitality':'Hôtellerie','Process':'Processus','Trade':'Professionnels','About':'Le studio',
-  'Home':'Accueil','The collection':'La collection','Bespoke development':'Développement sur mesure','Hospitality &amp; contract':'Hôtellerie &amp; contract','Materials':'Matières','The craft':'Le savoir-faire','About the studio':'Le studio','Contact':'Contact','Start a project':'Démarrer un projet','Crafts':'Métiers','What we make':'Nos métiers','Studio':'Studio','Inlay furniture':'Mobilier incrusté','Wall panels':'Panneaux muraux','Headboards':'Têtes de lit' };
+  'Home':'Accueil','The collection':'La collection','Bespoke development':'Développement sur mesure','Hospitality &amp; contract':'Hôtellerie &amp; contract','Materials':'Matières','The craft':'Le savoir-faire','About the studio':'Le studio','Contact':'Contact','Discuss a project':'Démarrer un projet','Crafts':'Métiers','What we make':'Nos métiers','Studio':'Studio','Inlay furniture':'Mobilier incrusté','Wall panels':'Panneaux muraux','Headboards':'Têtes de lit' };
 /* Navigation. Desktop: six top-level items, all six disciplines (embroidery
    first since the Dec 2026 hand-made-surfaces positioning; rugs no longer a separate top-level link) grouped under one "What we make" panel (assets/css/nav.css, assets/js/nav.js). The panel
    opens on hover and keyboard focus with CSS alone; nav.js adds click/tap,
@@ -115,7 +115,7 @@ const nav = (up, lang = 'en') => {
     <li class="dd"><button type="button" class="dd-t" aria-expanded="false" aria-controls="dd-crafts">${t('What we make')}<span aria-hidden="true"></span></button>
       <div class="dd-p" id="dd-crafts"><div class="dd-in">
         <ul class="dd-l">${CRAFTS.map(([h, k, s]) => `<li><a href="${up}${h}"${hl}><b>${t(k)}</b><span>${d(s)}</span></a></li>`).join('')}</ul>
-        <p class="dd-f">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','Drawing to strike-off') + l('quality/','Quality and sign-off') + l('workshops/','Workshops')}${l('craft/','The craft')}${l('process/','Process')}</p>
+        <p class="dd-f">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','How we work') + l('quality/','Samples and the finished work') + l('workshops/','Workshops')}${l('craft/','The craft')}${l('process/','Process')}</p>
       </div></div></li>
     <li>${l('bespoke/','Bespoke')}</li>
     <li>${l('hospitality/','Hospitality')}</li>
@@ -124,13 +124,13 @@ const nav = (up, lang = 'en') => {
     <li>${l('about/','About')}</li>
   </ul>
   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mnav">Menu <span aria-hidden="true">≡</span></button>
-  <a href="${up}contact/" class="cta">${t('Start a project')} <span>→</span></a>
+  <a href="${up}contact/" class="cta">${t('Discuss a project')} <span>→</span></a>
 </nav>
 <div class="mnav" id="mnav" hidden>
   <div class="mn-g"><span class="mn-h">${t('What we make')}</span>${CRAFTS.map(([h, k]) => l(h, k)).join('')}${lang === 'fr' ? '' : l('collection/designs/','Rug designs')}</div>
   <div class="mn-g"><span class="mn-h">${t('Studio')}</span>${l('bespoke/','Bespoke development')}${l('hospitality/','Hospitality &amp; contract')}${l('collaborations/','Collaborations')}${l('projects/','Projects')}${l('trade/','Trade')}${l('about/','About the studio')}</div>
-  <p class="mn-s">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','Drawing to strike-off') + l('quality/','Quality and sign-off') + l('workshops/','Workshops')}${l('craft/','The craft')}${l('materials/','Materials')}${l('process/','Process')}${l('contact/','Contact')}<a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener">Instagram</a></p>
-  <a href="${up}contact/" class="cta">${t('Start a project')} <span>→</span></a>
+  <p class="mn-s">${l('wall-panels/','Wall panels')}${l('headboards/','Headboards')}${lang === 'fr' ? '' : l('development/','How we work') + l('quality/','Samples and the finished work') + l('workshops/','Workshops')}${l('craft/','The craft')}${l('materials/','Materials')}${l('process/','Process')}${l('contact/','Contact')}<a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener">Instagram</a></p>
+  <a href="${up}contact/" class="cta">${t('Discuss a project')} <span>→</span></a>
 </div><!-- /mnav -->`;
 };
 
@@ -177,7 +177,7 @@ const FOOT_FR = {'Collection': 'Collection', 'Europe': 'Europe', 'India': 'Inde'
   'Trade only · Made to order, sized to each project': 'Réservé aux professionnels · Sur mesure, aux dimensions de chaque projet'};
 
 /* Site-wide "Request a project quote" drawer (English pages). Opened by
-   assets/js/quote.js from the nav and sticky "Start a project" links and any
+   assets/js/quote.js from the nav and sticky "Discuss a project" links and any
    [data-quote] element; sent by enquiry.js like every other enquiry form. The
    short form asks what a procurement lead knows on day one: what, how much,
    when, where to. The full brief stays on /contact/. */
@@ -186,48 +186,27 @@ const quoteDrawer = up => `
 <!-- quote-drawer -->
 <dialog class="qd" id="quoteDrawer" aria-labelledby="qdTitle">
 <div class="qd-in">
-  <div class="qd-hd"><div><span class="lb">Trade enquiry</span><h2 id="qdTitle">Request a free 5-day make-ability review</h2></div><button type="button" class="qd-x" data-qd-close aria-label="Close">×</button></div>
-  <p class="bd-s">Send the drawing and the sizes. Within five working days we return a written review: whether it can be made by hand, the technique and materials, the risks, what to sample first and, where there is enough to go on, an indicative range. A mutual NDA is available before you share files.</p>
+  <div class="qd-hd"><div><span class="lb">Trade enquiry</span><h2 id="qdTitle">Discuss a project</h2></div><button type="button" class="qd-x" data-qd-close aria-label="Close">×</button></div>
+  <p class="bd-s">Tell us what you have in mind: a drawing, a photograph, a material, or an idea that isn’t a design yet. We read every message ourselves and reply personally.</p>
   <form class="fx" id="quoteForm" action="${QUOTE_ENDPOINT}" method="post" data-enquiry data-endpoint="${QUOTE_ENDPOINT}" data-confirm novalidate>
     <input type="hidden" name="form_type" value="quote_drawer">
-    <fieldset class="f qd-rt"><legend>Request</legend>
-      <label><input type="radio" name="request_type" value="Free make-ability review" checked> Free 5-day make-ability review</label>
-      <label><input type="radio" name="request_type" value="Paid strike-off or sample kit"> Paid strike-off or sample kit</label>
-    </fieldset>
-    <div class="row">
-      <div class="f"><label for="q-sf">Surface</label>
-        <select id="q-sf" name="surface"><option value="">Select</option><option>Walls</option><option>Beds and seating</option><option>Floors</option><option>Furniture surfaces</option><option>Several</option></select></div>
-      <div class="f"><label for="q-se">Primary craft *</label>
-        <select id="q-se" name="sector" required><option value="">Select</option><option value="embroidery">Embroidery</option><option value="wall-panels">Embroidered wall panels</option><option value="headboards">Headboards</option><option value="rug">Rugs and flatweaves</option><option value="leather">Leather or hide</option><option value="inlay">Bone or mother-of-pearl inlay</option><option value="stone">Stone inlay</option><option value="wall-works">Paper relief, print or wall works</option><option value="several">Several of these</option></select></div>
-    </div>
-    <div class="row">
-      <div class="f"><label for="q-dm">Dimensions</label><input id="q-dm" name="dimensions" type="text" maxlength="120" placeholder="2400 × 1200 mm, or 3 × 4 m"></div>
-      <div class="f"><label for="q-qt">Quantity or room count</label><input id="q-qt" name="quantity" type="text" maxlength="80" placeholder="1 panel, 140 keys, 12 rugs"></div>
-    </div>
-    <div class="row">
-      <div class="f"><label for="q-tl">Target delivery window</label>
-        <select id="q-tl" name="timeline"><option value="">Select</option><option>Within 3 months</option><option>3–6 months</option><option>6–12 months</option><option>Over 12 months</option><option>Budgeting or concept stage</option></select></div>
-      <div class="f"><label for="q-ic">Preferred Incoterm</label>
-        <select id="q-ic" name="incoterm"><option value="">Not sure yet</option><option>EXW (ex-works)</option><option>FCA (air)</option><option>CIP (air, to destination)</option><option>FOB (sea)</option><option>CIF (sea, to destination port)</option></select></div>
-    </div>
-    <div class="f"><label for="q-fl">Drawing link</label><input id="q-fl" name="files_link" type="text" inputmode="url" maxlength="500" placeholder="WeTransfer, Dropbox or Google Drive"></div>
-    <div class="f"><label for="q-ms">The brief *</label><textarea id="q-ms" name="brief" required maxlength="3000" rows="3" placeholder="One or two lines: the room, the surface, the look."></textarea></div>
-    <label class="qd-nda"><input type="checkbox" name="nda_requested" value="Yes"> Send me a mutual NDA before I share drawings</label>
     <div class="row">
       <div class="f"><label for="q-n">Name *</label><input id="q-n" name="name" type="text" required autocomplete="name" maxlength="120"></div>
-      <div class="f"><label for="q-em">Work email *</label><input id="q-em" name="email" type="email" required autocomplete="email" maxlength="160"></div>
+      <div class="f"><label for="q-em">Email *</label><input id="q-em" name="email" type="email" required autocomplete="email" maxlength="160"></div>
     </div>
     <div class="row">
-      <div class="f"><label for="q-st">Studio or consultancy</label><input id="q-st" name="studio" type="text" autocomplete="organization" maxlength="160"></div>
-      <div class="f"><label for="q-dp">City and country</label><input id="q-dp" name="destination" type="text" maxlength="120" placeholder="Dubai, UAE"></div>
+      <div class="f"><label for="q-st">Studio or company</label><input id="q-st" name="studio" type="text" autocomplete="organization" maxlength="160"></div>
+      <div class="f"><label for="q-se">Craft, if you know</label>
+        <select id="q-se" name="sector"><option value="">Not sure yet</option><option value="embroidery">Embroidery</option><option value="wall-panels">Embroidered wall panels</option><option value="headboards">Headboards</option><option value="paper">Sculpted paper or relief</option><option value="textile">Woven or printed textile</option><option value="rug">Rugs</option><option value="leather">Leather or hide</option><option value="inlay">Inlay or marquetry</option><option value="stone">Stone</option><option value="wall-works">Wall works</option><option value="several">Several of these</option></select></div>
     </div>
-    <div class="f"><label for="q-pt">Project type</label>
-      <select id="q-pt" name="project_type"><option value="">Select</option><option>Hotel or resort</option><option>Villa or residence</option><option>Restaurant, bar or club</option><option>Serviced apartments</option><option>Office, retail or yacht</option><option>Art programme</option><option>Other</option></select></div>
-    <button type="submit" class="cta" style="justify-content:center">Send for review <span>→</span></button>
-    <p class="qd-acc">Contracted &amp; exported by Art Avenue Pvt. Ltd. · Written make-ability review in 5 working days</p>
+    <div class="f"><label for="q-ms">What you have in mind *</label><textarea id="q-ms" name="brief" required maxlength="3000" rows="4" placeholder="The room, the surface, the effect you are after. A few lines is plenty."></textarea></div>
+    <div class="f"><label for="q-fl">Link to anything you can share</label><input id="q-fl" name="files_link" type="text" inputmode="url" maxlength="500" placeholder="Drawings, photos or references: WeTransfer, Dropbox or Google Drive"></div>
+    <label class="qd-nda"><input type="checkbox" name="nda_requested" value="Yes"> I’d like a mutual NDA before I share drawings</label>
+    <button type="submit" class="cta" style="justify-content:center">Send <span>→</span></button>
+    <p class="qd-acc">Trade only · ARTILIER is a studio of Art Avenue Pvt. Ltd.</p>
     <p class="f-status" id="quoteFormStatus" role="status" aria-live="polite"></p>
   </form>
-  <p class="qd-alt">Prefer the full brief? <a href="${up}contact/">Open the project form</a>. Strike-offs, sample kits and technical sheets: <a href="${up}samples/">samples and specification</a>.</p>
+  <p class="qd-alt">Prefer a longer form? <a href="${up}contact/">Open the project form</a>. Samples and technical details: <a href="${up}samples/">samples and specification</a>.</p>
 </div>
 </dialog>
 <script defer src="${up}assets/js/enquiry.js?v=10"></script>
@@ -241,7 +220,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <h4 aria-level="2">ARTILIER</h4>
       <p>${lang === 'fr'
         ? 'Art. Made Material. Studio d’artisanat d’art à New Delhi. Tapis, broderie à la main, cuir et pierre, réalisés à la commande pour les designers, architectes et galeries — une pièce unique ou une collection entière, sur nos dessins ou les vôtres.'
-        : 'Art. Made Material. Hand-made surfaces for interiors, developed from your drawing. The architectural surface studio of Art Avenue Pvt. Ltd. Embroidered walls and headboards, rugs, hide and inlay, proved in a strike-off you approve. Trade only.'}</p>
+        : 'Art. Made Material. A studio in New Delhi for hand-made surfaces in interiors. Bring us an idea, and we will find out with you what the craft can make. A studio of Art Avenue Pvt. Ltd. Trade only.'}</p>
     </div>
     <div class="f-col"><h5 aria-level="3">${T('Collection')}</h5><ul>
       <li><a href="${up}collection/hand-knotted/">${T('Hand-knotted rugs')}</a></li>
@@ -261,8 +240,8 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="${up}bespoke/">${T('Bespoke development')}</a></li>
       <li><a href="${up}collaborations/">${T('Collaborations')}</a></li>
       <li><a href="${up}hospitality/">${T('Hospitality &amp; contract')}</a></li>
-      <li><a href="${up}development/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('Drawing to strike-off')}</a></li>
-      <li><a href="${up}quality/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('Quality and sign-off')}</a></li>
+      <li><a href="${up}development/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('How we work')}</a></li>
+      <li><a href="${up}quality/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('Samples and the finished work')}</a></li>
       <li><a href="${up}workshops/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('Workshops')}</a></li>
       <li><a href="${up}process/">${T('Process')}</a></li>
       <li><a href="${up}craft/">${T('The craft')}</a></li>
@@ -284,7 +263,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="mailto:studio@artilier.co">studio@artilier.co</a></li>
       <li><a href="https://wa.me/919828030095" target="_blank" rel="noopener">WhatsApp</a></li>
       <li><a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener">Instagram</a></li>
-      <li><a href="${up}contact/">${lang === 'fr' ? 'Démarrer un projet' : 'Start a project'}</a></li>
+      <li><a href="${up}contact/">${lang === 'fr' ? 'Démarrer un projet' : 'Discuss a project'}</a></li>
       <li><a href="${up}samples/">${T('Samples and specification')}</a></li>
       <li><a href="${up}about/">${T('New Delhi, India')}</a></li>
     </ul></div>
@@ -297,7 +276,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
   </div>
 </footer>
 
-<a class="mcta" id="mcta" href="${up}contact/">${lang === 'fr' ? 'Démarrer un projet' : 'Start a project'} <span aria-hidden="true">→</span></a>${lang === 'fr' ? '' : quoteDrawer(up)}
+<a class="mcta" id="mcta" href="${up}contact/">${lang === 'fr' ? 'Démarrer un projet' : 'Discuss a project'} <span aria-hidden="true">→</span></a>${lang === 'fr' ? '' : quoteDrawer(up)}
 <script>
 const bg=document.getElementById('burger'),mn=document.getElementById('mnav');
 if(bg&&mn){
@@ -356,7 +335,7 @@ const slotImg = (id, ph, up, eager = false, sizes = 'grid') => {
 const ORG = {
   '@type':'Organization','@id':`${HOST}/#organization`,'name':'ARTILIER','alternateName':['Artilier'],'url':`${HOST}/`,
   'email':'studio@artilier.co','sameAs':['https://www.linkedin.com/company/artilier/','https://www.instagram.com/artilier.co/','https://www.pinterest.com/artilierco/','https://www.facebook.com/artilier.co','https://www.behance.net/artilierstudio1'],
-  'description':"Hand-made surfaces for interiors, developed from your drawing. ARTILIER is the architectural surface studio of Art Avenue Pvt. Ltd., which contracts, invoices and exports every order: embroidered wall panels and headboards first, then rugs, hide, inlay and other surface work, proved in a strike-off before production. Trade only.",
+  'description':"A studio in New Delhi for hand-made surfaces in interiors: embroidery, sculpted paper, woven textiles, rugs, leather and hide, inlay and marquetry, explored with designers and made by specialist workshops across India. A studio of Art Avenue Pvt. Ltd., which contracts, invoices and ships the work. Trade only.",
   'founder':[{'@type':'Person','name':'Ankit Vijaivargia','jobTitle':'Founder — Commercial, Manufacturing & Development','sameAs':['https://www.linkedin.com/in/ankitvijaivargia/']},{'@type':'Person','name':'Payal Samal','jobTitle':'Co-Founder and Design Head — Interior Designer'}],
 
   'address':{'@type':'PostalAddress','addressLocality':'New Delhi','addressCountry':'IN'},
@@ -614,7 +593,7 @@ function categoryPage(cat) {
 </section>` : ''}
 <div class="backhome">
   <a href="${up}collection/" class="cta ol"><span aria-hidden="true">←</span> The whole collection</a>
-  <div class="backhome-l">${CATS.filter(c=>c.slug!==cat.slug).map(c=>`<a href="${up}collection/${c.slug}/">${esc((collections.find(x=>x.slug===c.coll)||{}).name)} rugs</a>`).join('')}<a href="${up}bespoke/">Bespoke development</a><a href="${up}hospitality/">Hospitality</a><a href="${up}contact/">Start a project</a></div>
+  <div class="backhome-l">${CATS.filter(c=>c.slug!==cat.slug).map(c=>`<a href="${up}collection/${c.slug}/">${esc((collections.find(x=>x.slug===c.coll)||{}).name)} rugs</a>`).join('')}<a href="${up}bespoke/">Bespoke development</a><a href="${up}hospitality/">Hospitality</a><a href="${up}contact/">Discuss a project</a></div>
 </div>
 </main>` + footer(up);
 }

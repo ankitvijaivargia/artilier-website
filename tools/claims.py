@@ -34,7 +34,7 @@ R05 = re.compile(r"6\s?[–-]\s?8\s?(weeks|semaines)", I)
 R06 = re.compile(r"strike-off first|sampled first|sampled before production|(every|all|each) (project|order|piece)[^.]{0,60}(strike-off|sample)|the way every rug is|validés? sur échantillon avant production", I)
 R07 = re.compile(r"certified|certification|accredited|compliant with|complies with|conforms to|fire[- ]?(rated|retardant|resistant|tested|safe)|flame[- ]retardant|\bFR[- ](rated|treated|grade|fabric)\b|BS ?5867|BS ?7176|BS ?5852|NFPA ?\d+|\bCAL(IFORNIA)? ?(TB)? ?117\b|EN ?13501|EN ?1021|ASTM ?E84|\bB-s1\b|ignifug|classé (M|B)\d", I)
 R07_ACRO = re.compile(r"\bIMO\b|\bM1\b")       # case-sensitive acronyms
-R07_OK = re.compile(r"do not hold (any )?product certifications|not supplied as tested or certified unless|fire, wear or cleaning requirements in the brief|no certification|"
+R07_OK = re.compile(r"(do not|don.t) hold (any )?product certifications|not supplied as tested or certified unless|fire, wear or cleaning requirements in the brief|no certification|"
                     r"the project.s standard, such as BS 5852 Crib 5|reaction-to-fire class, such as EN 13501-1, any treatment and third-party testing are agreed", I)
 # A named standard is allowed only in those two /quality/ sentences, which
 # describe what a project may require, never a test we hold (10 Dec 2026).
@@ -45,6 +45,11 @@ R10 = re.compile(r"\b(bhadohi|mirzapur|jaipur|sitapura|sanganer|panipat|gurugram
 # Owner decisions 10 Dec 2026 (B2B conversion engine, Stage 4):
 R11 = re.compile(r"\bDDP\b|delivered duty paid|rendu droits acquitt", I)            # never promise DDP
 R12 = re.compile(r"within (1|one) working day|within 24 hours|1-working-day|reply (with)?in a day", I)   # reply SLA not approved yet
+# Human voice (approved 10 Dec 2026): no fixed review times, no guarantees,
+# no remake promises, no "make-ability" product language.
+R14 = re.compile(r"\b(\d+|one|two|three|four|five|ten)[ -]working[ -]days?\b|\b\d+-day review|make-ability|\bremake|\bremade\b|Nothing else\.", I)
+R14_GUAR = re.compile(r"guarantee", I)
+R14_GUAR_OK = re.compile(r"not a guarantee|no guarantee|without guarantee|does not guarantee|cannot guarantee|can.t guarantee", I)
 R13 = re.compile(r"\bArt Avenue\b(?! Pvt\b| Private Limited)")   # (sentences split after "Pvt.")             # full company name only
 
 def sentences(html):
@@ -120,6 +125,7 @@ def check(url, html):
         if R11.search(s): B.append('R-11 DDP: ' + short)
         if R12.search(s): B.append('R-12 unapproved reply-time promise: ' + short)
         if R13.search(s): B.append('R-13 company name shortened: ' + short)
+        if R14.search(s) or (R14_GUAR.search(s) and not R14_GUAR_OK.search(s) and not R03_JOIN.search(s)): B.append('R-14 fixed promise: ' + short)
     return B, W
 
 # One failing and one passing sentence per rule (Stage 6 §4), taken from the
@@ -151,6 +157,10 @@ CASES = [
   ('/', 'We reply individually.', 'R-12', False),
   ('/about/', 'Art Avenue contracts every order.', 'R-13', True),
   ('/about/', 'Art Avenue Pvt. Ltd. contracts every order.', 'R-13', False),
+  ('/', 'A free make-ability review within five working days.', 'R-14', True),
+  ('/', 'We read every enquiry ourselves and reply personally.', 'R-14', False),
+  ('/quality/', 'We correct it or remake it.', 'R-14', True),
+  ('/quality/', 'Arranging a test is not a guarantee of a result.', 'R-14', False),
 ]
 def selftest():
     bad = []

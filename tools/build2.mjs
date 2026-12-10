@@ -45,7 +45,7 @@ ${body}
 </main>` + footer(pu);
 };
 
-const relatedBlock = (links, { u = up, href = 'contact/', label = 'Start a project' } = {}) => `
+const relatedBlock = (links, { u = up, href = 'contact/', label = 'Discuss a project' } = {}) => `
 <div class="backhome">
   <a href="${u}${href}" class="cta">${label} <span>→</span></a>
   <div class="backhome-l">${links.map(([h,t])=>`<a href="${u}${h}">${esc(t)}</a>`).join('')}</div>
@@ -228,24 +228,22 @@ ${relatedBlock([['collection/hand-knotted/','Hand-knotted designs'],['collection
 /* Six stages for every discipline. Step and lead-time wording restates the
    homepage process section (#process) so the two cannot drift apart. */
 const PROC = [
-  ['01','Drawings','You send the drawing, artwork or reference with sizes. A mutual NDA first, if you ask for one.'],
-  ['02','Make-ability review','Free, within five working days: whether it can be made by hand, the technique and materials we recommend, the risks, what we would sample first and, where there is enough information, an indicative range.'],
-  ['03','Strike-off','A paid strike-off or development sample in the real technique and materials, typically 2–3 weeks. The fee includes courier and is credited against the order.'],
-  ['04','Approval','You approve the sample in the hand and sign a short approval form, with any changes listed.'],
-  ['05','Reference sample','The approved sample is kept in two matching pieces, one with you and one in our studio. Production is judged against it and the signed specification.'],
-  ['06','Pilot','One piece or one room’s set, made to the approved sample before a full schedule.'],
-  ['07','Production','Made in the workshop suited to the work, with first-article approval on repeat orders, weekly progress photographs and checks in New Delhi.'],
-  ['08','Inspection and dispatch','Final inspection, with an independent inspection at your option; export documents and freight through Art Avenue Pvt. Ltd. Installation is by your appointed contractor.']
+  ['01','The idea','A drawing, a photograph, a material or an idea that isn’t a design yet. A mutual NDA first, if you ask for one.'],
+  ['02','The conversation','We talk about what the piece needs to do, which crafts could carry it, and what might be difficult. We speak to the workshops and come back with our view and a rough idea of cost.'],
+  ['03','A sample, usually','A paid sample or material trial in the real technique. Some ideas need more than one round. The fee includes courier and is credited against the order if the project goes ahead.'],
+  ['04','Agreeing it','If the sample is right and the project makes sense, we agree quantities, price, timing and terms in a quotation. We keep a matching piece of the approved sample.'],
+  ['05','Making it','Made in the workshop suited to the craft, to the sample you approved. Hand-made pieces vary a little from one to the next; the sample shows how much.'],
+  ['06','Sending it','Packed for export, with documents and freight arranged through Art Avenue Pvt. Ltd. Installation is by your appointed contractor.']
 ];
 const process = page({
   slug:'process', lb:'Process',
   title:'Our Process: Drawing, Strike-Off, Production | ARTILIER',
-  desc:'Eight steps from drawing to dispatch: a free make-ability review in five working days, a paid strike-off, a reference sample, a pilot, production, inspection.',
-  h1:'From drawing<br>to ', h1it:'delivery.',
-  lead:`<p class="bd">Eight steps, each one a small decision for you. The first is free; the second is a paid sample credited against the order; nothing is made in quantity until you have approved a sample in the hand and a pilot has been made to it. See <a href="${up}development/">from drawing to strike-off</a> and <a href="${up}quality/">quality and sign-off</a>.</p>
-    <div class="wp-meta"><span><b>Eight steps</b></span><span>Free review first</span><span>Reviewed in New Delhi</span></div>`,
+  desc:'How a hand-made piece usually comes together at ARTILIER: the idea, a conversation, usually a paid sample, then agreeing, making and sending it.',
+  h1:'From an idea<br>to ', h1it:'delivery.',
+  lead:`<p class="bd">This is how a project usually comes together. Not every one follows the same path: some need several samples, some none, and some ideas change direction along the way. See <a href="${up}development/">how we work</a> and <a href="${up}quality/">samples and the finished work</a>.</p>
+    <div class="wp-meta"><span><b>Discussed individually</b></span><span>Usually a sample first</span><span>Trade only</span></div>`,
   service:{ name:'Commissioned development and production', serviceType:'Development, sampling, manufacture and export coordination of rugs, embroidery, leather, stone, inlay furniture and wall works',
-    description:'An eight-step process: drawings, free make-ability review, paid strike-off, approval, reference sample, pilot, production with checks, inspection and dispatch.' },
+    description:'Conversation about the idea, choice of craft with specialist workshops, paid samples where they help, then production and export of hand-made pieces.' },
   body:`
 <section class="sec">
   <div class="proc">
@@ -253,7 +251,7 @@ const process = page({
   </div>
 </section>
 <section class="sec dark">
-  <div class="sec-hd"><div><span class="lb">Costing and timing</span><h2 class="d2">Precise when<br>it can <span class="it">be.</span></h2></div>
+  <div class="sec-hd"><div><span class="lb">Costing and timing</span><h2 class="d2">Time,<br>roughly <span class="it">speaking.</span></h2></div>
   <p class="bd">Delivery dates are confirmed once we have reviewed the specification. There is no fixed minimum order. Costing becomes more precise as the artwork, construction, materials and sampling requirements are understood. Hand-made production can vary with construction, yarn availability and loom capacity — we communicate changes as they arise rather than after the fact.</p></div>
   <div class="facts">
     <div><b>Rugs</b><span>Usually 6–12 weeks from strike-off approval; up to 6 months in some cases</span></div>

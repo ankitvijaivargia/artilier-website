@@ -237,3 +237,12 @@
 /* home: CTA note under the hero buttons (Dec 2026) */
 .hero-cta-note{margin-top:14px;max-width:46ch;font-size:13px;line-height:1.6;color:var(--tx-3)}
 #surfaces-hub .val .i a,#trade-path .pd a{color:inherit}
+/* home: areas of craft, three across (Dec 2026) */
+.vals.v3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.vals.v3 .val:nth-child(3n){border-right:0}
+.vals.v3 .val:nth-child(-n+3){border-bottom:1px solid var(--sand)}
+.cx{margin:16px 0 0;display:grid;gap:4px;font-size:13px;line-height:1.55}
+.cx dt{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--tx-3);margin-top:8px}
+.cx dd{margin:0;color:var(--tx-2)}
+@media (max-width:1000px){.vals.v3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.vals.v3 .val{border-right:1px solid var(--sand);border-bottom:1px solid var(--sand)}.vals.v3 .val:nth-child(2n){border-right:0}}
+@media (max-width:640px){.vals.v3{grid-template-columns:1fr}.vals.v3 .val{border-right:0}}
