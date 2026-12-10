@@ -56,10 +56,10 @@ nav.s{background:rgba(247,243,235,.94);backdrop-filter:blur(14px);padding:13px v
 
 /* ── hero ── */
 .hero{padding:112px var(--pad) 0;position:relative}
-.hero-grid{display:grid;grid-template-columns:minmax(280px,1fr) minmax(0,1.18fr);gap:clamp(28px,4vw,64px);align-items:end}
-.hero-l{padding-bottom:clamp(24px,4vw,56px);max-width:560px}
+.hero-grid{display:grid;grid-template-columns:minmax(280px,1fr) minmax(0,1.18fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hero-l{padding-bottom:clamp(24px,4vw,56px);max-width:620px}
 .hero-l .lb{display:block;margin-bottom:22px}
-.hero-h{font-family:var(--d);font-weight:400;font-size:clamp(42px,6.2vw,82px);line-height:1.05;letter-spacing:-.005em}
+.hero-h{font-family:var(--d);font-weight:400;font-size:clamp(40px,4.4vw,70px);line-height:1.06;letter-spacing:-.005em}
 .hero-h .it{color:var(--rust)}
 .hero-p{margin-top:26px;max-width:430px}
 .hero-a{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}

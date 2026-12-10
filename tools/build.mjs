@@ -96,9 +96,9 @@ const NAV_FR = { 'Collection':'Collection','Rugs':'Tapis','Embroidery':'Broderie
 const CRAFTS = [
   ['embroidery/','Embroidery','Wall panels, headboards and fabric'],
   ['collection/','Rugs','Hand-knotted, hand-tufted and flatweave'],
+  ['stone/','Stone','Inlaid table tops, panels and joinery'],
   ['leather/','Leather','Wall panels, headboards and trims'],
   ['inlay/','Inlay furniture','Mother-of-pearl and bone'],
-  ['stone/','Stone','Inlaid table tops, panels and joinery'],
   ['wall-works/','Wall works','Relief panels and wall art']
 ];
 const NAV_FR_DESC = { 'Hand-knotted, hand-tufted and flatweave':'Noués main, tuftés main et tissés à plat', 'Wall panels, headboards and fabric':'Panneaux muraux, têtes de lit et tissus', 'Wall panels, headboards and trims':'Panneaux muraux, têtes de lit et finitions',
