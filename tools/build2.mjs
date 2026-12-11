@@ -35,7 +35,7 @@ const page = ({ slug, title, desc, h1, h1it, lb, lead, body, service, schemaExtr
 <header class="wp-hd">
   <div>
     <span class="lb">${esc(lb)}</span>
-    <h1 class="d1">${h1}${h1it?`<span class="it">${h1it}</span>`:''}</h1>
+    <h1 class="d1">${String(h1).replace(/\s*<br>/g, ' <br>')}${h1it?`<span class="it">${h1it}</span>`:''}</h1>
   </div>
   <div>
     ${lead}
@@ -130,7 +130,7 @@ ${qaBlock([
   ['Which constructions can a bespoke rug be made in?', 'Hand-knotted for fine detail and painterly artwork, hand-tufted for carving and mixed pile heights at a shorter lead time, and flatweave for low, graphic rugs. See <a href="'+up+'collection/hand-knotted/">custom hand-knotted</a>, <a href="'+up+'collection/hand-tufted/">custom hand-tufted</a> and <a href="'+up+'collection/flatweave/">custom flat weave rugs</a>.'],
   ['How long does a bespoke rug take?', 'A woven strike-off is ready 2–3 weeks after the design is approved. Production usually runs 6–12 weeks from strike-off approval, up to six months in some cases.'],
   ['Is there a minimum order?', 'No. A single rug is welcome, and so is a multi-room schedule.'],
-  ['Do you ship internationally?', 'Yes. Rugs usually travel rolled. Quotes are in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Practice notes for the <a href="'+up+'trade/uae/">UAE</a>, <a href="'+up+'trade/saudi-arabia/">Saudi Arabia</a>, the <a href="'+up+'trade/uk/">UK</a> and the <a href="'+up+'trade/us/">US</a>.'],
+  ['Do you ship internationally?', 'Yes. Rugs usually travel rolled. Quotes are in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Practice notes for the <a href="'+up+'trade/uae/">UAE</a>, <a href="'+up+'trade/saudi-arabia/">Saudi Arabia</a> and the <a href="'+up+'trade/uk/">UK</a>, and for <a href="'+up+'trade/europe/">Europe</a>.'],
   ['Do you work with private clients?', 'No. ARTILIER works trade only — with interior designers, architects, design practices and galleries.']
 ], 'Questions', 'Bespoke rugs,<br>', 'answered.')}
 ${relatedBlock([['process/','The full process'],['materials/','Material selection'],['hospitality/','Hospitality & contract'],['collection/designs/','The collection'],['trade/','Working with us']])}`
@@ -187,7 +187,7 @@ const trade = page({
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Working internationally</span><h2 class="d2">Briefed from<br>anywhere, made in <span class="it">Delhi.</span></h2></div>
-  <p class="bd">We work with design studios internationally; recent enquiries have come from the US, the UK, the Gulf and Europe. Market notes cover time zones, terminology and what to include in a brief: <a href="${up}trade/uae/">UAE</a> · <a href="${up}trade/saudi-arabia/">Saudi Arabia</a> · <a href="${up}trade/uk/">United Kingdom</a> · <a href="${up}trade/us/">United States</a> · <a href="${up}fr/" hreflang="fr" lang="fr">en français</a>.</p></div>
+  <p class="bd">We work with design studios internationally; including studios in the Gulf, the UK, Europe and India. Market notes cover time zones, terminology and what to include in a brief: <a href="${up}trade/uae/">UAE</a> · <a href="${up}trade/saudi-arabia/">Saudi Arabia</a> · <a href="${up}trade/uk/">United Kingdom</a> · <a href="${up}trade/europe/">Europe</a> · <a href="${up}fr/" hreflang="fr" lang="fr">en français</a>.</p></div>
 </section>
 ${relatedBlock([['development/','How we work'],['hospitality/','Hospitality & contract'],['process/','The process'],['art-programmes/','Art programmes'],['collection/designs/','The rug collection']])}`
 });
@@ -266,7 +266,7 @@ const process = page({
   <div class="sec-hd"><div><span class="lb">Where the work sits</span><h2 class="d2">Studio in Delhi,<br>made across <span class="it">India.</span></h2></div>
   <p class="bd">Studio, artwork development, sampling, finishing and quality control sit in New Delhi. Making runs through established workshops across India, selected for what each piece needs — more on that in <a href="${up}craft/">the craft</a>. Before you brief us, the <a href="${up}contact/">contact page</a> links a briefing guide for each discipline.</p></div>
 </section>
-${relatedBlock([['development/','How we work'],['quality/','Samples and the finished work'],['craft/','The craft'],['trade/','Trade']])}`
+${relatedBlock([['development/','How we work'],['quality/','Studio samples and finished work'],['craft/','The craft'],['trade/','Trade']])}`
 });
 
 /* ── /craft/ ───────────────────────────────────────────────────────── */
@@ -315,6 +315,32 @@ ${centre('new-delhi', '04 — New Delhi · Studio, sampling & quality', 'Develop
     <div><b>Finishing &amp; QC</b><span>Reviewed in Delhi against the approved sample</span></div>
     <div><b>People</b><span>Ankit Vijaivargia · Payal Samal</span></div>
   </div>` })}
+<section class="sec" id="wider-range">
+  <div class="sec-hd"><div><span class="lb">The wider range</span><h2 class="d2">Other hand-made<br>mediums we <span class="it">explore.</span></h2></div>
+  <p class="bd">Around embroidery, rugs, leather and stone inlay, these are other hand-made mediums we explore together on enquiry, with the specialist artisans who practise them. Each starts with a conversation and usually a sample.</p></div>
+  <ul class="range-g rv">
+    <li><b><a href="${up}inlay/">Bone and mother-of-pearl inlay</a></b>Tables, chests, consoles and cabinet doors</li>
+    <li><b>Straw marquetry</b>Panels, screens, boxes and furniture</li>
+    <li><b>Bamboo marquetry</b>Cladding for walls and furniture</li>
+    <li><b>Mother-of-pearl cladding</b>Furniture, panels and objects</li>
+    <li><b>Metal cladding</b>Hammered and patinated sheet on furniture and walls</li>
+    <li><b>Cast metal</b>Relief, hardware and objects in brass and bronze</li>
+    <li><b>Cast glass</b>Textured panels and objects</li>
+    <li><b>Selenite</b>Table tops, wall panels and lit surfaces</li>
+    <li><b>Stone mosaic and carving</b>Floors, walls and carved pieces</li>
+    <li><b>Dye-stone</b>Coloured stone for tops and panels</li>
+    <li><b>Mica</b>Translucent layered panels and shades</li>
+    <li><b>Eggshell</b>Crushed shell set in lacquer on panels and furniture</li>
+    <li><b>Shagreen</b>Stingray skin on furniture, boxes and trims</li>
+    <li><b>Tobacco leaf</b>Pressed leaf on panels and furniture</li>
+    <li><b>Parchment</b>Panels, furniture and objects</li>
+    <li><b>Wood carving</b>Relief panels, doors and objects</li>
+    <li><b>Papier-mâché</b>Objects, lighting and wall pieces</li>
+    <li><b><a href="${up}art-programmes/">Sculpted bas-relief paper</a></b>Paper relief and embossing for walls and art programmes</li>
+    <li><b>Screen-printed textiles</b>Printed linen and cotton for walls and upholstery</li>
+    <li><b><a href="${up}wall-works/">Relief, raffia and fibre</a></b>Hand-cast relief, ceramic, wrapped and knotted fibre for walls</li>
+  </ul>
+</section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Beyond</span><h2 class="d2">Built around making,<br>not one <span class="it">product.</span></h2></div>
   <p class="bd">ARTILIER is built around art, material and making rather than around a single product. Embroidery, stone inlay, leather and rugs are at the centre, with inlay furniture, wall works, marquetry, cladding and other artisanal design objects around them. The constant is the model: made to order by hand, developed from Delhi, sold trade only. <a href="${up}trade/">How we work with practices</a>.</p></div>
@@ -450,13 +476,12 @@ ${gallery(EMB_SLOTS, 'On the frame', 'Stitch by ', 'stitch.', 'Work in progress 
   <p class="bd">Our embroiderers have produced panels and soft furnishings for international interior design studios. Most of that work was made under confidentiality and is not published. Where we have permission, it is shown in <a href="../projects/">Projects</a> — among it the metallic-thread wall panels we made for <a href="../projects/hotel-suite-germany/">a hotel suite in Germany</a>.</p></div>
 </section>
 <section class="sec">
-  <div class="sec-hd"><div><span class="lb">Where we work</span><h2 class="d2">Briefed from<br>five <span class="it">markets.</span></h2></div>
+  <div class="sec-hd"><div><span class="lb">Where we work</span><h2 class="d2">Briefed from<br>four <span class="it">markets.</span></h2></div>
   <p class="bd">Embroidery is commissioned the same way wherever the project is. These pages cover the practicalities for each market — time zones, typical briefs and what to send.</p></div>
   <div class="facts">
     <div><b>UAE &amp; Gulf</b><span><a href="${up}embroidery/uae/">Dubai, Abu Dhabi, Qatar, Kuwait, Bahrain, Oman</a></span></div>
     <div><b>Saudi Arabia</b><span><a href="${up}embroidery/saudi-arabia/">Riyadh, Jeddah, AlUla</a></span></div>
     <div><b>United Kingdom</b><span><a href="${up}embroidery/uk/">London and the UK</a></span></div>
-    <div><b>United States</b><span><a href="${up}embroidery/us/">New York and the US</a></span></div>
     <div><b>France</b><span><a href="${up}fr/broderie/" hreflang="fr" lang="fr">Paris — broderie sur mesure</a></span></div>
   </div>
 </section>
