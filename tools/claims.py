@@ -42,7 +42,11 @@ R07_OK = re.compile(r"(do not|don.t) hold (any )?product certifications|not supp
 R08 = re.compile(r"install|fixing|hardware|bracket|cleat|batten|deliver\w* to site|white[- ]glove|\bcrat(e|ed|es|ing)\b|freight|shipping (included|arranged)|\bDDP\b", I)
 R08_SCOPE = re.compile(r"headboard|tête de lit|têtes de lit", I)
 R09 = re.compile(r"minimum (order|of)\s*\d+|\d+\s*(pieces|units|metres|meters)\s*minimum|\bMOQ\b", I)
-R10 = re.compile(r"\b(bhadohi|mirzapur|jaipur|sitapura|sanganer|panipat|gurugram|gurgaon)\b", I)
+R10 = re.compile(r"\b(bhadohi|mirzapur|sitapura|sanganer|panipat|gurugram|gurgaon)\b", I)
+# Owner decision 14 Dec 2026: Jaipur may be named only as the company's own
+# workshop, its place of registration and an ex-works point. Other towns stay blocked.
+R10_JPR = re.compile(r"\bjaipur\b", I)
+R10_JPR_OK = re.compile(r"own workshop|Jaipur workshop|registered in Jaipur|ex-works New Delhi or Jaipur|ex-works \(EXW\) New Delhi or Jaipur", I)
 # Owner decisions 10 Dec 2026 (B2B conversion engine, Stage 4):
 R11 = re.compile(r"\bDDP\b|delivered duty paid|rendu droits acquitt", I)            # never promise DDP
 R12 = re.compile(r"within (1|one) working day|within 24 hours|1-working-day|reply (with)?in a day", I)   # reply SLA not approved yet
@@ -126,6 +130,7 @@ def check(url, html):
         if R09.search(s): B.append('R-09 minimum-order figure: ' + short)
         # R-10
         if R10.search(s): B.append('R-10 manufacturing town: ' + short)
+        if R10_JPR.search(s) and not R10_JPR_OK.search(s): B.append('R-10 Jaipur outside approved wording: ' + short)
         if R11.search(s): B.append('R-11 DDP: ' + short)
         if R12.search(s): B.append('R-12 unapproved reply-time promise: ' + short)
         if R13.search(s): B.append('R-13 company name shortened: ' + short)
