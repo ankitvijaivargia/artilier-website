@@ -408,9 +408,9 @@ const embroidery = page({
   <div class="sec-hd"><div><span class="lb">The work</span><h2 class="d2">A single wall,<br>or a whole <span class="it">room.</span></h2></div>
   <p class="bd">Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi or Jaipur before it leaves. Embroidery is also made for headboards, upholstery and curtains — see <a href="${up}embroidery/headboards/">embroidered headboards</a> and <a href="${up}embroidery/fabrics/">embroidered fabric by the metre</a>.</p></div>
 </section>
-<section class="sec gal-sec">
+<section class="sec gal-sec" id="own-workshop">
   <div class="sec-hd"><div><span class="lb">In our workshop</span><h2 class="d2">From the cartoon<br>to the <span class="it">cord.</span></h2></div>
-  <p class="bd">A wave panel in jute and wool: drawn full size with the stitch direction marked, then laid row by row in cord on a hand-guided chain-stitch machine.</p></div>
+  <p class="bd">A wave panel in jute and wool: drawn full size with the stitch direction marked, then laid row by row in cord on a hand-guided chain-stitch machine. More on <a href="${up}workshops/">our own workshop in Jaipur and the workshops we work with</a>.</p></div>
   <div class="gal">${[['ws3','Full-scale cartoon'],['ws2','Couched cord on a large panel'],['ws1','Loop work on a hand-guided machine'],['wsv1','Wool and jute cord, close view']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, up, false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div>
 </section>
 <section class="sec">

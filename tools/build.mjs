@@ -334,15 +334,21 @@ const slotImg = (id, ph, up, eager = false, sizes = 'grid') => {
 const ORG = {
   '@type':'Organization','@id':`${HOST}/#organization`,'name':'ARTILIER','alternateName':['Artilier'],'url':`${HOST}/`,
   'email':'studio@artilier.co','sameAs':['https://www.linkedin.com/company/artilier/','https://www.instagram.com/artilier.co/','https://www.pinterest.com/artilierco/','https://www.facebook.com/artilier.co','https://www.behance.net/artilierstudio1'],
-  'description':"A master craft studio in New Delhi. Designers, architects and hotels bring a drawing, a concept or an object, and ARTILIER works out how to make it by hand: embroidery, rugs, stone inlay and leather, and a wider range of artisanal surfaces and design objects, made with specialist workshops across India. A studio of Art Avenue Pvt. Ltd., which contracts, invoices and ships the work. Trade only.",
+  'description':"A master craft studio in New Delhi. Designers, architects and hotels bring a drawing, a concept or an object, and ARTILIER works out how to make it by hand: embroidery, rugs, stone inlay and leather, and a wider range of artisanal surfaces and design objects, made in our own workshop in Jaipur and with established workshops across India. Operations and coordination run from Delhi NCR. A studio of Art Avenue Pvt. Ltd., which contracts, invoices and ships the work. Trade only.",
   'founder':[{'@type':'Person','name':'Ankit Vijaivargia','jobTitle':'Founder — Commercial, Manufacturing & Development','sameAs':['https://www.linkedin.com/in/ankitvijaivargia/']},{'@type':'Person','name':'Payal Samal','jobTitle':'Co-Founder and Design Head — Interior Designer'}],
 
-  'address':{'@type':'PostalAddress','addressLocality':'New Delhi','addressCountry':'IN'},
+  'address':{'@type':'PostalAddress','addressLocality':'New Delhi','addressRegion':'Delhi','addressCountry':'IN'},
+  /* Two places, both stated on the site (Ankit, 14 Dec 2026): Delhi NCR runs operations and
+     coordination; Jaipur is the company's own workshop. No other production town is named. */
+  'location':[
+    {'@type':'Place','name':'ARTILIER studio and operations, Delhi NCR','address':{'@type':'PostalAddress','addressLocality':'New Delhi','addressRegion':'Delhi','addressCountry':'IN'}},
+    {'@type':'Place','name':'ARTILIER’s own workshop, Jaipur','address':{'@type':'PostalAddress','addressLocality':'Jaipur','addressRegion':'Rajasthan','addressCountry':'IN'}}
+  ],
   'telephone':'+91-98280-30095',
   'areaServed':['United Arab Emirates','Saudi Arabia','United Kingdom','United States','France'].map(n=>({'@type':'Country','name':n})),
   'logo':{'@type':'ImageObject','url':`${HOST}/assets/brand/artilier-logo-512.png`,'contentUrl':`${HOST}/assets/brand/artilier-logo-512.png`,'width':512,'height':512,'caption':'ARTILIER'},
   'slogan':'Art. Made Material.',
-  'parentOrganization':{'@type':'Organization','name':'Art Avenue Pvt. Ltd.','legalName':'Art Avenue Private Limited','identifier':{'@type':'PropertyValue','propertyID':'CIN','value':'U17299RJ2021PTC077415'},'foundingDate':'2021-10-07','address':{'@type':'PostalAddress','addressCountry':'IN'}},
+  'parentOrganization':{'@type':'Organization','name':'Art Avenue Pvt. Ltd.','legalName':'Art Avenue Private Limited','identifier':{'@type':'PropertyValue','propertyID':'CIN','value':'U17299RJ2021PTC077415'},'foundingDate':'2021-10-07','address':{'@type':'PostalAddress','addressLocality':'Jaipur','addressRegion':'Rajasthan','addressCountry':'IN'}},
   'contactPoint':{'@type':'ContactPoint','contactType':'Trade enquiries','email':'studio@artilier.co','url':`${HOST}/contact/`,'areaServed':'Worldwide','availableLanguage':['English']},
   'knowsAbout':['hand-knotted rugs','hand-tufted rugs','flatweave rugs','custom rug development','bespoke rugs for interior designers','rug design collaboration','custom rugs for hospitality projects','hand embroidery','bespoke embroidered wall panels','embroidered upholstery and soft furnishings','hand-embroidered wallcoverings','embroidered wallcoverings','zardozi embroidery','zari embroidery','aari embroidery','raffia embroidery','embroidered headboards','bespoke embroidery for interior designers','semi-precious stone inlay','stone and shell inlay','mother-of-pearl inlay','mother-of-pearl inlay furniture','bone inlay furniture','pietra dura','inlaid stone table tops','bespoke stone furniture','bespoke wall art','relief wall panels','wall sculpture','ceramic wall art','straw marquetry','bamboo marquetry','mother-of-pearl cladding','selenite','stone mosaic','stone carving','wood carving','metal cladding','papier-mâché','parchment cladding']
 };
@@ -508,12 +514,23 @@ const CAT_COPY = {
       lb: 'On the loom', h2: 'Knotted', h2it: 'row by row.',
       bd: 'The design is charted knot by knot and hung behind the warp. The weaver ties each knot around a pair of warp threads, cuts it, and beats the row down with a comb before the next. Knot count sets how fine the drawing can be; the pile is sheared and the rug washed once it comes off the loom.',
       slots: [['w13','Weaver working against the chart'],['w3','Knotting row by row'],['cn1','At the upright loom'],['w1','Rug in progress on a long loom','w'],['cn3','Warp dressed on the loom']]
-    }
+    },
+    /* Q&A (added 14 Dec 2026): every answer restates copy already published on this page and the tufted and flatweave pages. */
+    faq: [
+      ['Can you make a custom hand-knotted rug from our own design?', 'Yes. Send the artwork, drawing, CAD file, reference image or colour scheme. The rug is drawn to the room, approved in a woven strike-off and made to size.'],
+      ['When is hand-knotting the right construction?', 'When the artwork carries fine detail, tonal gradation or painterly marks, or when the rug is the focal piece of a formal room. It holds the finest definition of the three constructions, and it has the longest lead time.'],
+      ['How is a hand-knotted rug made?', 'The design is charted knot by knot and hung behind the warp. The weaver ties each knot around a pair of warp threads, cuts it, and beats the row down with a comb before the next. The pile is sheared and the rug washed once it comes off the loom.'],
+      ['What sizes can a hand-knotted rug be made in?', 'Every rug is made to the size of the project. Any size limit for the chosen construction is confirmed before sampling.'],
+      ['How long does a custom hand-knotted rug take?', 'A woven strike-off is ready in 2–3 weeks once the design is approved. Lead times usually run 6–12 weeks from strike-off approval, up to six months in some cases.'],
+      ['Is there a minimum order?', 'No. One rug or a full schedule is made to order.']
+    ]
   },
   'hand-tufted': {
     /* H1 states the search the page answers (Search Console, Dec 2026) */
     h1: 'Custom hand-', h1it: 'tufted rugs',
-    desc: n => `${n} hand-tufted rug designs with carved outlines and high-low pile, woven to order, sized and coloured to the project at shorter lead times. Trade only.`,
+    /* Title and description name the wall pieces added on 14 Dec 2026 (section #wall). */
+    title: 'Hand-Tufted Rugs & Wall Hangings, Made to Size | ARTILIER',
+    desc: n => `${n} hand-tufted rug designs with carved outlines and high-low pile, made to size for the floor or to hang on the wall, at shorter lead times. Trade only.`,
     when: 'Specify hand-tufting for carved outlines, sculpted relief, mixed pile heights and loop-and-cut surfaces — or where the programme needs a shorter lead time than hand-knotting allows.',
     yarn: 'Pile yarns are selected per design from New Zealand wool, hand-spun wool, wool-silk blends, bamboo silk and developed blends; pile heights and carving are drawn into the specification.',
     /* Making: real workshop photographs and films only; captions come from manifest.json (facts + origin label). */
@@ -563,8 +580,8 @@ const CAT_COPY = {
   }
 };
 
-const catGal = (b, up, dark) => b ? `
-<section class="sec gal-sec${dark ? ' dark' : ''}">
+const catGal = (b, up, dark, id) => b ? `
+<section class="sec gal-sec${dark ? ' dark' : ''}"${id ? ` id="${id}"` : ''}>
   <div class="sec-hd"><div><span class="lb">${esc(b.lb)}</span><h2 class="d2">${esc(b.h2)}<br><span class="it">${esc(b.h2it)}</span></h2></div>
   <p class="bd">${esc(b.bd)}</p></div>
   <div class="gal">${b.slots.map(([id, ph, w]) => `<figure${w ? ` class="${w}"` : ''}>${slotImg(id, ph, up, false, w === 'w' ? 'wide' : w === 'q' ? 'quarter' : 'gal')}<figcaption data-mf="${esc(id)}"></figcaption></figure>`).join('')}</div>
@@ -611,7 +628,7 @@ function categoryPage(cat) {
 <section class="cgs" data-subcategory="${esc(cat.coll)}">
   <div class="cg">${ds.map((d,i)=>`<figure class="cgi" data-design="${esc(d.slug)}">${slotImg(d.hero,`${d.name} — ${d.construction} rug`,up,i<3)}<figcaption><b>${d.detail === true ? `<a href="${up}collection/${d.slug}/">${esc(d.name)}</a>` : esc(d.name)}</b><span></span><span class="cgn">${n2(i+1)}</span></figcaption></figure>`).join('')}</div>
   <p class="cg-note">${esc(String(coll.note||'').replace('{n}', ds.length))}</p>
-</section>${catGal(CAT_COPY[cat.slug].making, up, false)}${catGal(CAT_COPY[cat.slug].wall, up, true)}
+</section>${catGal(CAT_COPY[cat.slug].making, up, false, 'making')}${catGal(CAT_COPY[cat.slug].wall, up, true, 'wall')}
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Specifying ${esc(coll.name.toLowerCase())}</span><h2 class="d2">When to specify<br><span class="it">${esc(coll.name.toLowerCase())}.</span></h2></div>
   <p class="bd">${esc(CAT_COPY[cat.slug].when)}</p></div>
