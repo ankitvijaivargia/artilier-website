@@ -476,9 +476,9 @@ const market = m => shell({
   title:m.title, desc:m.desc, lb:m.lb, h1:m.h1, h1it:m.h1it,
   lead:`<p class="bd">${m.lead}</p>
     <div class="wp-meta">${m.meta.map((x, i) => i ? `<span>${x}</span>` : `<span><b>${x}</b></span>`).join('')}</div>`,
-  nodes:[ service(`trade/${m.slug}/`, m.serviceName, 'Custom rug development and manufacture for design practices',
+  nodes:[ service(`trade/${m.slug}/`, m.serviceName, m.serviceType || 'Custom rug development and manufacture for design practices',
     m.serviceDesc, 'Interior designers, architects, hospitality designers and design practices', m.area) ],
-  body: m.body.replace('\n<div class="backhome">', (EMB_LINK[m.slug] || '') + WW_LINK + '\n<div class="backhome">')
+  body: m.noExtras ? m.body : m.body.replace('\n<div class="backhome">', (EMB_LINK[m.slug] || '') + WW_LINK + '\n<div class="backhome">')
 });
 const UP2 = '../../';
 const EMB_LINK = Object.fromEntries([['uae','UAE and Gulf'],['saudi-arabia','Saudi'],['uk','UK'],['us','US']].map(([sl, lab]) => [sl, `
@@ -493,7 +493,7 @@ const WW_LINK = `
   <p class="bd">Sculptural wall pieces and relief panels in ceramic, metal, plaster, carved and assembled wood, and natural fibre — made to your drawing, sized to the room, and developed alongside your rugs and embroidery. <a href="../../wall-works/">Wall works</a>.</p></div>
 </section>
 `;
-const marketLinks = self => [['trade/uae/','UAE'],['trade/saudi-arabia/','Saudi Arabia'],['trade/uk/','United Kingdom'],['trade/europe/','Europe']].filter(([h]) => !h.includes(self));
+const marketLinks = self => [['trade/uae/','UAE'],['trade/saudi-arabia/','Saudi Arabia'],['trade/uk/','United Kingdom'],['trade/us/','United States'],['trade/europe/','Europe']].filter(([h]) => !h.includes(self));
 /* UK–India CETA and Saudi import notes (verified 3 Dec 2026).
    UK: GOV.UK Appendix 2A-b lists chapters 41–43, 57, 58, 63, 68 and 94 in staging
    category A; Annex 2A defines A as duty eliminated on entry into force (15 Jul 2026).
@@ -659,31 +659,51 @@ ${sec('Questions', 'From UK', 'practices.', qa([
 ${ctaBlock(UP2, 'contact/?type=bespoke', 'Discuss a UK project', [...marketLinks('uk'), ['bespoke/','Bespoke development'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
 });
 
+const US_DEMIN = 'https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other';
 const us = market({
-  slug:'us', crumb:'United States',
-  title:'Custom Rugs to the Trade — New York & Texas | ARTILIER',
-  desc:'Custom hand-knotted and hand-tufted rugs for interior designers in New York, Dallas, Houston and Austin — developed from your artwork, made to size.',
-  lb:'Trade · United States', h1:'Custom rugs<br>', h1it:'to the trade.',
-  lead:'For interior designers and architects in New York, the Hamptons, Dallas, Houston and Austin: custom rugs developed from your artwork or scheme in our New Delhi studio, approved in a strike-off, and made to the size each room needs.',
-  meta:['To the trade','Feet or metres','Strike-off approved'],
-  serviceName:'Custom rugs for US interior designers', area:[country('United States','US')],
-  serviceDesc:'Custom hand-knotted, hand-tufted and flatweave rugs for interior designers and architects in New York and Texas, developed from the designer’s artwork or scheme and made to order and sized to each project.',
+  slug:'us', crumb:'United States', noExtras:true,
+  title:'Bespoke Interior Surfaces for US Interior Designers | ARTILIER',
+  desc:'Embroidered wall panels, headboards, relief paper, leather cladding and custom rugs for designers in New York, Los Angeles, Texas and Miami. Trade only.',
+  lb:'Trade · United States', h1:'Bespoke interior surfaces<br>', h1it:'for the United States.',
+  lead:'For interior designers and architects in New York, Los Angeles and across California, Texas and Miami: hand-embroidered wall panels, headboards, sculpted bas-relief paper and leather cladding, with custom rugs from the same studio. Each piece is developed from your drawing in our New Delhi studio and approved in a sample before it is made.',
+  meta:['To the trade','Quoted in USD','Sample approved first'],
+  serviceName:'Bespoke interior surfaces for US interior designers', serviceType:'Bespoke interior surfaces for design practices', area:[country('United States','US')],
+  serviceDesc:'Hand-embroidered wall panels, headboards, sculpted bas-relief paper, leather and hide cladding, and custom hand-knotted, hand-tufted and flatweave rugs for interior designers and architects in New York, California, Texas and Florida, developed from the designer’s drawing and made to order.',
   body:`
+${sec('What we make', 'Walls and beds first,', 'then the floor.', list([
+  '<b><a href="'+UP2+'embroidery/us/">Hand-embroidered wall panels</a></b> — zardozi, zari, aari, raffia and hand embroidery on a ground chosen for the weight of the work, padded, backed and stretched for the wall',
+  '<b><a href="'+UP2+'headboards/">Headboards</a></b> — embroidered, or wrapped in leather or hair-on hide, made to the bed and the wall behind it',
+  '<b><a href="'+UP2+'art-programmes/">Sculpted bas-relief paper</a></b> — embossed and relief paper, shaped by hand, for wall panels and framed work',
+  '<b><a href="'+UP2+'leather/">Leather and hide cladding</a></b> — hair-on cowhide cut and pieced, and leather layered, stitched or studded, for walls, doors and joinery',
+  '<b><a href="'+UP2+'collection/">Rugs</a></b> — hand-knotted, hand-tufted and flatweave, from the collection or your artwork, sized in feet and inches or metres'
+]))}
 ${sec('New York', 'Manhattan', 'and the Hamptons.', `<div class="prose">
-    <p>Apartments and townhouses where a rug has to work to an exact furniture plan, and Hamptons houses briefed against the date the house opens for the season. Tell us the date the rug must be on site; sampling and production are planned back from it.</p>
+    <p>Apartments and townhouses where a panel or a headboard has to sit exactly within the joinery, and Hamptons houses briefed against the date the house opens for the season. Tell us the date the work must be on site; sampling and making are planned back from it.</p>
+  </div>`, { dark:true })}
+${sec('California', 'Los Angeles', 'and the coast.', `<div class="prose">
+    <p>Residences and hospitality projects where one wall or one bed carries the room. Send elevations with the light the wall gets: thread, ground and finish are chosen for how the piece will read in it.</p>
   </div>`)}
 ${sec('Texas', 'Dallas, Houston', 'and Austin.', `<div class="prose">
-    <p>Custom homes and large living spaces where standard sizes rarely fit. Every rug is made to order, so the size follows the room — send the floor plan and we resolve proportions with you before sampling.</p>
+    <p>Large rooms where standard sizes rarely fit. Every piece is made to order, so the size follows the room. For panels that run wider than one frame, we work out with you where the joins fall before anything is sampled.</p>
+  </div>`, { dark:true })}
+${sec('Miami', 'Miami and', 'South Florida.', `<div class="prose">
+    <p>Coastal residences and hotels. Tell us the conditions the piece will live in, such as humidity, sun and air-conditioning, so the ground fabric, backing and hide are chosen for them.</p>
+  </div>`)}
+${sec('Terms and shipping', 'Quoted in USD,', 'shipped from India.', `<div class="prose">
+    <p>Quotes are in USD: ex-works (EXW), or free on board (FOB) or cost, insurance and freight (CIF) for sea, and free carrier (FCA) or carriage and insurance paid (CIP) for air. Art Avenue Pvt. Ltd. contracts, invoices and exports the work. US customs duties, taxes and customs brokerage are paid by the buyer as importer of record.</p>
+    <p>Samples are paid, and the quoted sample fee includes courier. Since US Customs suspended the de minimis exemption for all shipments (<a href="${US_DEMIN}" target="_blank" rel="noopener">Federal Register, 24 June 2026</a>), even a small sample parcel is entered through customs and may carry duty, which is paid by the receiver.</p>
+    <p>Where a US specification calls for surface-burning results under ASTM E84, such as Class A, testing can be arranged for the project on request through an independent laboratory, with the cost and the result to be agreed before the order. We do not hold product certifications, and arranging a test is not a guarantee of a result.</p>
   </div>`, { dark:true })}
 ${sec('Working together', 'Briefed by email,', 'approved in hand.', `<div class="prose">
-    <p>New Delhi is nine hours thirty minutes ahead of New York during daylight saving time (ten hours thirty in winter), and Texas is an hour further behind. Work moves by email: a brief sent at the end of your day reaches us at the start of ours. Send sizes in feet and inches or metres, whichever your drawings use. Samples and strike-offs are approved in the hand before production.</p>
+    <p>New Delhi is nine hours thirty minutes ahead of New York and Miami during daylight saving time (ten hours thirty in winter), ten hours thirty ahead of Texas and twelve hours thirty ahead of Los Angeles. A brief sent at the end of your day reaches us at the start of ours. Send sizes in feet and inches or metres, whichever your drawings use. Samples are approved in the hand before anything is made.</p>
   </div>`)}
 ${sec('Questions', 'From US', 'practices.', qa([
   ['Do you work with private clients?', 'Not directly. ARTILIER works trade only — with interior designers, architects, design practices and galleries, and with collectors through the galleries that represent them.'],
-  ['Can a Hamptons rug be timed to the season?', 'Tell us the date the rug must be on site. Lead times usually run 6–12 weeks from strike-off approval and can extend to six months in some cases, so the earlier the brief, the more options remain open.'],
+  ['How long does a piece take?', 'It depends on the piece and the sampling. Embroidered and leather pieces often take 6–8 weeks once the sample is approved, and rugs often 6–12 weeks from strike-off approval; larger schedules can run longer. Tell us the date the work must be on site and we plan back from it.'],
+  ['Who pays US import duty?', 'The buyer, as importer of record. Our quotes are EXW, FOB, CIF, FCA or CIP, in USD, and your customs broker confirms the duty for each piece’s commodity code.'],
   common.contract,
-  common.pricing]))}
-${ctaBlock(UP2, 'contact/?type=residential', 'Discuss a US project', [...marketLinks('us'), ['collection/designs/','The collection'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
+  common.pricing]), { dark:true })}
+${ctaBlock(UP2, 'contact/?type=residential', 'Discuss a US project', [['embroidery/us/','Embroidery for US projects'], ['wall-panels/','Wall panels'], ['headboards/','Headboards'], ['leather/','Leather and hide'], ...marketLinks('us')])}`
 });
 
 /* ── /fr/ — French trade page ──────────────────────────────────────── */
@@ -1427,7 +1447,7 @@ ${ctaBlock('../', 'contact/', 'Send a full project brief', [['wall-panels/','Wal
 
 
 const india = shell({
-  path:'trade/india/', up:'../../', crumbName:'India',
+  path:'trade/india/', up:'../../', crumbName:'India', robots:'noindex,follow',
   title:'Bespoke Rugs, Embroidery & Wall Panels in India | ARTILIER',
   desc:'Bespoke rugs, hand embroidery, leather, stone inlay and inlay furniture for architects and designers in India. Quoted in INR with GST invoice. Trade only.',
   lb:'Trade · India', h1:'From the New Delhi studio,<br>', h1it:'for projects in India.',
@@ -1463,7 +1483,7 @@ ${ctaBlock('../../', 'contact/', 'Discuss a project in India', [['samples/','Sam
    New Delhi, export through Art Avenue Pvt. Ltd. No certifications, fire
    results, tolerances or client names are asserted. Images: Germany hotel-
    suite panels only (made as manufacturer to a design practice, 2025). */
-const B_LABEL = 'Made for a design practice · Germany · 2025';
+const B_LABEL = 'Made by the studio for a design practice · Germany · 2025';
 const devGal = [['pj-germany-6','The design outlined in metallic thread on the frame'],['pj-germany-4','Metallic thread laid over cotton-cord padding, the drawing still visible'],['pj-germany-3','Shell motif and scrollwork being couched'],['pj-germany-8','The finished panel']];
 const development = shell({
   path:'development/', up:'../', crumbName:'How we work',
@@ -1535,7 +1555,7 @@ const workshops = shell({
   path:'workshops/', up:'../', crumbName:'The workshops',
   title:'The Craft Workshops Behind ARTILIER | ARTILIER',
   desc:'ARTILIER works with embroiderers, weavers, leather workers and inlay craftsmen in workshops across India. Video visits can be arranged for active projects.',
-  lb:'The workshops', h1:'The people who<br>', h1it:'make the work.',
+  lb:'The workshops', h1:'The people who ', h1it:'make the work.',
   lead:`<p class="bd">We don’t own one factory that does everything. Embroidery, weaving, hide and inlay are separate crafts with their own masters, and we work with the workshops whose people do that work every day.</p>
     <div class="wp-meta"><span><b>Chosen for each craft</b></span><span>Video visits on request</span><span>Trade only</span></div>`,
   nodes:[ service('workshops/', 'Video visits to the workshop for active projects', 'Production visibility for trade clients', 'A live video visit to the workshop making an active project, arranged with the studio.', 'Interior designers, architects and hospitality design studios') ],
@@ -1684,7 +1704,7 @@ console.log('synced shell: collaborations, rugs page, designs page, leather, sto
 const urls = [
   ['', '1.0'], ['collection/', '0.9'], ['collection/designs/', '0.9'], ...CATS.map(c => [`collection/${c.slug}/`, '0.8']),
   ['bespoke/', '0.9'], ['hospitality/', '0.9'], ['trade/', '0.8'], ['collaborations/', '0.8'], ['contact/', '0.8'], ['about/', '0.7'],
-  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['headboards/uae-gulf/', '0.8'], ['samples/', '0.7'], ['trade/india/', '0.5'], ['development/', '0.8'], ['quality/', '0.8'], ['workshops/', '0.7'], ['art-programmes/', '0.7'],
+  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['headboards/uae-gulf/', '0.8'], ['samples/', '0.7'], ['development/', '0.8'], ['quality/', '0.8'], ['workshops/', '0.7'], ['art-programmes/', '0.7'],
   ['materials/', '0.7'], ['process/', '0.7'], ['craft/', '0.7'], ['embroidery/', '0.9'], ['leather/', '0.8'], ['stone/', '0.8'], ['inlay/', '0.8'], ['wall-works/', '0.8'], ['embroidery/headboards/', '0.8'], ['embroidery/fabrics/', '0.8'], ['embroidery/uae/', '0.8'], ['embroidery/saudi-arabia/', '0.8'], ['embroidery/uk/', '0.8'], ['embroidery/us/', '0.8'], ['fr/broderie/', '0.8'], ['guides/', '0.6'], ['guides/strike-offs-and-sampling/', '0.7'], ...GUIDES.map(([slug]) => [`guides/${slug}/`, '0.7']),
   ...(indexProjects ? [['projects/', '0.8']] : []), ...projectsData.map(p => [`projects/${p.slug}/`, '0.7']),
   ...indexable.slice().sort(by).map(d => [`collection/${d.slug}/`, '0.6'])

@@ -130,7 +130,7 @@ ${qaBlock([
   ['Which constructions can a bespoke rug be made in?', 'Hand-knotted for fine detail and painterly artwork, hand-tufted for carving and mixed pile heights at a shorter lead time, and flatweave for low, graphic rugs. See <a href="'+up+'collection/hand-knotted/">custom hand-knotted</a>, <a href="'+up+'collection/hand-tufted/">custom hand-tufted</a> and <a href="'+up+'collection/flatweave/">custom flat weave rugs</a>.'],
   ['How long does a bespoke rug take?', 'A woven strike-off is ready 2–3 weeks after the design is approved. Production usually runs 6–12 weeks from strike-off approval, up to six months in some cases.'],
   ['Is there a minimum order?', 'No. A single rug is welcome, and so is a multi-room schedule.'],
-  ['Do you ship internationally?', 'Yes. Rugs usually travel rolled. Quotes are in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Practice notes for the <a href="'+up+'trade/uae/">UAE</a>, <a href="'+up+'trade/saudi-arabia/">Saudi Arabia</a> and the <a href="'+up+'trade/uk/">UK</a>, and for <a href="'+up+'trade/europe/">Europe</a>.'],
+  ['Do you ship internationally?', 'Yes. Rugs usually travel rolled. Quotes are in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Practice notes for the <a href="'+up+'trade/uae/">UAE</a>, <a href="'+up+'trade/saudi-arabia/">Saudi Arabia</a>, the <a href="'+up+'trade/uk/">UK</a> and the <a href="'+up+'trade/us/">United States</a>, and for <a href="'+up+'trade/europe/">Europe</a>.'],
   ['Do you work with private clients?', 'No. ARTILIER works trade only — with interior designers, architects, design practices and galleries.']
 ], 'Questions', 'Bespoke rugs,<br>', 'answered.')}
 ${relatedBlock([['process/','The full process'],['materials/','Material selection'],['hospitality/','Hospitality & contract'],['collection/designs/','The collection'],['trade/','Working with us']])}`
@@ -187,7 +187,7 @@ const trade = page({
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Working internationally</span><h2 class="d2">Briefed from<br>anywhere, made in <span class="it">Delhi.</span></h2></div>
-  <p class="bd">We work with design studios internationally; including studios in the Gulf, the UK, Europe and India. Market notes cover time zones, terminology and what to include in a brief: <a href="${up}trade/uae/">UAE</a> · <a href="${up}trade/saudi-arabia/">Saudi Arabia</a> · <a href="${up}trade/uk/">United Kingdom</a> · <a href="${up}trade/europe/">Europe</a> · <a href="${up}fr/" hreflang="fr" lang="fr">en français</a>.</p></div>
+  <p class="bd">We work with design studios internationally. Market notes cover time zones, terminology and what to include in a brief: <a href="${up}trade/uae/">UAE</a> · <a href="${up}trade/saudi-arabia/">Saudi Arabia</a> · <a href="${up}trade/uk/">United Kingdom</a> · <a href="${up}trade/us/">United States</a> · <a href="${up}trade/europe/">Europe</a> · <a href="${up}fr/" hreflang="fr" lang="fr">en français</a>.</p></div>
 </section>
 ${relatedBlock([['development/','How we work'],['hospitality/','Hospitality & contract'],['process/','The process'],['art-programmes/','Art programmes'],['collection/designs/','The rug collection']])}`
 });
@@ -316,7 +316,7 @@ ${centre('new-delhi', '04 — New Delhi · Studio, sampling & quality', 'Develop
     <div><b>People</b><span>Ankit Vijaivargia · Payal Samal</span></div>
   </div>` })}
 <section class="sec" id="wider-range">
-  <div class="sec-hd"><div><span class="lb">The wider range</span><h2 class="d2">Other hand-made<br>mediums we <span class="it">explore.</span></h2></div>
+  <div class="sec-hd"><div><span class="lb">Beyond the four crafts</span><h2 class="d2">The wider <span class="it">range.</span></h2></div>
   <p class="bd">Around embroidery, rugs, leather and stone inlay, these are other hand-made mediums we explore together on enquiry, with the specialist artisans who practise them. Each starts with a conversation and usually a sample.</p></div>
   <ul class="range-g rv">
     <li><b><a href="${up}inlay/">Bone and mother-of-pearl inlay</a></b>Tables, chests, consoles and cabinet doors</li>
