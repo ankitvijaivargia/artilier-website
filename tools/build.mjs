@@ -254,8 +254,8 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="${up}trade/uae/">${T('UAE')}</a></li>
       <li><a href="${up}trade/saudi-arabia/">${T('Saudi Arabia')}</a></li>
       <li><a href="${up}trade/uk/">${T('United Kingdom')}</a></li>
+      <li><a href="${up}trade/us/">${T('United States')}</a></li>
       <li><a href="${up}trade/europe/">${T('Europe')}</a></li>
-      <li><a href="${up}trade/india/">${T('India')}</a></li>
       <li><a href="${up}fr/" hreflang="fr" lang="fr">Français</a></li>
     </ul></div>
     <div class="f-col"><h5 aria-level="3">${T('Contact')}</h5><ul>
@@ -339,7 +339,7 @@ const ORG = {
 
   'address':{'@type':'PostalAddress','addressLocality':'New Delhi','addressCountry':'IN'},
   'telephone':'+91-98280-30095',
-  'areaServed':['United Arab Emirates','Saudi Arabia','United Kingdom','France','India'].map(n=>({'@type':'Country','name':n})),
+  'areaServed':['United Arab Emirates','Saudi Arabia','United Kingdom','United States','France'].map(n=>({'@type':'Country','name':n})),
   'logo':{'@type':'ImageObject','url':`${HOST}/assets/brand/artilier-logo-512.png`,'contentUrl':`${HOST}/assets/brand/artilier-logo-512.png`,'width':512,'height':512,'caption':'ARTILIER'},
   'slogan':'Art. Made Material.',
   'parentOrganization':{'@type':'Organization','name':'Art Avenue Pvt. Ltd.','legalName':'Art Avenue Private Limited','identifier':{'@type':'PropertyValue','propertyID':'CIN','value':'U17299RJ2021PTC077415'},'foundingDate':'2021-10-07','address':{'@type':'PostalAddress','addressCountry':'IN'}},

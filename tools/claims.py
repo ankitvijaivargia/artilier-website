@@ -35,13 +35,18 @@ R06 = re.compile(r"strike-off first|sampled first|sampled before production|(eve
 R07 = re.compile(r"certified|certification|accredited|compliant with|complies with|conforms to|fire[- ]?(rated|retardant|resistant|tested|safe)|flame[- ]retardant|\bFR[- ](rated|treated|grade|fabric)\b|BS ?5867|BS ?7176|BS ?5852|NFPA ?\d+|\bCAL(IFORNIA)? ?(TB)? ?117\b|EN ?13501|EN ?1021|ASTM ?E84|\bB-s1\b|ignifug|classé (M|B)\d", I)
 R07_ACRO = re.compile(r"\bIMO\b|\bM1\b")       # case-sensitive acronyms
 R07_OK = re.compile(r"(do not|don.t) hold (any )?product certifications|not supplied as tested or certified unless|fire, wear or cleaning requirements in the brief|no certification|"
-                    r"the project.s standard, such as BS 5852 Crib 5|reaction-to-fire class, such as EN 13501-1, any treatment and third-party testing are agreed", I)
+                    r"testing can be arranged for the project on request through an independent laboratory|the project.s standard, such as BS 5852 Crib 5|reaction-to-fire class, such as EN 13501-1, any treatment and third-party testing are agreed", I)
 # A named standard is allowed only in those two /quality/ sentences, which
 # describe what a project may require, never a test we hold (10 Dec 2026).
+# /trade/us/ (14 Dec 2026, preview): ASTM E84 named only as project testing on request.
 R08 = re.compile(r"install|fixing|hardware|bracket|cleat|batten|deliver\w* to site|white[- ]glove|\bcrat(e|ed|es|ing)\b|freight|shipping (included|arranged)|\bDDP\b", I)
 R08_SCOPE = re.compile(r"headboard|tête de lit|têtes de lit", I)
 R09 = re.compile(r"minimum (order|of)\s*\d+|\d+\s*(pieces|units|metres|meters)\s*minimum|\bMOQ\b", I)
-R10 = re.compile(r"\b(bhadohi|mirzapur|jaipur|sitapura|sanganer|panipat|gurugram|gurgaon)\b", I)
+R10 = re.compile(r"\b(bhadohi|mirzapur|sitapura|sanganer|panipat|gurugram|gurgaon)\b", I)
+# Owner decision 14 Dec 2026: Jaipur may be named only as the company's own
+# workshop, its place of registration, an ex-studio point and 'Delhi or Jaipur'. Other towns stay blocked.
+R10_JPR = re.compile(r"\bjaipur\b", I)
+R10_JPR_OK = re.compile(r"own workshop|Jaipur workshop|registered in Jaipur|ex-studio \(EXW\) New Delhi or Jaipur|Delhi or Jaipur", I)
 # Owner decisions 10 Dec 2026 (B2B conversion engine, Stage 4):
 R11 = re.compile(r"\bDDP\b|delivered duty paid|rendu droits acquitt", I)            # never promise DDP
 R12 = re.compile(r"within (1|one) working day|within 24 hours|1-working-day|reply (with)?in a day", I)   # reply SLA not approved yet
@@ -125,6 +130,7 @@ def check(url, html):
         if R09.search(s): B.append('R-09 minimum-order figure: ' + short)
         # R-10
         if R10.search(s): B.append('R-10 manufacturing town: ' + short)
+        if R10_JPR.search(s) and not R10_JPR_OK.search(s): B.append('R-10 Jaipur outside approved wording: ' + short)
         if R11.search(s): B.append('R-11 DDP: ' + short)
         if R12.search(s): B.append('R-12 unapproved reply-time promise: ' + short)
         if R13.search(s): B.append('R-13 company name shortened: ' + short)

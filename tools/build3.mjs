@@ -210,7 +210,7 @@ ${sec('Before you write', 'Questions we are', 'often asked.', qa([
   ['Can a rug from the collection be changed?', 'Yes. Every design is a starting point: it can be re-scaled, re-proportioned and re-coloured to your scheme, and made to the size the room needs within what the design and construction allow.'],
   ['Can we see samples first?', 'Usually, yes. We make a sample in the real material before production: a stitched section of an embroidered panel, a piece of inlay or hide, or for a rug, yarn trials and a woven strike-off. Timing depends on the piece.'],
   ['Is there a minimum order?', 'Trade only. No fixed minimum order quantity — each project is assessed on its design, technical requirements and production specifications.'],
-  ['How are prices quoted?', 'Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and each piece is packed for the way it travels.'],
+  ['How are prices quoted?', 'Prices are quoted in USD or EUR, usually ex-studio (EXW) New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and each piece is packed for the way it travels.'],
   ['Who contracts and invoices?', 'Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. ARTILIER is its trade studio — one supplier and one point of coordination.'],
   ['How long does it take?', 'It depends on the craft, the size and how much development the piece needs. <b>Embroidered wall panels and upholstered headboards:</b> often 3–4 months, and longer for complex projects. <b>Embroidered fabric:</b> often 6–8 weeks. <b>Stone, leather, inlay and other crafts:</b> often 6–8 weeks, and longer for large work. <b>Rugs:</b> often 6–12 weeks from strike-off approval; hand-knotting takes longest. We confirm delivery dates only after reviewing the specification.']
 ]))}`
@@ -241,7 +241,7 @@ ${sec('What we work with', 'Areas', 'of craft.', list([
   '<b>Inlay and marquetry</b>: bone and mother-of-pearl furniture; straw marquetry and other techniques we can explore. <a href="../inlay/">Inlay</a>',
   '<b>Sculpted paper, woven and printed textiles</b>: areas we are exploring with specialist workshops, always starting with a trial. <a href="../art-programmes/">Art programmes</a>'
 ]))}
-${sec('The company', 'Who you', 'contract with.', `<div class="prose"><p>ARTILIER is a studio of Art Avenue Pvt. Ltd. (CIN U17299RJ2021PTC077415), a manufacturing and export company registered in India, which contracts, invoices and ships our work. We work trade only, and meet clients at the New Delhi studio by appointment; there is no public showroom.</p><p>Workshop names are shared when a project needs them, under confidentiality.</p></div>`, { dark:true })}
+${sec('The company', 'Who you', 'contract with.', `<div class="prose"><p>ARTILIER is a studio of Art Avenue Pvt. Ltd. (CIN U17299RJ2021PTC077415), a manufacturing and export company registered in Jaipur, Rajasthan, and GST-registered in Delhi, which contracts, invoices and ships our work from either.</p><p>The company runs its own workshop in Jaipur. Samples are made, finished and inspected there or at the New Delhi studio, depending on the piece. Operations and coordination with the other workshops we work with across India run from Delhi NCR. We work trade only, and meet clients at the New Delhi studio by appointment; there is no public showroom.</p><p>Workshop names are shared when a project needs them, under confidentiality.</p></div>`, { dark:true })}
 ${ctaBlock('../', 'contact/', 'Discuss a project', [['development/','How we work'],['quality/','Studio samples and finished work'],['trade/','Working with us']])}`
 });
 
@@ -431,8 +431,8 @@ ${sec('How a hospitality project runs', 'From schedule', 'to dispatch.', `<div c
     <div class="pstep"><span class="pn">02</span><span class="pt">Develop</span><span class="pd">Craft, materials, construction and colour worked through for each item. Where there is enough information, an initial cost range follows.</span></div>
     <div class="pstep"><span class="pn">03</span><span class="pt">Sample</span><span class="pd">A sample of each item in the real material — an embroidered section, a piece of hide or inlay, a rug strike-off — approved in the hand before production. Plan it against any mock-up room date.</span></div>
     <div class="pstep"><span class="pn">04</span><span class="pt">Make</span><span class="pd">Each item made to size in the workshop suited to the craft, with progress photography at agreed points.</span></div>
-    <div class="pstep"><span class="pn">05</span><span class="pt">Check</span><span class="pd">Quality control against the specification and approved sample — dimensions, colour, construction and finishing — reviewed in Delhi.</span></div>
-    <div class="pstep"><span class="pn">06</span><span class="pt">Deliver</span><span class="pd">Each piece packed for the way it travels, panels crated and rugs rolled, with export documentation and freight coordinated through our logistics partners. Prices are usually quoted ex-works in USD or EUR, or FOB / CIF for sea freight and FCA / CIP for air.</span></div>
+    <div class="pstep"><span class="pn">05</span><span class="pt">Check</span><span class="pd">Quality control against the specification and approved sample — dimensions, colour, construction and finishing — reviewed before dispatch in New Delhi or at our own workshop in Jaipur, depending on the piece.</span></div>
+    <div class="pstep"><span class="pn">06</span><span class="pt">Deliver</span><span class="pd">Each piece packed for the way it travels, panels crated and rugs rolled, with export documentation and freight coordinated through our logistics partners. Prices are usually quoted ex-studio (EXW) New Delhi or Jaipur, in USD or EUR, or FOB / CIF for sea freight and FCA / CIP for air.</span></div>
   </div>
   <p class="proc-note">Strike-offs for rugs and, where required, embroidery typically take 2–3 weeks. Delivery dates are confirmed only after the specification has been reviewed. Installation on site is by the project’s appointed contractor.</p>`)}
 ${sec('Specification and documentation', 'Agreed before', 'the order.', `<div class="prose">
@@ -442,11 +442,11 @@ ${sec('Specification and documentation', 'Agreed before', 'the order.', `<div cl
 ${sec('For FF&E and procurement teams', 'What your team', 'receives.', `${list([
   '<b>A specification for each item</b> — construction, materials, dimensions and finish, agreed before the order and used for quality control',
   '<b>Samples approved in the hand</b> — a sample of each item in the real material, or a strike-off for rugs and embroidery where one is needed — planned against any mock-up room date',
-  '<b>A project quotation</b> — per item and quantity, in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air',
+  '<b>A project quotation</b> — per item and quantity, in USD or EUR, usually ex-studio (EXW) New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air',
   '<b>Paid samples and strike-offs</b> — always charged, covering artisan time, materials and courier, and credited toward production as agreed in the quote',
   '<b>Payment terms</b> — 50% advance on order confirmation and 50% before dispatch, on photo and QC approval. For large multi-room schedules, 50/20/30: 50% on order, 20% on first-article approval, 30% before dispatch',
   '<b>Lead times by product</b> — confirmed once the specification has been reviewed',
-  '<b>Quality control</b> — each piece checked in Delhi before dispatch against the agreed specification and, where one was made, the approved sample or strike-off',
+  '<b>Quality control</b> — each piece checked before dispatch in New Delhi or at our own workshop in Jaipur, depending on the piece, against the agreed specification and, where one was made, the approved sample or strike-off',
   '<b>Export documentation</b> — orders contracted, invoiced and exported by Art Avenue Pvt. Ltd., with export documentation for each consignment',
   '<b>A plain statement on standards</b> — we do not hold product certifications; any fire, wear or cleaning requirement is assessed and agreed before the order is accepted'
 ])}
@@ -476,9 +476,9 @@ const market = m => shell({
   title:m.title, desc:m.desc, lb:m.lb, h1:m.h1, h1it:m.h1it,
   lead:`<p class="bd">${m.lead}</p>
     <div class="wp-meta">${m.meta.map((x, i) => i ? `<span>${x}</span>` : `<span><b>${x}</b></span>`).join('')}</div>`,
-  nodes:[ service(`trade/${m.slug}/`, m.serviceName, 'Custom rug development and manufacture for design practices',
+  nodes:[ service(`trade/${m.slug}/`, m.serviceName, m.serviceType || 'Custom rug development and manufacture for design practices',
     m.serviceDesc, 'Interior designers, architects, hospitality designers and design practices', m.area) ],
-  body: m.body.replace('\n<div class="backhome">', (EMB_LINK[m.slug] || '') + WW_LINK + '\n<div class="backhome">')
+  body: m.noExtras ? m.body : m.body.replace('\n<div class="backhome">', (EMB_LINK[m.slug] || '') + WW_LINK + '\n<div class="backhome">')
 });
 const UP2 = '../../';
 const EMB_LINK = Object.fromEntries([['uae','UAE and Gulf'],['saudi-arabia','Saudi'],['uk','UK'],['us','US']].map(([sl, lab]) => [sl, `
@@ -493,7 +493,7 @@ const WW_LINK = `
   <p class="bd">Sculptural wall pieces and relief panels in ceramic, metal, plaster, carved and assembled wood, and natural fibre — made to your drawing, sized to the room, and developed alongside your rugs and embroidery. <a href="../../wall-works/">Wall works</a>.</p></div>
 </section>
 `;
-const marketLinks = self => [['trade/uae/','UAE'],['trade/saudi-arabia/','Saudi Arabia'],['trade/uk/','United Kingdom'],['trade/europe/','Europe']].filter(([h]) => !h.includes(self));
+const marketLinks = self => [['trade/uae/','UAE'],['trade/saudi-arabia/','Saudi Arabia'],['trade/uk/','United Kingdom'],['trade/us/','United States'],['trade/europe/','Europe']].filter(([h]) => !h.includes(self));
 /* UK–India CETA and Saudi import notes (verified 3 Dec 2026).
    UK: GOV.UK Appendix 2A-b lists chapters 41–43, 57, 58, 63, 68 and 94 in staging
    category A; Annex 2A defines A as duty eliminated on entry into force (15 Jul 2026).
@@ -510,7 +510,7 @@ const common = {
   samples: ['Can we approve samples before production?', 'Yes. Yarn samples, colour trials and a woven strike-off are approved in the hand before the full rug is set on the loom; the strike-off takes 2–3 weeks once the design is approved.'],
   adapt: ['Can a collection design be adapted?', `Yes. Every design in <a href="${UP2}collection/designs/">the collection</a> can be re-scaled, re-proportioned and re-coloured to your scheme, and made to the size the room needs within what the design and construction allow.`],
   contract: ['Who do we contract with?', 'Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. ARTILIER is its trade studio; orders are contracted, invoiced and exported through that entity.'],
-  pricing: ['How are prices quoted, and on what terms?', 'Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and rugs are usually shipped rolled.'],
+  pricing: ['How are prices quoted, and on what terms?', 'Prices are quoted in USD or EUR, usually ex-studio (EXW) New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and rugs are usually shipped rolled.'],
   time: ['What are the lead times, and is there a minimum?', 'Lead times usually run 6–12 weeks from strike-off approval and can extend to six months in some cases. There is no minimum order — a single rug is welcome. Costing follows once construction, materials, dimensions and sampling are understood.']
 };
 
@@ -533,7 +533,7 @@ const shipSec = (dark) => sec('Production and shipping', 'From New Delhi', 'to s
     <div class="pstep"><span class="pn">03</span><span class="pt">Quality check</span><span class="pd">Every finished rug is checked against its approved strike-off in New Delhi before dispatch.</span></div>
     <div class="pstep"><span class="pn">04</span><span class="pt">Dispatch</span><span class="pd">Usually shipped rolled and wrapped, with export documentation and freight coordinated through our logistics partners.</span></div>
   </div>
-  <p class="proc-note">Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Duties and import requirements depend on the project’s importer of record and are confirmed for each project. Installation on site is by the project’s appointed contractor.</p>`, { dark });
+  <p class="proc-note">Prices are quoted in USD or EUR, usually ex-studio (EXW) New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air. Duties and import requirements depend on the project’s importer of record and are confirmed for each project. Installation on site is by the project’s appointed contractor.</p>`, { dark });
 const studioSec = (dark) => sec('Working with your studio', 'Your design,', 'our making.', `<div class="prose">
     <p>We work trade only, with interior designers, architects and hospitality teams, from a single rug to a multi-room schedule. A rug can start from a design in <a href="${UP2}collection/designs/">the collection</a>, re-scaled and re-coloured to your scheme, from your own artwork, or as a <a href="${UP2}collaborations/">co-authored design</a> credited to your studio. How <a href="${UP2}bespoke/">bespoke and made-to-measure rugs</a> are developed, sampled and sized is set out on one page.</p>
     <p>Orders are contracted, invoiced and exported through Art Avenue Pvt. Ltd., our registered manufacturing and export company in India, so you have one point of contact from brief to dispatch.</p>
@@ -659,31 +659,51 @@ ${sec('Questions', 'From UK', 'practices.', qa([
 ${ctaBlock(UP2, 'contact/?type=bespoke', 'Discuss a UK project', [...marketLinks('uk'), ['bespoke/','Bespoke development'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
 });
 
+const US_DEMIN = 'https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other';
 const us = market({
-  slug:'us', crumb:'United States',
-  title:'Custom Rugs to the Trade — New York & Texas | ARTILIER',
-  desc:'Custom hand-knotted and hand-tufted rugs for interior designers in New York, Dallas, Houston and Austin — developed from your artwork, made to size.',
-  lb:'Trade · United States', h1:'Custom rugs<br>', h1it:'to the trade.',
-  lead:'For interior designers and architects in New York, the Hamptons, Dallas, Houston and Austin: custom rugs developed from your artwork or scheme in our New Delhi studio, approved in a strike-off, and made to the size each room needs.',
-  meta:['To the trade','Feet or metres','Strike-off approved'],
-  serviceName:'Custom rugs for US interior designers', area:[country('United States','US')],
-  serviceDesc:'Custom hand-knotted, hand-tufted and flatweave rugs for interior designers and architects in New York and Texas, developed from the designer’s artwork or scheme and made to order and sized to each project.',
+  slug:'us', crumb:'United States', noExtras:true,
+  title:'Bespoke Interior Surfaces for US Interior Designers | ARTILIER',
+  desc:'Embroidered wall panels, headboards, relief paper, leather cladding and custom rugs for designers in New York, Los Angeles, Texas and Miami. Trade only.',
+  lb:'Trade · United States', h1:'Bespoke interior surfaces<br>', h1it:'for the United States.',
+  lead:'For interior designers and architects in New York, Los Angeles and across California, Texas and Miami: hand-embroidered wall panels, headboards, sculpted bas-relief paper and leather cladding, with custom rugs from the same studio. Each piece is developed from your drawing in our New Delhi studio and approved in a sample before it is made.',
+  meta:['To the trade','Quoted in USD','Sample approved first'],
+  serviceName:'Bespoke interior surfaces for US interior designers', serviceType:'Bespoke interior surfaces for design practices', area:[country('United States','US')],
+  serviceDesc:'Hand-embroidered wall panels, headboards, sculpted bas-relief paper, leather and hide cladding, and custom hand-knotted, hand-tufted and flatweave rugs for interior designers and architects in New York, California, Texas and Florida, developed from the designer’s drawing and made to order.',
   body:`
+${sec('What we make', 'Walls and beds first,', 'then the floor.', list([
+  '<b><a href="'+UP2+'embroidery/us/">Hand-embroidered wall panels</a></b> — zardozi, zari, aari, raffia and hand embroidery on a ground chosen for the weight of the work, padded, backed and stretched for the wall',
+  '<b><a href="'+UP2+'headboards/">Headboards</a></b> — embroidered, or wrapped in leather or hair-on hide, made to the bed and the wall behind it',
+  '<b><a href="'+UP2+'art-programmes/">Sculpted bas-relief paper</a></b> — embossed and relief paper, shaped by hand, for wall panels and framed work',
+  '<b><a href="'+UP2+'leather/">Leather and hide cladding</a></b> — hair-on cowhide cut and pieced, and leather layered, stitched or studded, for walls, doors and joinery',
+  '<b><a href="'+UP2+'collection/">Rugs</a></b> — hand-knotted, hand-tufted and flatweave, from the collection or your artwork, sized in feet and inches or metres'
+]))}
 ${sec('New York', 'Manhattan', 'and the Hamptons.', `<div class="prose">
-    <p>Apartments and townhouses where a rug has to work to an exact furniture plan, and Hamptons houses briefed against the date the house opens for the season. Tell us the date the rug must be on site; sampling and production are planned back from it.</p>
+    <p>Apartments and townhouses where a panel or a headboard has to sit exactly within the joinery, and Hamptons houses briefed against the date the house opens for the season. Tell us the date the work must be on site; sampling and making are planned back from it.</p>
+  </div>`, { dark:true })}
+${sec('California', 'Los Angeles', 'and the coast.', `<div class="prose">
+    <p>Residences and hospitality projects where one wall or one bed carries the room. Send elevations with the light the wall gets: thread, ground and finish are chosen for how the piece will read in it.</p>
   </div>`)}
 ${sec('Texas', 'Dallas, Houston', 'and Austin.', `<div class="prose">
-    <p>Custom homes and large living spaces where standard sizes rarely fit. Every rug is made to order, so the size follows the room — send the floor plan and we resolve proportions with you before sampling.</p>
+    <p>Large rooms where standard sizes rarely fit. Every piece is made to order, so the size follows the room. For panels that run wider than one frame, we work out with you where the joins fall before anything is sampled.</p>
+  </div>`, { dark:true })}
+${sec('Miami', 'Miami and', 'South Florida.', `<div class="prose">
+    <p>Coastal residences and hotels. Tell us the conditions the piece will live in, such as humidity, sun and air-conditioning, so the ground fabric, backing and hide are chosen for them.</p>
+  </div>`)}
+${sec('Terms and shipping', 'Quoted in USD,', 'shipped from India.', `<div class="prose">
+    <p>Quotes are in USD, usually ex-studio (EXW) New Delhi or Jaipur, or free on board (FOB) or cost, insurance and freight (CIF) for sea, and free carrier (FCA) or carriage and insurance paid (CIP) for air. Art Avenue Pvt. Ltd. contracts, invoices and exports the work. US customs duties, taxes and customs brokerage are paid by the buyer as importer of record.</p>
+    <p>Samples are paid, and the quoted sample fee includes courier. Since US Customs suspended the de minimis exemption for all shipments (<a href="${US_DEMIN}" target="_blank" rel="noopener">Federal Register, 24 June 2026</a>), even a small sample parcel is entered through customs and may carry duty, which is paid by the receiver.</p>
+    <p>Where a US specification calls for surface-burning results under ASTM E84, such as Class A, testing can be arranged for the project on request through an independent laboratory, with the cost and the result to be agreed before the order. We do not hold product certifications, and arranging a test is not a guarantee of a result.</p>
   </div>`, { dark:true })}
 ${sec('Working together', 'Briefed by email,', 'approved in hand.', `<div class="prose">
-    <p>New Delhi is nine hours thirty minutes ahead of New York during daylight saving time (ten hours thirty in winter), and Texas is an hour further behind. Work moves by email: a brief sent at the end of your day reaches us at the start of ours. Send sizes in feet and inches or metres, whichever your drawings use. Samples and strike-offs are approved in the hand before production.</p>
+    <p>New Delhi is nine hours thirty minutes ahead of New York and Miami during daylight saving time (ten hours thirty in winter), ten hours thirty ahead of Texas and twelve hours thirty ahead of Los Angeles. A brief sent at the end of your day reaches us at the start of ours. Send sizes in feet and inches or metres, whichever your drawings use. Samples are approved in the hand before anything is made.</p>
   </div>`)}
 ${sec('Questions', 'From US', 'practices.', qa([
   ['Do you work with private clients?', 'Not directly. ARTILIER works trade only — with interior designers, architects, design practices and galleries, and with collectors through the galleries that represent them.'],
-  ['Can a Hamptons rug be timed to the season?', 'Tell us the date the rug must be on site. Lead times usually run 6–12 weeks from strike-off approval and can extend to six months in some cases, so the earlier the brief, the more options remain open.'],
+  ['How long does a piece take?', 'It depends on the piece and the sampling. Embroidered and leather pieces often take 6–8 weeks once the sample is approved, and rugs often 6–12 weeks from strike-off approval; larger schedules can run longer. Tell us the date the work must be on site and we plan back from it.'],
+  ['Who pays US import duty?', 'The buyer, as importer of record. Our quotes are EXW, FOB, CIF, FCA or CIP, in USD, and your customs broker confirms the duty for each piece’s commodity code.'],
   common.contract,
-  common.pricing]))}
-${ctaBlock(UP2, 'contact/?type=residential', 'Discuss a US project', [...marketLinks('us'), ['collection/designs/','The collection'], ['guides/briefing-a-bespoke-rug/','Briefing guide']])}`
+  common.pricing]), { dark:true })}
+${ctaBlock(UP2, 'contact/?type=residential', 'Discuss a US project', [['embroidery/us/','Embroidery for US projects'], ['wall-panels/','Wall panels'], ['headboards/','Headboards'], ['leather/','Leather and hide'], ...marketLinks('us')])}`
 });
 
 /* ── /fr/ — French trade page ──────────────────────────────────────── */
@@ -812,7 +832,7 @@ ${sec('Timing and terms', 'Plan back from', 'the site date.', list([
   '<b>Strike-off</b> — 2–3 weeks after the design or sketch is approved',
   '<b>Production</b> — usually 6–12 weeks from strike-off approval, up to six months in some cases; hand-knotting takes longest, hand-tufting is shorter',
   '<b>Minimum order</b> — none; a single rug is welcome',
-  '<b>Quotes</b> — in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air',
+  '<b>Quotes</b> — in USD or EUR, usually ex-studio (EXW) New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air',
   '<b>Shipping</b> — rugs usually travel rolled; payment terms are set out in the quote'
 ]) + `<p class="bd" style="margin-top:22px">To plan a programme, add together the time to approve the design, 2–3 weeks for the strike-off, your approval of it, production, and freight to site. We confirm the timeline for each project and tell you about changes as they arise. Orders are contracted, invoiced and exported through one entity, Art Avenue Pvt. Ltd., of which ARTILIER is the trade studio.</p>`)}
 ${sec('Checklist', 'A brief', 'we can cost.', list([
@@ -863,7 +883,7 @@ const embCommon = {
   who: ['Who do you work with?', 'Interior designers, architects and design practices, and galleries — including collectors through the galleries that represent them. We do not sell retail.'],
   /* OWNER DECISION (10 Dec 2026, replaces M8 of 10 Oct): quote EXW, FOB / CIF for sea
      freight, FCA / CIP for air. Never DDP. */
-  contract: ['Who contracts and invoices?', 'Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. ARTILIER is its trade studio; orders are contracted, invoiced and exported through that entity, usually quoted ex-works in USD or EUR, or FOB / CIF for sea freight and FCA / CIP for air.']
+  contract: ['Who contracts and invoices?', 'Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. ARTILIER is its trade studio; orders are contracted, invoiced and exported through that entity, usually quoted ex-studio (EXW) New Delhi or Jaipur, in USD or EUR, or FOB / CIF for sea freight and FCA / CIP for air.']
 };
 const embMarket = m => shell({
   path:`embroidery/${m.slug}/`, up:UP2, crumbName:m.crumb,
@@ -1286,7 +1306,7 @@ ${sec('Working together', 'An hour and a half', 'apart.', `<div class="prose">
     <p>New Delhi (IST, UTC+5:30) is one hour thirty minutes ahead of the UAE (GST, UTC+4), so most of a Dubai or Abu Dhabi working day overlaps with ours. Saudi Arabia (AST, UTC+3) is two hours thirty minutes behind New Delhi, and its working week runs Sunday to Thursday. Briefs, drawings and approvals move by email, and for a quick question you can also <a href="https://wa.me/919828030095" target="_blank" rel="noopener">WhatsApp the studio</a>. Samples and strike-offs are approved in the hand before production.</p>
   </div>`, { dark:true })}
 ${sec('Terms', 'Quoted', 'per project.', `<div class="prose">
-    <p>Prices are quoted in USD or EUR, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Duties and import requirements depend on the project’s importer of record and are confirmed for each project. Orders are contracted, invoiced and exported by Art Avenue Pvt. Ltd. Installation is carried out by the project’s appointed contractor.</p>
+    <p>Prices are quoted in USD or EUR, usually ex-studio (EXW) New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air. Duties and import requirements depend on the project’s importer of record and are confirmed for each project. Orders are contracted, invoiced and exported by Art Avenue Pvt. Ltd. Installation is carried out by the project’s appointed contractor.</p>
   </div>`)}
 ${sec('What to send', 'A useful', 'Gulf headboard brief.', list([
   '<b>Elevation or drawing</b> of each headboard, with dimensions',
@@ -1331,10 +1351,10 @@ ${sec('Working together', 'Hours apart,', 'not days.', `<div class="prose">
     <p>New Delhi (IST, UTC+5:30) is four and a half hours ahead of Central European Time in winter and three and a half hours ahead in summer, so a European morning overlaps with our afternoon. Briefs, drawings and approvals move by email, and for a quick question you can also <a href="https://wa.me/919828030095" target="_blank" rel="noopener">WhatsApp the studio</a>. Samples and strike-offs are approved in the hand before production. For French-speaking studios: <a href="../../fr/">ARTILIER en français</a>.</p>
   </div>`, { dark:true })}
 ${sec('Terms', 'Quoted', 'per project.', `<div class="prose">
-    <p>Prices are quoted in EUR or USD, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air. Duties and import requirements depend on the project’s importer of record and are confirmed for each project. Orders are contracted, invoiced and exported by Art Avenue Pvt. Ltd. Installation is carried out by the project’s appointed contractor.</p>
+    <p>Prices are quoted in EUR or USD, usually ex-studio (EXW) New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air. Duties and import requirements depend on the project’s importer of record and are confirmed for each project. Orders are contracted, invoiced and exported by Art Avenue Pvt. Ltd. Installation is carried out by the project’s appointed contractor.</p>
   </div>`)}
 ${sec('Questions', 'From European', 'practices.', qa([
-  ['Do you quote in euros?', 'Yes. Prices are quoted in EUR or USD, usually ex-works, or FOB / CIF for sea freight and FCA / CIP for air.'],
+  ['Do you quote in euros?', 'Yes. Prices are quoted in EUR or USD, usually ex-studio (EXW) New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air.'],
   ['Is there a minimum order?', 'No fixed minimum order quantity. A single rug, panel or piece is welcome.'],
   ['Can we approve samples before production?', 'Yes. Rugs are proved in a strike-off; embroidery has a strike-off where one is required; leather, stone, inlay and wall works have a sample. Each is approved before production.'],
   ['What are the lead times?', 'Rugs usually take 6–12 weeks from strike-off approval. Embroidered wall panels and headboards typically take 3–4 months, embroidered fabric 6–8 weeks, leather 2–4 months, stone and inlay furniture 6–8 weeks after sample approval, and wall works 4–12 weeks from sample approval.']
@@ -1427,7 +1447,7 @@ ${ctaBlock('../', 'contact/', 'Send a full project brief', [['wall-panels/','Wal
 
 
 const india = shell({
-  path:'trade/india/', up:'../../', crumbName:'India',
+  path:'trade/india/', up:'../../', crumbName:'India', robots:'noindex,follow',
   title:'Bespoke Rugs, Embroidery & Wall Panels in India | ARTILIER',
   desc:'Bespoke rugs, hand embroidery, leather, stone inlay and inlay furniture for architects and designers in India. Quoted in INR with GST invoice. Trade only.',
   lb:'Trade · India', h1:'From the New Delhi studio,<br>', h1it:'for projects in India.',
@@ -1463,7 +1483,7 @@ ${ctaBlock('../../', 'contact/', 'Discuss a project in India', [['samples/','Sam
    New Delhi, export through Art Avenue Pvt. Ltd. No certifications, fire
    results, tolerances or client names are asserted. Images: Germany hotel-
    suite panels only (made as manufacturer to a design practice, 2025). */
-const B_LABEL = 'Made for a design practice · Germany · 2025';
+const B_LABEL = 'Made by the studio for a design practice · Germany · 2025';
 const devGal = [['pj-germany-6','The design outlined in metallic thread on the frame'],['pj-germany-4','Metallic thread laid over cotton-cord padding, the drawing still visible'],['pj-germany-3','Shell motif and scrollwork being couched'],['pj-germany-8','The finished panel']];
 const development = shell({
   path:'development/', up:'../', crumbName:'How we work',
@@ -1484,7 +1504,7 @@ ${sec('The commercial side', 'Said', 'plainly.', list([
   'Samples and strike-offs are always paid, covering artisan time, materials and courier, and credited toward production as agreed in the quote.',
   'Payment is usually 50% on order confirmation and 50% before dispatch, once you have approved photographs and our QC. Large multi-room schedules can run 50/20/30, with 20% on first-article approval.',
   'Prices and timing are agreed for each project in the quotation.',
-  'We usually quote ex-works or free on board, and can arrange freight to your port or airport.',
+  'We usually quote ex-studio (EXW) New Delhi or Jaipur, or free on board (FOB), and can arrange freight to your port or airport.',
   'Your designs stay yours. We don’t show them without your permission.'
 ]))}
 ${ctaBlock('../', 'contact/', 'Discuss a project', [['quality/','Studio samples and finished work'],['workshops/','The workshops'],['samples/','Samples and specification']])}`
@@ -1518,7 +1538,8 @@ ${sec('Samples and payment', 'The commercial', 'terms.', list([
 ${sec('Seeing the work', 'If you’d like', 'to look.', list([
   '<b>Video from the workshop</b>, booked with us, while your pieces are being made. See <a href="../workshops/">the workshops</a>.',
   '<b>An inspection company</b> of your choice, at your cost, before dispatch.',
-  '<b>A visit</b> to the New Delhi studio, by appointment.'
+  '<b>A visit</b> to the New Delhi studio, by appointment.',
+  '<b>Inspection before dispatch</b> in New Delhi or at our own workshop in Jaipur, depending on the piece, against the agreed specification and the approved sample.'
 ]), { dark:true })}
 ${sec('Fire and compliance', 'What we', 'don’t claim.', `<div class="prose"><p>We don’t hold product certifications, and no fire test is claimed for any product on this site. Framed wall art and residential pieces are not treated like contract upholstery.</p><p>For regulated hospitality projects we often supply finished decorative panels to the project’s contract upholsterer, who builds the upholstered item that must meet the project’s standard, such as BS 5852 Crib 5 for UK contract seating. Where a wall surface needs a reaction-to-fire class, such as EN 13501-1, any treatment and third-party testing are agreed in writing for that project before an order is accepted. Arranging a test is not a guarantee of a result.</p></div>`)}
 ${ctaBlock('../', 'contact/', 'Discuss a project', [['development/','How we work'],['workshops/','The workshops'],['about/','About the studio']])}`
@@ -1535,7 +1556,7 @@ const workshops = shell({
   path:'workshops/', up:'../', crumbName:'The workshops',
   title:'The Craft Workshops Behind ARTILIER | ARTILIER',
   desc:'ARTILIER works with embroiderers, weavers, leather workers and inlay craftsmen in workshops across India. Video visits can be arranged for active projects.',
-  lb:'The workshops', h1:'The people who<br>', h1it:'make the work.',
+  lb:'The workshops', h1:'The people who ', h1it:'make the work.',
   lead:`<p class="bd">We don’t own one factory that does everything. Embroidery, weaving, hide and inlay are separate crafts with their own masters, and we work with the workshops whose people do that work every day.</p>
     <div class="wp-meta"><span><b>Chosen for each craft</b></span><span>Video visits on request</span><span>Trade only</span></div>`,
   nodes:[ service('workshops/', 'Video visits to the workshop for active projects', 'Production visibility for trade clients', 'A live video visit to the workshop making an active project, arranged with the studio.', 'Interior designers, architects and hospitality design studios') ],
@@ -1684,7 +1705,7 @@ console.log('synced shell: collaborations, rugs page, designs page, leather, sto
 const urls = [
   ['', '1.0'], ['collection/', '0.9'], ['collection/designs/', '0.9'], ...CATS.map(c => [`collection/${c.slug}/`, '0.8']),
   ['bespoke/', '0.9'], ['hospitality/', '0.9'], ['trade/', '0.8'], ['collaborations/', '0.8'], ['contact/', '0.8'], ['about/', '0.7'],
-  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['headboards/uae-gulf/', '0.8'], ['samples/', '0.7'], ['trade/india/', '0.5'], ['development/', '0.8'], ['quality/', '0.8'], ['workshops/', '0.7'], ['art-programmes/', '0.7'],
+  ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['headboards/uae-gulf/', '0.8'], ['samples/', '0.7'], ['development/', '0.8'], ['quality/', '0.8'], ['workshops/', '0.7'], ['art-programmes/', '0.7'],
   ['materials/', '0.7'], ['process/', '0.7'], ['craft/', '0.7'], ['embroidery/', '0.9'], ['leather/', '0.8'], ['stone/', '0.8'], ['inlay/', '0.8'], ['wall-works/', '0.8'], ['embroidery/headboards/', '0.8'], ['embroidery/fabrics/', '0.8'], ['embroidery/uae/', '0.8'], ['embroidery/saudi-arabia/', '0.8'], ['embroidery/uk/', '0.8'], ['embroidery/us/', '0.8'], ['fr/broderie/', '0.8'], ['guides/', '0.6'], ['guides/strike-offs-and-sampling/', '0.7'], ...GUIDES.map(([slug]) => [`guides/${slug}/`, '0.7']),
   ...(indexProjects ? [['projects/', '0.8']] : []), ...projectsData.map(p => [`projects/${p.slug}/`, '0.7']),
   ...indexable.slice().sort(by).map(d => [`collection/${d.slug}/`, '0.6'])

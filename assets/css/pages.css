@@ -135,6 +135,7 @@
 .dc .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--bone);margin-bottom:10px}
 .dc-n{font-family:var(--d);font-size:clamp(26px,2.4vw,34px);line-height:1.05}
 .dc-s{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-family:var(--s-caps);color:var(--tx-3)}
+.dc-o{display:block;margin-top:6px;font-size:11px;letter-spacing:.04em;color:var(--tx-3);font-style:italic}
 .dc-a{font-size:13px;color:var(--rust);margin-top:4px}
 .dc:hover .dc-n{color:var(--rust)}
 @media(min-width:1101px){.disc.d5{grid-template-columns:repeat(5,minmax(0,1fr))}}

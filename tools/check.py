@@ -13,7 +13,7 @@ import claims
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 HOST = 'https://artilier.co'
-BANNED = re.compile(r'\b(bhadohi|mirzapur|jaipur|sitapura|panipat)\b', re.I)
+BANNED = re.compile(r'\b(bhadohi|mirzapur|sitapura|panipat)\b', re.I)   # Jaipur allowed only in approved wording (claims.py R-10, 14 Dec 2026)
 # Absolute size promises. Rugs are made to order and sized to the project, within what the
 # design and construction allow; 'any size limit ... is confirmed' is a caveat and allowed.
 SIZE_CLAIM = re.compile(r'\bany\s+(sizes?|dimensions?|shapes?)\b(?!\s+limits?)|\btoutes?\s+(les\s+)?dimensions?\b|\btout dessin\b', re.I)
