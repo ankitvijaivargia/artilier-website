@@ -556,6 +556,7 @@ ${sec('Typical briefs', 'Large rooms,', 'exact sizes.', list([
   '<b>Villas and private residences</b> — living and reception rooms, majlis, bedrooms and dining rooms, each rug made to the room rather than to a standard size',
   '<b>Penthouses and apartments</b> — rugs proportioned to furniture layouts and open-plan zones',
   '<b>Boutique hospitality</b> — suites, lobbies and restaurants, often as a schedule of several rug types. See <a href="'+UP2+'hospitality/">hospitality</a>',
+  '<b>Hotel headboards and wall panels</b> — embroidered, leather and hair-on hide headboards for Dubai and Abu Dhabi guest rooms, and wall panels for suites and lobbies. See <a href="'+UP2+'headboards/uae-gulf/">headboards for UAE and Gulf hotels</a> and <a href="'+UP2+'wall-panels/">wall panels</a>',
   '<b>Rugs from your own artwork</b> — a painting, pattern or CAD file developed into a finished rug. See <a href="'+UP2+'bespoke/">bespoke development</a>'
 ]), { dark:true })}
 ${majlisSec(false)}
