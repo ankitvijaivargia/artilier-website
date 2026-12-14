@@ -39,14 +39,15 @@
       "x": 0,
       "y": -69.89394413174901
     },
-    "alt": "Cream rug with raised sculptural relief detail",
+    "alt": "Hand-tufted rug with a scalloped edge and checked stripes in rust and cream, laid under a sofa in a showroom",
     "w": 838,
     "h": 1600,
     "variants": [
       480,
       800
     ],
-    "evidence": "Workshop technique reference"
+    "evidence": "Workshop technique reference",
+    "facts": "Hand-tufted · scalloped edge, cut and loop pile"
   },
   "cb1": {
     "src": "cb1.webp?v=2",
@@ -1954,5 +1955,44 @@
     "alt": "Slow pass across wool and jute cord laid in waves of olive, taupe and cream",
     "facts": "Wool and jute cord · finished detail",
     "evidence": "Made in our own workshop"
+  },
+  "fw1": {
+    "type": "image",
+    "src": "fw1.webp?v=1",
+    "alt": "Overhead view of a flatweave strike-off on the loom: the squared design chart sits beneath the white cotton warp while the weaver beats in natural wool weft",
+    "facts": "Flatweave strike-off · design chart under the warp",
+    "evidence": "Made in our own workshop",
+    "w": 960,
+    "h": 1280,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "fw2": {
+    "type": "image",
+    "src": "fw2.webp?v=1",
+    "alt": "Close view of a flatweave strike-off in progress: bands of brown, camel and ivory wool weft woven over a cotton warp, loose weft ends at the edge",
+    "facts": "Flatweave strike-off · weft detail",
+    "evidence": "Made in our own workshop",
+    "w": 820,
+    "h": 1280,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "bs3f": {
+    "src": "bs3.webp?v=2",
+    "type": "image",
+    "alt": "Hand-tufted rug with a scalloped edge and checked stripes in rust and cream, laid under a sofa in a showroom",
+    "w": 838,
+    "h": 1600,
+    "variants": [
+      480,
+      800
+    ],
+    "evidence": "Workshop technique reference",
+    "facts": "Hand-tufted · scalloped edge, cut and loop pile"
   }
 }

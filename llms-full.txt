@@ -1129,6 +1129,11 @@ Kaanch 15
 
 15 designs shown. Every one is woven to order — re-coloured, re-scaled and re-proportioned for the project. New designs are added as the studio develops them.
 
+On the loom
+
+## Knotted row by row.
+The design is charted knot by knot and hung behind the warp. The weaver ties each knot around a pair of warp threads, cuts it, and beats the row down with a comb before the next. Knot count sets how fine the drawing can be; the pile is sheared and the rug washed once it comes off the loom.
+
 Specifying hand-knotted
 
 ## When to specify hand-knotted.
@@ -1181,6 +1186,16 @@ Reth 12
 
 12 designs shown. Every one is woven to order — re-coloured, re-scaled and re-proportioned for the project. New designs are added as the studio develops them.
 
+From drawing to rug
+
+## Drawn, tufted, carved by hand.
+The drawing is set out to full size, with colour areas and pile heights marked. It is transferred onto a cotton backing cloth stretched on an upright frame, and the yarn is worked through from the back with a hand-held tufting gun, as cut pile, loop pile or both. The back is then latexed and a secondary backing fixed, and outlines are carved and the pile sheared by hand.
+
+Rugs for the wall
+
+## Tufted artwork made to hang.
+Hand-tufting carries painterly artwork well: colour can change stitch by stitch, outlines can be carved, and loop and cut pile can sit side by side so the surface reads in raking light. A piece made to hang is set out for the wall rather than the floor. Pile height and density are kept even so it hangs flat, the edges are bound, and the piece is hung on a wooden frame or with a hook-and-loop strip, depending on the wall and the piece. Send the artwork at the size it will hang.
+
 Specifying hand-tufted
 
 ## When to specify hand-tufted.
@@ -1196,6 +1211,9 @@ Questions
 ## Specifying hand-tufted rugs.
 **Can you make a custom hand-tufted rug from our own design?**
 Yes. Send the artwork, drawing, CAD file, reference image or colour scheme. The rug is drawn to the room, approved in a woven strike-off and made to size.
+
+**Can a hand-tufted rug be made to hang on a wall?**
+Yes. Send the artwork at the size it will hang. Pile height and density are kept even so the piece hangs flat, the edges are bound, and the piece is hung on a wooden frame or with a hook-and-loop strip, depending on the wall and the piece.
 
 **When is hand-tufting the right construction?**
 For carved outlines, sculpted relief, mixed pile heights and loop-and-cut surfaces, or where the programme needs a shorter lead time than hand-knotting allows.
@@ -1246,6 +1264,11 @@ Seedha 09
 Rekha 10
 
 10 designs shown. Every one is woven to order — re-coloured, re-scaled and re-proportioned for the project. New designs are added as the studio develops them.
+
+The strike-off
+
+## Woven pick by pick.
+A flatweave starts as a strike-off. The design is charted square by square and laid beneath the warp, and the weaver passes each weft by hand and beats it down against the chart. The strike-off is checked for colour, scale and hand against your scheme before the full rug is set up on the loom.
 
 Specifying flatweave
 

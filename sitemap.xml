@@ -54,7 +54,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/ct1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cf1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/co1.webp?v=2</image:loc></image:image>
-    <image:image><image:loc>https://artilier.co/assets/media/cb1.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/bs3.webp?v=2</image:loc></image:image>
   </url>
   <url><loc>https://artilier.co/collection/designs/</loc>
     <image:image><image:loc>https://artilier.co/assets/media/ck1.webp?v=2</image:loc></image:image>
@@ -102,7 +102,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/co6.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/co7.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/co8.webp?v=2</image:loc></image:image>
-    <image:image><image:loc>https://artilier.co/assets/media/cb1.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/bs3.webp?v=2</image:loc></image:image>
   </url>
   <url><loc>https://artilier.co/collection/hand-knotted/</loc>
     <image:image><image:loc>https://artilier.co/assets/media/ck1.webp?v=2</image:loc></image:image>
@@ -120,6 +120,10 @@
     <image:image><image:loc>https://artilier.co/assets/media/ck13.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck14.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck15.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/w13.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/cn1.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/w1.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/cn3.webp?v=2</image:loc></image:image>
   </url>
   <url><loc>https://artilier.co/collection/hand-tufted/</loc>
     <image:image><image:loc>https://artilier.co/assets/media/ct1.webp?v=2</image:loc></image:image>
@@ -134,6 +138,10 @@
     <image:image><image:loc>https://artilier.co/assets/media/ct10.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct11.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct12.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/bs1.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/bs3.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/w8.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/h5.webp?v=2</image:loc></image:image>
   </url>
   <url><loc>https://artilier.co/collection/flatweave/</loc>
     <image:image><image:loc>https://artilier.co/assets/media/cf1.webp?v=2</image:loc></image:image>
@@ -146,6 +154,9 @@
     <image:image><image:loc>https://artilier.co/assets/media/cf8.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cf9.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cf10.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/fw1.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/fw2.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/hero-2.webp?v=2</image:loc></image:image>
   </url>
   <url><loc>https://artilier.co/bespoke/</loc></url>
   <url><loc>https://artilier.co/hospitality/</loc>
