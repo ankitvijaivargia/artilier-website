@@ -502,7 +502,13 @@ const CAT_COPY = {
     h1: 'Custom hand-', h1it: 'knotted rugs',
     desc: n => `${n} hand-knotted rug designs, each woven to order, sized and coloured to the project, with knot count, yarn and dye lot set per design. Trade only, New Delhi.`,
     when: 'Specify hand-knotting when the artwork carries fine detail, tonal gradation or painterly marks, or when the rug is the focal piece of a formal room. It holds the finest definition of the three constructions, and it has the longest lead time — plan the programme around it.',
-    yarn: 'Pile yarns are selected per design from New Zealand wool, hand-spun wool, wool-silk blends, bamboo silk and developed blends; knot count is set to the detail the artwork needs.'
+    yarn: 'Pile yarns are selected per design from New Zealand wool, hand-spun wool, wool-silk blends, bamboo silk and developed blends; knot count is set to the detail the artwork needs.',
+    /* Making: real workshop photographs and films only; captions come from manifest.json (facts + origin label). */
+    making: {
+      lb: 'On the loom', h2: 'Knotted', h2it: 'row by row.',
+      bd: 'The design is charted knot by knot and hung behind the warp. The weaver ties each knot around a pair of warp threads, cuts it, and beats the row down with a comb before the next. Knot count sets how fine the drawing can be; the pile is sheared and the rug washed once it comes off the loom.',
+      slots: [['w13','Weaver working against the chart'],['w3','Knotting row by row'],['cn1','At the upright loom'],['w1','Rug in progress on a long loom','w'],['cn3','Warp dressed on the loom']]
+    }
   },
   'hand-tufted': {
     /* H1 states the search the page answers (Search Console, Dec 2026) */
@@ -510,9 +516,22 @@ const CAT_COPY = {
     desc: n => `${n} hand-tufted rug designs with carved outlines and high-low pile, woven to order, sized and coloured to the project at shorter lead times. Trade only.`,
     when: 'Specify hand-tufting for carved outlines, sculpted relief, mixed pile heights and loop-and-cut surfaces — or where the programme needs a shorter lead time than hand-knotting allows.',
     yarn: 'Pile yarns are selected per design from New Zealand wool, hand-spun wool, wool-silk blends, bamboo silk and developed blends; pile heights and carving are drawn into the specification.',
+    /* Making: real workshop photographs and films only; captions come from manifest.json (facts + origin label). */
+    making: {
+      lb: 'From drawing to rug', h2: 'Drawn, tufted,', h2it: 'carved by hand.',
+      bd: 'The drawing is set out to full size, with colour areas and pile heights marked. It is transferred onto a cotton backing cloth stretched on an upright frame, and the yarn is worked through from the back with a hand-held tufting gun, as cut pile, loop pile or both. The back is then latexed and a secondary backing fixed, and outlines are carved and the pile sheared by hand.',
+      slots: [['bs1','Specification drawing','q'],['bs2','Tufting the design on the frame','q'],['w4','Tufting gun working into the backing cloth','q'],['bs3f','The finished rug','q']]
+    },
+    /* Wall pieces: hand-tufted artwork made to hang. No photograph of a hung piece exists yet, so none is shown. */
+    wall: {
+      lb: 'Rugs for the wall', h2: 'Tufted artwork', h2it: 'made to hang.',
+      bd: 'Hand-tufting carries painterly artwork well: colour can change stitch by stitch, outlines can be carved, and loop and cut pile can sit side by side so the surface reads in raking light. A piece made to hang is set out for the wall rather than the floor. Pile height and density are kept even so it hangs flat, the edges are bound, and the back is finished for the fixing agreed with your installer, such as a sewn sleeve for a timber batten or a hook-and-loop strip. Send the artwork at the size it will hang.',
+      slots: [['w8','Painterly rug reviewed flat','w'],['h5','Abstract piece worked by hand'],['w9','Flowing multicoloured design on the frame'],['ct3','Parat — artwork-led tufted design'],['ct10','Vartul — curved abstract bands']]
+    },
     /* Q&A: every answer restates copy already published on the site (bespoke, process, trade pages). */
     faq: [
       ['Can you make a custom hand-tufted rug from our own design?', 'Yes. Send the artwork, drawing, CAD file, reference image or colour scheme. The rug is drawn to the room, approved in a woven strike-off and made to size.'],
+      ['Can a hand-tufted rug be made to hang on a wall?', 'Yes. Send the artwork at the size it will hang. Pile height and density are kept even so the piece hangs flat, the edges are bound, and the back is finished for the fixing agreed with your installer, such as a sewn sleeve for a timber batten or a hook-and-loop strip.'],
       ['When is hand-tufting the right construction?', 'For carved outlines, sculpted relief, mixed pile heights and loop-and-cut surfaces, or where the programme needs a shorter lead time than hand-knotting allows.'],
       ['What sizes can a hand-tufted rug be made in?', 'Every rug is made to the size of the project. Any size limit for the chosen construction is confirmed before sampling.'],
       ['How long does a custom hand-tufted rug take?', 'A woven strike-off is ready in 2–3 weeks once the design is approved. Lead times usually run 6–12 weeks from strike-off approval, up to six months in some cases.'],
@@ -526,6 +545,12 @@ const CAT_COPY = {
     desc: n => `Custom flat weave rugs: ${n} flatweave designs for graphic work, layering and low-profile rooms, woven to order and sized and coloured to the project. Trade only.`,
     when: 'Flatweave — often written flat weave — is woven on the loom with no pile. Specify it for graphic and geometric work, for layering, and for rooms where a pile would sit too high. It is lower and lighter underfoot than a pile rug, and reversible in some constructions.',
     yarn: 'Flatweaves are specified in cotton, jute, allo / hemp and developed blends, chosen for the surface the room needs.',
+    /* Making: real workshop photographs only; captions come from manifest.json (facts + origin label). */
+    making: {
+      lb: 'The strike-off', h2: 'Woven pick', h2it: 'by pick.',
+      bd: 'A flatweave starts as a strike-off. The design is charted square by square and laid beneath the warp, and the weaver passes each weft by hand and beats it down against the chart. The strike-off is checked for colour, scale and hand against your scheme before the full rug is set up on the loom.',
+      slots: [['fw1','Flatweave strike-off on the loom'],['fw2','Strike-off weft detail'],['hero-2','Geometric flatweave on the loom']]
+    },
     /* Q&A: every answer restates copy already published on the site (bespoke, process, trade pages). */
     faq: [
       ['Can you make a custom flat weave rug from our own design?', 'Yes. Send the artwork, drawing, CAD file, reference image or colour scheme. The rug is drawn to the room, approved in a woven strike-off and made to size.'],
@@ -537,6 +562,13 @@ const CAT_COPY = {
     ]
   }
 };
+
+const catGal = (b, up, dark) => b ? `
+<section class="sec gal-sec${dark ? ' dark' : ''}">
+  <div class="sec-hd"><div><span class="lb">${esc(b.lb)}</span><h2 class="d2">${esc(b.h2)}<br><span class="it">${esc(b.h2it)}</span></h2></div>
+  <p class="bd">${esc(b.bd)}</p></div>
+  <div class="gal">${b.slots.map(([id, ph, w]) => `<figure${w ? ` class="${w}"` : ''}>${slotImg(id, ph, up, false, w === 'w' ? 'wide' : w === 'q' ? 'quarter' : 'gal')}<figcaption data-mf="${esc(id)}"></figcaption></figure>`).join('')}</div>
+</section>` : '';
 
 /* ── category pages ─────────────────────────────────────────────────── */
 
@@ -579,7 +611,7 @@ function categoryPage(cat) {
 <section class="cgs" data-subcategory="${esc(cat.coll)}">
   <div class="cg">${ds.map((d,i)=>`<figure class="cgi" data-design="${esc(d.slug)}">${slotImg(d.hero,`${d.name} — ${d.construction} rug`,up,i<3)}<figcaption><b>${d.detail === true ? `<a href="${up}collection/${d.slug}/">${esc(d.name)}</a>` : esc(d.name)}</b><span></span><span class="cgn">${n2(i+1)}</span></figcaption></figure>`).join('')}</div>
   <p class="cg-note">${esc(String(coll.note||'').replace('{n}', ds.length))}</p>
-</section>
+</section>${catGal(CAT_COPY[cat.slug].making, up, false)}${catGal(CAT_COPY[cat.slug].wall, up, true)}
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Specifying ${esc(coll.name.toLowerCase())}</span><h2 class="d2">When to specify<br><span class="it">${esc(coll.name.toLowerCase())}.</span></h2></div>
   <p class="bd">${esc(CAT_COPY[cat.slug].when)}</p></div>
