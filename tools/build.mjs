@@ -525,13 +525,13 @@ const CAT_COPY = {
     /* Wall pieces: hand-tufted artwork made to hang. No photograph of a hung piece exists yet, so none is shown. */
     wall: {
       lb: 'Rugs for the wall', h2: 'Tufted artwork', h2it: 'made to hang.',
-      bd: 'Hand-tufting carries painterly artwork well: colour can change stitch by stitch, outlines can be carved, and loop and cut pile can sit side by side so the surface reads in raking light. A piece made to hang is set out for the wall rather than the floor. Pile height and density are kept even so it hangs flat, the edges are bound, and the back is finished for the fixing agreed with your installer, such as a sewn sleeve for a timber batten or a hook-and-loop strip. Send the artwork at the size it will hang.',
+      bd: 'Hand-tufting carries painterly artwork well: colour can change stitch by stitch, outlines can be carved, and loop and cut pile can sit side by side so the surface reads in raking light. A piece made to hang is set out for the wall rather than the floor. Pile height and density are kept even so it hangs flat, the edges are bound, and the piece is hung on a wooden frame or with a hook-and-loop strip, depending on the wall and the piece. Send the artwork at the size it will hang.',
       slots: [['w8','Painterly rug reviewed flat','w'],['h5','Abstract piece worked by hand'],['w9','Flowing multicoloured design on the frame'],['ct3','Parat — artwork-led tufted design'],['ct10','Vartul — curved abstract bands']]
     },
     /* Q&A: every answer restates copy already published on the site (bespoke, process, trade pages). */
     faq: [
       ['Can you make a custom hand-tufted rug from our own design?', 'Yes. Send the artwork, drawing, CAD file, reference image or colour scheme. The rug is drawn to the room, approved in a woven strike-off and made to size.'],
-      ['Can a hand-tufted rug be made to hang on a wall?', 'Yes. Send the artwork at the size it will hang. Pile height and density are kept even so the piece hangs flat, the edges are bound, and the back is finished for the fixing agreed with your installer, such as a sewn sleeve for a timber batten or a hook-and-loop strip.'],
+      ['Can a hand-tufted rug be made to hang on a wall?', 'Yes. Send the artwork at the size it will hang. Pile height and density are kept even so the piece hangs flat, the edges are bound, and the piece is hung on a wooden frame or with a hook-and-loop strip, depending on the wall and the piece.'],
       ['When is hand-tufting the right construction?', 'For carved outlines, sculpted relief, mixed pile heights and loop-and-cut surfaces, or where the programme needs a shorter lead time than hand-knotting allows.'],
       ['What sizes can a hand-tufted rug be made in?', 'Every rug is made to the size of the project. Any size limit for the chosen construction is confirmed before sampling.'],
       ['How long does a custom hand-tufted rug take?', 'A woven strike-off is ready in 2–3 weeks once the design is approved. Lead times usually run 6–12 weeks from strike-off approval, up to six months in some cases.'],
