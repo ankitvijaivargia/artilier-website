@@ -15,6 +15,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/fo1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/fo2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/ws1.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cn1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cn2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cn3.webp?v=2</image:loc></image:image>
@@ -178,6 +179,9 @@
   </url>
   <url><loc>https://artilier.co/samples/</loc></url>
   <url><loc>https://artilier.co/development/</loc>
+    <image:image><image:loc>https://artilier.co/assets/media/ws3.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/ws2.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/ws1.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-6.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-4.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-3.webp?v=1</image:loc></image:image>
@@ -191,6 +195,7 @@
   <url><loc>https://artilier.co/craft/</loc>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-3.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/ws2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/st3.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ip3.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ip4.webp?v=1</image:loc></image:image>
@@ -203,6 +208,9 @@
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-8.webp?v=1</image:loc></image:image>
   </url>
   <url><loc>https://artilier.co/embroidery/</loc>
+    <image:image><image:loc>https://artilier.co/assets/media/ws3.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/ws2.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/ws1.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/e9.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/e10.webp?v=1</image:loc></image:image>

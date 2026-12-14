@@ -291,7 +291,7 @@ const craft = page({
   body:`
 ${centre('embroidery', '01 — Embroidery', 'Worked on<br>the ', 'frame.',
   `Zardozi, zari, aari, raffia and hand embroidery. Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi or Jaipur before it leaves — for wall panels, framed art, <a href="${up}embroidery/headboards/">headboards</a>, upholstery panels and drapery. <a href="${up}embroidery/">Embroidery at ARTILIER</a>.`,
-  [['e2','Embroidery — panel on the frame'], ['pj-germany-3','Embroidery — metal thread close-up'], ['e6','Embroidery — embroiderers at the frame']])}
+  [['e2','Embroidery — panel on the frame'], ['pj-germany-3','Embroidery — metal thread close-up'], ['ws2','Embroidery — couched cord on a large panel']])}
 ${centre('stone-inlay', '02 — Stone, inlay & mother-of-pearl', 'The master<br>', 'atelier.',
   `Semi-precious stone, marble and shell are cut piece by piece and inlaid in the atelier, with mother-of-pearl and abalone set alongside stone. Inlay furniture is made in the workshops we work with: mother-of-pearl or bone cut by hand and laid piece by piece into a coloured resin ground over the carcass, then sanded and finished. <a href="${up}stone/">Stone</a> · <a href="${up}inlay/">Inlay furniture</a>.`,
   [['st3','Stone — mother-of-pearl laid beside rose quartz','q'], ['ip3','Inlay — mother-of-pearl geometric detail','q'], ['ip4','Inlay — bone fish-scale detail','q'], ['st1','Stone — malachite set into marble','q']], { dark:true })}
@@ -407,6 +407,11 @@ const embroidery = page({
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">The work</span><h2 class="d2">A single wall,<br>or a whole <span class="it">room.</span></h2></div>
   <p class="bd">Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi or Jaipur before it leaves. Embroidery is also made for headboards, upholstery and curtains — see <a href="${up}embroidery/headboards/">embroidered headboards</a> and <a href="${up}embroidery/fabrics/">embroidered fabric by the metre</a>.</p></div>
+</section>
+<section class="sec gal-sec">
+  <div class="sec-hd"><div><span class="lb">In our workshop</span><h2 class="d2">From the cartoon<br>to the <span class="it">cord.</span></h2></div>
+  <p class="bd">A wave panel in jute and wool: drawn full size with the stitch direction marked, then laid row by row in cord on a hand-guided chain-stitch machine.</p></div>
+  <div class="gal">${[['ws3','Full-scale cartoon'],['ws2','Couched cord on a large panel'],['ws1','Loop work on a hand-guided machine'],['wsv1','Wool and jute cord, close view']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, up, false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div>
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Techniques</span><h2 class="d2">The stitch the<br>design <span class="it">asks for.</span></h2></div>

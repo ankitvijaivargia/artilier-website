@@ -1904,5 +1904,55 @@
       1200
     ],
     "evidence": "Workshop technique reference"
+  },
+  "ws1": {
+    "type": "image",
+    "src": "ws1.webp?v=1",
+    "alt": "Loop work in teal, jute and cream wool being worked on a hand-guided chain-stitch machine over a cotton ground",
+    "facts": "Loop and cord work · hand-guided chain-stitch machine",
+    "evidence": "Made in our own workshop",
+    "w": 1391,
+    "h": 1495,
+    "variants": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "ws2": {
+    "type": "image",
+    "src": "ws2.webp?v=1",
+    "alt": "Jute and wool cord couched in curving stripes across a large cotton panel, the next rows still marked on the ground",
+    "facts": "Couched jute and wool cord · large panel in progress",
+    "evidence": "Made in our own workshop",
+    "w": 1400,
+    "h": 1251,
+    "variants": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "ws3": {
+    "type": "image",
+    "src": "ws3.webp?v=1",
+    "alt": "Full-scale paper cartoon of a striped wave design with stitch directions marked in blue, balls of jute and wool laid on top",
+    "facts": "Full-scale cartoon · stitch direction marked",
+    "evidence": "Made in our own workshop",
+    "w": 1400,
+    "h": 1867,
+    "variants": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "wsv1": {
+    "type": "video",
+    "src": "wsv1.mp4?v=1",
+    "poster": "/assets/media/wsv1-poster.webp?v=1",
+    "alt": "Slow pass across wool and jute cord laid in waves of olive, taupe and cream",
+    "facts": "Wool and jute cord · finished detail",
+    "evidence": "Made in our own workshop"
   }
 }
