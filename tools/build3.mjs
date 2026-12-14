@@ -220,7 +220,7 @@ ${sec('Before you write', 'Questions we are', 'often asked.', qa([
 const about = shell({
   path:'about/', up:'../', pageType:'AboutPage',
   title:'About ARTILIER: the Studio of Art Avenue Pvt. Ltd.',
-  desc:'A small studio in New Delhi for hand-made surfaces in interiors, working with specialist workshops across India. A studio of Art Avenue Pvt. Ltd. Trade only.',
+  desc:'A master craft studio in New Delhi with its own workshop in Jaipur and established workshops across India. A studio of Art Avenue Pvt. Ltd. Trade only.',
   lb:'About the studio', h1:'An artisan studio<br>built around ', h1it:'design and craft.',
   lead:`<p class="bd">ARTILIER is a small studio in New Delhi for hand-made surfaces in interiors. We work with designers, architects and hospitality studios who want something on a wall, a bed, a floor or a piece of furniture that a catalogue can’t give them.</p>
     <div class="wp-meta"><span><b>Studio: ARTILIER</b></span><span>Company: Art Avenue Pvt. Ltd.</span><span>Trade only</span></div>`,
@@ -334,7 +334,7 @@ ${ctaBlock(UP, 'contact/', 'Discuss a project', [['projects/','All projects'],['
    process or setting checked on 11 Oct 2026; see ARTILIER_stage10D report.
    PRIVACY_PUBLISHED must be the real publication date: if this is merged after
    12 October 2026, change the line below to the merge date before merging. ── */
-const PRIVACY_PUBLISHED = '10 December 2026';
+const PRIVACY_PUBLISHED = '14 December 2026';
 const privacy = shell({
   path:'privacy/', up:'../', robots:'noindex,follow',
   title:'Privacy Notice | ARTILIER',
@@ -1196,6 +1196,7 @@ ${sec('At a glance', 'Six ways', 'to dress a wall.', `<div class="cols2">
 ${sec('In the making', 'Panels', 'on the bench.', `<div class="gal">${[['e8','Embroidered wall panel'],['e10','Embroidered wall panel'],['l1','Hide wall panel'],['l2','Hide wall panel']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, '../', false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div>`, { dark:true })}
 ${sec('Also made to commission', 'Surfaces', 'and cladding.', `<div class="prose">
     <p>The studio also makes mother-of-pearl cladding, metal cladding, straw and bamboo marquetry, stone mosaic, carved stone and wood, selenite, parchment and papier-mâché surfaces. These are developed to the drawing in the same way. Production typically takes 6–8 weeks and can run longer, depending on the project; sampling and sizes are confirmed once the specification has been reviewed.</p>
+    <p>Hand-tufted artwork can also be made to hang on the wall, with the pile kept even so it hangs flat. See <a href="../collection/hand-tufted/#wall">tufted rugs for the wall</a>.</p>
   </div>`)}
 ${sec('Hotels, villas, restaurants', 'One wall,', 'or every room.', list([
   '<b>Hotel guest rooms and suites</b>: a panel behind the bed repeated by room type, resolved once in sample and made to that approval. See <a href="../headboards/">headboards</a> and <a href="../hospitality/">hospitality</a>',
@@ -1553,20 +1554,23 @@ ${ctaBlock('../', 'contact/', 'Discuss a project', [['development/','How we work
 const contactPage = contact.replace(/<a class="mcta" id="mcta"[^>]*>[\s\S]*?<\/a>\n?/, '');
 /* ── /workshops/ (10 Dec 2026): how the workshop network works. No names,
    towns or artisan directory: identities are disclosed under confidentiality
-   when a project needs them (owner rule). Human voice (approved 10 Dec). */
+   when a project needs them (owner rule). Human voice (approved 10 Dec).
+   14 Dec 2026 (Ankit): Jaipur may be named as the company's own workshop and
+   Delhi NCR as operations; no other production town is named. */
 const workshops = shell({
   path:'workshops/', up:'../', crumbName:'The workshops',
-  title:'The Craft Workshops Behind ARTILIER | ARTILIER',
-  desc:'ARTILIER works with embroiderers, weavers, leather workers and inlay craftsmen in workshops across India. Video visits can be arranged for active projects.',
+  title:'Our Jaipur Workshop and Craft Workshops in India | ARTILIER',
+  desc:'Our own workshop in Jaipur, and the embroiderers, weavers, leather workers and inlay craftsmen we work with across India. Video visits for active projects.',
   lb:'The workshops', h1:'The people who ', h1it:'make the work.',
-  lead:`<p class="bd">We don’t own one factory that does everything. Embroidery, weaving, hide and inlay are separate crafts with their own masters, and we work with the workshops whose people do that work every day.</p>
-    <div class="wp-meta"><span><b>Chosen for each craft</b></span><span>Video visits on request</span><span>Trade only</span></div>`,
+  lead:`<p class="bd">We don’t own one factory that does everything. Our own workshop is in Jaipur, and operations and coordination run from Delhi NCR. Embroidery, weaving, hide and inlay are separate crafts with their own masters, so we also work with established workshops across India whose people do that work every day.</p>
+    <div class="wp-meta"><span><b>Own workshop in Jaipur</b></span><span>Chosen for each craft</span><span>Video visits on request</span></div>`,
   nodes:[ service('workshops/', 'Video visits to the workshop for active projects', 'Production visibility for trade clients', 'A live video visit to the workshop making an active project, arranged with the studio.', 'Interior designers, architects and hospitality design studios') ],
   body:`
 ${sec('How it works', 'Different crafts,', 'different hands.', `<div class="cols2">
     <div class="prose"><p>An embroiderer who works in metallic thread every day works differently from one who works in raffia. A weaver’s loom decides what a flatweave can do. Part of our job is knowing who is right for a piece, and talking it through with them before we promise you anything.</p></div>
     <div class="prose"><p>Every workshop on a project works to the sample you approved. Art Avenue Pvt. Ltd. contracts and invoices the work, whichever workshops make it, so you deal with one company.</p></div>
   </div>`)}
+${sec('Our own workshop', 'Made in', 'our workshop.', `<div class="gal">${[['ws3','Full-scale cartoon with the stitch direction marked'],['ws2','Jute and wool cord laid on a large panel'],['ws1','Loop work on a hand-guided chain-stitch machine'],['fw1','Flatweave strike-off on the loom']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, '../', false, 'quarter')}<figcaption>${esc(ph)}. Made in our own workshop.</figcaption></figure>`).join('')}</div>`, { intro:'Sampling, finishing and checks before dispatch happen in Delhi or at our own workshop in Jaipur, depending on the piece. See <a href="../embroidery/#own-workshop">embroidery from our workshop</a> and <a href="../collection/flatweave/#making">a flatweave strike-off on the loom</a>.' })}
 ${sec('See the work', 'A video visit', 'to the workshop.', `<div class="cols2">
     <div class="prose"><p>For active projects we can arrange a live video call from the workshop: the frame or the loom, the materials against your sample, and the people making your pieces. Ask when you approve the sample, or at any point while the work is being made.</p></div>
     <div class="prose"><p><a href="../contact/" class="cta" data-quote="">Ask about a visit <span>→</span></a></p></div>
@@ -1593,7 +1597,8 @@ ${sec('Techniques', 'What we make', 'for art programmes.', list([
   '<b>Print on textile</b>: multi-layer screen print on linen, with hand-applied leaf or metallic detail where the design calls for it.',
   '<b>Raffia and natural fibre</b>: woven, coiled and stitched raffia and palm leaf, flat on the wall or as sculptural pieces.',
   '<b>Embroidered and felt works</b>: hand embroidery, appliqué, couching, beading and cut-felt relief on textile or timber backing. See <a href="../embroidery/">embroidery</a>.',
-  '<b>Objects</b>: vessels and decorative pieces in coiled fibre and other hand techniques, made to the design.'
+  '<b>Objects</b>: vessels and decorative pieces in coiled fibre and other hand techniques, made to the design.',
+  '<b>Tufted wall pieces</b>: hand-tufted artwork made to hang, with colour changing stitch by stitch and carved outlines. See <a href="../collection/hand-tufted/#wall">rugs for the wall</a>.'
 ]))}
 ${sec('How it runs', 'One sample,', 'then the edition.', `<div class="cols2">
     <div class="prose"><p>Send the compositions, renders or references, with sizes and quantities. We come back with the technique we would try, what we would sample, and a rough idea of cost for one piece and for the run. Paper and print are new for us, so every programme here starts with a trial.</p><p>Large works are made in panels sized to the material and the composition, with joins placed where the design allows.</p></div>
@@ -1700,9 +1705,10 @@ syncShell('wall-works/index.html', '../');
 console.log('synced shell: collaborations, rugs page, designs page, leather, stone, inlay');
 
 /* ── sitemap: canonical, indexable, 200-status URLs only ───────────── */
-/* No <lastmod>: every page is rewritten on each build (shared footer), so a
-   build date would claim changes that did not happen. <priority> is ignored
-   by Google and was dropped too. */
+/* No <lastmod> here: every page is rewritten on each build (shared footer), so a
+   build date would claim changes that did not happen. tools/lastmod.mjs adds
+   <lastmod> afterwards from a hash of each page's own content. <priority> is
+   ignored by Google and was dropped too. */
 
 const urls = [
   ['', '1.0'], ['collection/', '0.9'], ['collection/designs/', '0.9'], ...CATS.map(c => [`collection/${c.slug}/`, '0.8']),
@@ -1752,7 +1758,8 @@ for (const f of ['index.html', 'collection/design.html']) {
   s = s.replace(/<footer>[\s\S]*?<\/footer>/, foot.slice(foot.indexOf('<footer>'), foot.indexOf('</footer>') + 9));
   const url = `${HOST}/`;
   const g = { '@context':'https://schema.org','@graph':[ORG, WEBSITE,
-    { '@type':'WebPage','@id':`${url}#webpage`,'url':url,'name':'Bespoke Rugs, Embroidery, Leather & Inlay | ARTILIER',
+    { '@type':'WebPage','@id':`${url}#webpage`,'url':url,'name':'Embroidered Wall Panels & Hand-Made Surfaces | ARTILIER',
+      'description':'A master craft studio in New Delhi with its own workshop in Jaipur. Bring a drawing, a concept or an object: embroidery, rugs, stone inlay, leather. Trade only.',
       'isPartOf':{'@id':`${HOST}/#website`},'about':{'@id':`${HOST}/#organization`},'inLanguage':'en',
       'primaryImageOfPage':{ '@type':'ImageObject','url':`${HOST}/assets/media/e7-poster.webp` } } ] };
   s = s.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(g)}</script>`);

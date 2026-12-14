@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://artilier.co/</loc>
+  <url><loc>https://artilier.co/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/hero-leather.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-6.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-2.webp?v=1</image:loc></image:image>
@@ -38,7 +38,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/bs1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/bs3.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/</loc>
+  <url><loc>https://artilier.co/collection/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/cn1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cn2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cn3.webp?v=2</image:loc></image:image>
@@ -56,7 +56,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/co1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/bs3.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/designs/</loc>
+  <url><loc>https://artilier.co/collection/designs/</loc><lastmod>2026-11-28</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ck1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck3.webp?v=2</image:loc></image:image>
@@ -104,7 +104,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/co8.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/bs3.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/hand-knotted/</loc>
+  <url><loc>https://artilier.co/collection/hand-knotted/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ck1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck3.webp?v=2</image:loc></image:image>
@@ -125,7 +125,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/w1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cn3.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/hand-tufted/</loc>
+  <url><loc>https://artilier.co/collection/hand-tufted/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct3.webp?v=3</image:loc></image:image>
@@ -143,7 +143,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/w8.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/h5.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/flatweave/</loc>
+  <url><loc>https://artilier.co/collection/flatweave/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/cf1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cf2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cf3.webp?v=2</image:loc></image:image>
@@ -158,38 +158,38 @@
     <image:image><image:loc>https://artilier.co/assets/media/fw2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/hero-2.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/bespoke/</loc></url>
-  <url><loc>https://artilier.co/hospitality/</loc>
+  <url><loc>https://artilier.co/bespoke/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/hospitality/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/trade/</loc></url>
-  <url><loc>https://artilier.co/collaborations/</loc></url>
-  <url><loc>https://artilier.co/contact/</loc></url>
-  <url><loc>https://artilier.co/about/</loc></url>
-  <url><loc>https://artilier.co/trade/uae/</loc></url>
-  <url><loc>https://artilier.co/trade/saudi-arabia/</loc>
+  <url><loc>https://artilier.co/trade/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/collaborations/</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://artilier.co/contact/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/about/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/trade/uae/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/trade/saudi-arabia/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/w13.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/w8.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/trade/uk/</loc></url>
-  <url><loc>https://artilier.co/trade/us/</loc></url>
-  <url><loc>https://artilier.co/trade/europe/</loc></url>
-  <url><loc>https://artilier.co/fr/</loc></url>
-  <url><loc>https://artilier.co/wall-panels/</loc>
+  <url><loc>https://artilier.co/trade/uk/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/trade/us/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/trade/europe/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/fr/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://artilier.co/wall-panels/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e10.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l1.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l2.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/headboards/</loc>
+  <url><loc>https://artilier.co/headboards/</loc><lastmod>2026-12-11</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/l6.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l3.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/headboards/uae-gulf/</loc>
+  <url><loc>https://artilier.co/headboards/uae-gulf/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/l6.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l3.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/samples/</loc></url>
-  <url><loc>https://artilier.co/development/</loc>
+  <url><loc>https://artilier.co/samples/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://artilier.co/development/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ws3.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ws2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ws1.webp?v=1</image:loc></image:image>
@@ -198,12 +198,17 @@
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-3.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-8.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/quality/</loc></url>
-  <url><loc>https://artilier.co/workshops/</loc></url>
-  <url><loc>https://artilier.co/art-programmes/</loc></url>
-  <url><loc>https://artilier.co/materials/</loc></url>
-  <url><loc>https://artilier.co/process/</loc></url>
-  <url><loc>https://artilier.co/craft/</loc>
+  <url><loc>https://artilier.co/quality/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/workshops/</loc><lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://artilier.co/assets/media/ws3.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/ws2.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/ws1.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/fw1.webp?v=1</image:loc></image:image>
+  </url>
+  <url><loc>https://artilier.co/art-programmes/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/materials/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://artilier.co/process/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://artilier.co/craft/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-3.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ws2.webp?v=1</image:loc></image:image>
@@ -218,7 +223,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/bs1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-8.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/embroidery/</loc>
+  <url><loc>https://artilier.co/embroidery/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ws3.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ws2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ws1.webp?v=1</image:loc></image:image>
@@ -226,7 +231,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/e9.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/e10.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/leather/</loc>
+  <url><loc>https://artilier.co/leather/</loc><lastmod>2026-12-03</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/l1.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l3.webp?v=1</image:loc></image:image>
@@ -237,7 +242,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/l7.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l8.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/stone/</loc>
+  <url><loc>https://artilier.co/stone/</loc><lastmod>2026-12-02</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/st1.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/st2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/st5.webp?v=1</image:loc></image:image>
@@ -250,7 +255,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/st10.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/st11.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/inlay/</loc>
+  <url><loc>https://artilier.co/inlay/</loc><lastmod>2026-12-02</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ihero.webp?v=6</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ip1.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ip2.webp?v=1</image:loc></image:image>
@@ -265,7 +270,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/if3.webp?v=3</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/if4.webp?v=3</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/wall-works/</loc>
+  <url><loc>https://artilier.co/wall-works/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ww11.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ww20.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ww1.webp?v=1</image:loc></image:image>
@@ -285,34 +290,34 @@
     <image:image><image:loc>https://artilier.co/assets/media/ww15.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ww8.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/embroidery/headboards/</loc>
+  <url><loc>https://artilier.co/embroidery/headboards/</loc><lastmod>2026-12-11</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/embroidery/fabrics/</loc></url>
-  <url><loc>https://artilier.co/embroidery/uae/</loc>
+  <url><loc>https://artilier.co/embroidery/fabrics/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://artilier.co/embroidery/uae/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/embroidery/saudi-arabia/</loc>
+  <url><loc>https://artilier.co/embroidery/saudi-arabia/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/embroidery/uk/</loc>
+  <url><loc>https://artilier.co/embroidery/uk/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/embroidery/us/</loc>
+  <url><loc>https://artilier.co/embroidery/us/</loc><lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/fr/broderie/</loc>
+  <url><loc>https://artilier.co/fr/broderie/</loc><lastmod>2026-12-11</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/guides/</loc></url>
-  <url><loc>https://artilier.co/guides/strike-offs-and-sampling/</loc></url>
-  <url><loc>https://artilier.co/guides/briefing-an-embroidery-commission/</loc></url>
-  <url><loc>https://artilier.co/guides/briefing-a-bespoke-rug/</loc></url>
-  <url><loc>https://artilier.co/guides/briefing-a-leather-commission/</loc></url>
-  <url><loc>https://artilier.co/guides/briefing-a-stone-commission/</loc></url>
-  <url><loc>https://artilier.co/guides/briefing-an-inlay-commission/</loc></url>
-  <url><loc>https://artilier.co/guides/briefing-a-wall-works-commission/</loc></url>
-  <url><loc>https://artilier.co/projects/hotel-suite-germany/</loc>
+  <url><loc>https://artilier.co/guides/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://artilier.co/guides/strike-offs-and-sampling/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://artilier.co/guides/briefing-an-embroidery-commission/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://artilier.co/guides/briefing-a-bespoke-rug/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/guides/briefing-a-leather-commission/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://artilier.co/guides/briefing-a-stone-commission/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://artilier.co/guides/briefing-an-inlay-commission/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://artilier.co/guides/briefing-a-wall-works-commission/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://artilier.co/projects/hotel-suite-germany/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-1.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-5.webp?v=1</image:loc></image:image>
@@ -323,123 +328,123 @@
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-9.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-8.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/chhaya/</loc>
+  <url><loc>https://artilier.co/collection/chhaya/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct3.webp?v=3</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct4.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/shakti/</loc>
+  <url><loc>https://artilier.co/collection/shakti/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ck2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck3.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck4.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck5.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/girah/</loc>
+  <url><loc>https://artilier.co/collection/girah/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct3.webp?v=3</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct4.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct5.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/dua/</loc>
+  <url><loc>https://artilier.co/collection/dua/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ck3.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck4.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck5.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck7.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/parat/</loc>
+  <url><loc>https://artilier.co/collection/parat/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct3.webp?v=3</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct4.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct5.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct6.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/anhad/</loc>
+  <url><loc>https://artilier.co/collection/anhad/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ck4.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck5.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck7.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck8.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/silai/</loc>
+  <url><loc>https://artilier.co/collection/silai/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct4.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct5.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct6.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct7.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/nazm/</loc>
+  <url><loc>https://artilier.co/collection/nazm/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ck5.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck7.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck8.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck9.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/uchaan/</loc>
+  <url><loc>https://artilier.co/collection/uchaan/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct5.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct6.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct7.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct8.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/talab/</loc>
+  <url><loc>https://artilier.co/collection/talab/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct6.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct7.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct8.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct9.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/rooh/</loc>
+  <url><loc>https://artilier.co/collection/rooh/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ck7.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck8.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck9.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck2.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/bhanwar/</loc>
+  <url><loc>https://artilier.co/collection/bhanwar/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct7.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct8.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct9.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct10.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/zameen/</loc>
+  <url><loc>https://artilier.co/collection/zameen/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ck8.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck9.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck3.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/ojas/</loc>
+  <url><loc>https://artilier.co/collection/ojas/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct8.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct9.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct10.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct11.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/mehr/</loc>
+  <url><loc>https://artilier.co/collection/mehr/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ck9.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck2.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck3.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ck4.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/ghata/</loc>
+  <url><loc>https://artilier.co/collection/ghata/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct9.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct10.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct11.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct12.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/seedha/</loc>
+  <url><loc>https://artilier.co/collection/seedha/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/cf9.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cf10.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/vartul/</loc>
+  <url><loc>https://artilier.co/collection/vartul/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct10.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct11.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct12.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct1.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/rekha/</loc>
+  <url><loc>https://artilier.co/collection/rekha/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/cf10.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/cf9.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/kalp/</loc>
+  <url><loc>https://artilier.co/collection/kalp/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct11.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct12.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct2.webp?v=2</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/collection/reth/</loc>
+  <url><loc>https://artilier.co/collection/reth/</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ct12.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ct2.webp?v=2</image:loc></image:image>

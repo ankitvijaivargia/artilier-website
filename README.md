@@ -96,7 +96,9 @@ node tools/build2.mjs        # bespoke, trade, materials, process, craft; collec
 node tools/build3.mjs        # contact, about, projects, hospitality, market pages, /fr/, guides, 404,
                              # shared shell for collaborations + collection hub, homepage footer, sitemap
 node tools/faq_schema.mjs    # FAQPage JSON-LD from each page's visible dl.qa questions
+node tools/media_schema.mjs  # ImageObject/VideoObject JSON-LD for media made in our own workshop
 node tools/llms_full.mjs     # /llms-full.txt: readable text of the core pages for AI assistants
+node tools/lastmod.mjs       # sitemap <lastmod> from a content hash (tools/lastmod.json); run last
 python3 tools/check.py       # links, metadata, schema, sitemap, discretion checks — must print OK
 ```
 
