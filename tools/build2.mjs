@@ -77,7 +77,7 @@ const bespoke = page({
   <div class="proc">
     <div class="pstep"><span class="pn">01</span><span class="pt">Your artwork</span><span class="pd">Painting, drawing, CAD, scheme or reference. Whatever exists — including a rough idea and a floor plan.</span></div>
     <div class="pstep"><span class="pn">02</span><span class="pt">Our development</span><span class="pd">Construction, yarn, knot count, pile, colour separation and scale. Strike-offs and colour trials until it reads right.</span></div>
-    <div class="pstep"><span class="pn">03</span><span class="pt">Your rug</span><span class="pd">Woven to your dimensions, checked against the approved sample, finished and packed in Delhi.</span></div>
+    <div class="pstep"><span class="pn">03</span><span class="pt">Your rug</span><span class="pd">Woven to your dimensions, checked against the approved sample, finished and packed in Delhi or Jaipur.</span></div>
   </div>
 </section>
 <section class="sec">
@@ -111,7 +111,7 @@ const bespoke = page({
     <div>Lead time <span>Usually 6–12 weeks from strike-off approval</span></div>
     <div>Minimum order <span>None — single pieces welcome</span></div>
     <div>Progress photography <span>At agreed points</span></div>
-    <div>Pricing <span>USD or EUR · usually ex-works</span></div>
+    <div>Pricing <span>USD or EUR · usually ex-studio or FOB</span></div>
   </div>
   <p class="proc-note" style="color:rgba(247,243,235,.62)">Lead times usually run 6–12 weeks from strike-off approval and can extend to six months in some cases; we confirm the timeline for each project, and costing becomes more precise as the artwork, construction, materials and sampling are resolved. Hand-made production varies with construction, yarn availability and loom capacity — hand-knotting takes longest, hand-tufting is shorter — and we tell you about changes as they arise, not after the fact. Before you write, our <a href="${up}guides/briefing-a-bespoke-rug/" style="color:inherit">guide to briefing a bespoke rug</a> sets out what to send.</p>
 </section>
@@ -130,7 +130,7 @@ ${qaBlock([
   ['Which constructions can a bespoke rug be made in?', 'Hand-knotted for fine detail and painterly artwork, hand-tufted for carving and mixed pile heights at a shorter lead time, and flatweave for low, graphic rugs. See <a href="'+up+'collection/hand-knotted/">custom hand-knotted</a>, <a href="'+up+'collection/hand-tufted/">custom hand-tufted</a> and <a href="'+up+'collection/flatweave/">custom flat weave rugs</a>.'],
   ['How long does a bespoke rug take?', 'A woven strike-off is ready 2–3 weeks after the design is approved. Production usually runs 6–12 weeks from strike-off approval, up to six months in some cases.'],
   ['Is there a minimum order?', 'No. A single rug is welcome, and so is a multi-room schedule.'],
-  ['Do you ship internationally?', 'Yes. Rugs usually travel rolled. Quotes are in USD or EUR, usually ex-works New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air. Practice notes for the <a href="'+up+'trade/uae/">UAE</a>, <a href="'+up+'trade/saudi-arabia/">Saudi Arabia</a>, the <a href="'+up+'trade/uk/">UK</a> and the <a href="'+up+'trade/us/">United States</a>, and for <a href="'+up+'trade/europe/">Europe</a>.'],
+  ['Do you ship internationally?', 'Yes. Rugs usually travel rolled. Quotes are in USD or EUR, usually ex-studio (EXW) New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air. Practice notes for the <a href="'+up+'trade/uae/">UAE</a>, <a href="'+up+'trade/saudi-arabia/">Saudi Arabia</a>, the <a href="'+up+'trade/uk/">UK</a> and the <a href="'+up+'trade/us/">United States</a>, and for <a href="'+up+'trade/europe/">Europe</a>.'],
   ['Do you work with private clients?', 'No. ARTILIER works trade only — with interior designers, architects, design practices and galleries.']
 ], 'Questions', 'Bespoke rugs,<br>', 'answered.')}
 ${relatedBlock([['process/','The full process'],['materials/','Material selection'],['hospitality/','Hospitality & contract'],['collection/designs/','The collection'],['trade/','Working with us']])}`
@@ -156,7 +156,7 @@ const trade = page({
     <div>Construction &amp; specification <span>Technical</span></div>
     <div>Colour matching &amp; sampling <span>Approved in hand</span></div>
     <div>Production <span>Made to order</span></div>
-    <div>Quality control &amp; finishing <span>Reviewed in Delhi</span></div>
+    <div>Quality control &amp; finishing <span>Reviewed in Delhi or Jaipur</span></div>
     <div>Export coordination <span>Documentation</span></div>
   </div>
 </section>
@@ -173,7 +173,7 @@ const trade = page({
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Costing</span><h2 class="d2">What we can say,<br>and <span class="it">when.</span></h2></div>
-  <p class="bd">There is no minimum order — we make single pieces as readily as a full hotel schedule. Timing depends on the craft and the piece: many pieces take six to eight weeks once the sample is approved, and larger or more complex work takes longer. Costing follows once construction, materials, dimensions and sampling requirements are understood, and becomes more precise as the artwork is resolved. Prices are quoted in USD or EUR, usually ex-works New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and each piece is packed for the way it travels. Hand-made production can vary with materials and workshop capacity, and we communicate changes as they arise. See <a href="${up}process/">the process</a> for where each of those decisions is taken.</p></div>
+  <p class="bd">There is no minimum order — we make single pieces as readily as a full hotel schedule. Timing depends on the craft and the piece: many pieces take six to eight weeks once the sample is approved, and larger or more complex work takes longer. Costing follows once construction, materials, dimensions and sampling requirements are understood, and becomes more precise as the artwork is resolved. Prices are quoted in USD or EUR, usually ex-studio (EXW) New Delhi or Jaipur, or FOB / CIF for sea freight and FCA / CIP for air. Payment terms are set out in the quote, and each piece is packed for the way it travels. Hand-made production can vary with materials and workshop capacity, and we communicate changes as they arise. See <a href="${up}process/">the process</a> for where each of those decisions is taken.</p></div>
 </section>
 <section class="sec dark">
   <div class="sec-hd"><div><span class="lb">Who we work with</span><h2 class="d2">Practices, not<br><span class="it">shoppers.</span></h2></div>
@@ -284,13 +284,13 @@ const centre = (n, lb, h2, h2it, intro, slots, { dark = false, inner = '', todo 
 const craft = page({
   slug:'craft', lb:'The craft',
   title:'The craft — six disciplines, made by hand in India | ARTILIER',
-  desc:'Embroidery, stone inlay, leather, rugs, inlay furniture and wall works: developed and checked in New Delhi, made by hand in established workshops across India.',
+  desc:'Embroidery, stone inlay, leather, rugs, inlay furniture and wall works, made by hand in our own workshop in Jaipur and established workshops across India.',
   h1:'Made by hand,<br>and it ', h1it:'shows.',
   lead:`<p class="bd">ARTILIER is a master craft studio in New Delhi bringing together interior design thinking, material understanding and hands-on manufacturing experience. Our expertise is embroidery, stone inlay, leather and rugs, with inlay furniture, wall works and a wider range of crafts around them, made with workshops across India.</p>
     <div class="wp-meta"><span><b>New Delhi</b></span><span>Made across India</span><span>Made to order</span></div>`,
   body:`
 ${centre('embroidery', '01 — Embroidery', 'Worked on<br>the ', 'frame.',
-  `Zardozi, zari, aari, raffia and hand embroidery. Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi before it leaves — for wall panels, framed art, <a href="${up}embroidery/headboards/">headboards</a>, upholstery panels and drapery. <a href="${up}embroidery/">Embroidery at ARTILIER</a>.`,
+  `Zardozi, zari, aari, raffia and hand embroidery. Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi or Jaipur before it leaves — for wall panels, framed art, <a href="${up}embroidery/headboards/">headboards</a>, upholstery panels and drapery. <a href="${up}embroidery/">Embroidery at ARTILIER</a>.`,
   [['e2','Embroidery — panel on the frame'], ['pj-germany-3','Embroidery — metal thread close-up'], ['e6','Embroidery — embroiderers at the frame']])}
 ${centre('stone-inlay', '02 — Stone, inlay & mother-of-pearl', 'The master<br>', 'atelier.',
   `Semi-precious stone, marble and shell are cut piece by piece and inlaid in the atelier, with mother-of-pearl and abalone set alongside stone. Inlay furniture is made in the workshops we work with: mother-of-pearl or bone cut by hand and laid piece by piece into a coloured resin ground over the carcass, then sanded and finished. <a href="${up}stone/">Stone</a> · <a href="${up}inlay/">Inlay furniture</a>.`,
@@ -305,14 +305,14 @@ ${centre('rugs', '03 — Rug weaving', 'Looms across<br>', 'India.',
     <div class="pstep"><span class="pn">03</span><span class="pt">Flatweave</span><span class="pd">Low profile, woven flat. Suited to specific applications and design requirements — lighter, reversible in some constructions, and a different surface underfoot. <a href="${up}collection/flatweave/">See the designs</a>.</span></div>
   </div>
   <p class="bd" style="margin-top:22px">Which construction a design wants is a technical decision, not a style one. We make the recommendation from the artwork, the detail it carries, the traffic it will take and the budget — and prove it in sampling before production.</p>` })}
-${centre('new-delhi', '04 — New Delhi · Studio, sampling & quality', 'Developed and<br>checked in ', 'Delhi.',
-  `Studio, artwork development, sampling, finishing and quality control sit in New Delhi. Leather and wall works are developed here too: pattern, cutting and colour-matching for leather, and form, material and finish for wall works in ceramic, metal, plaster, wood and natural fibre, are worked out against the drawing in our New Delhi studio. Each piece is checked against the specification and the approved sample, then finished and packed in Delhi. <a href="${up}leather/">Leather</a> · <a href="${up}wall-works/">Wall works</a> · <a href="${up}process/">The process</a>.`,
+${centre('new-delhi', '04 — Delhi or Jaipur · Studio, sampling & quality', 'Developed and<br>checked in ', 'Delhi or Jaipur.',
+  `Studio, artwork development and coordination sit in New Delhi; sampling, finishing and quality control happen there or at our own workshop in Jaipur, depending on the piece. Leather and wall works are developed here too: pattern, cutting and colour-matching for leather, and form, material and finish for wall works in ceramic, metal, plaster, wood and natural fibre, are worked out against the drawing in our New Delhi studio. Each piece is checked against the specification and the approved sample, then finished and packed in Delhi or Jaipur. <a href="${up}leather/">Leather</a> · <a href="${up}wall-works/">Wall works</a> · <a href="${up}process/">The process</a>.`,
   [['bs1','Studio — specification drawing'], ['b1','Studio — finished pieces laid out for inspection'], ['wd1','Studio — rugs laid out in New Delhi']],
   { dark:true, todo:'Add studio packing / dispatch photography (none in assets/media yet).', inner:`
   <div class="facts" style="margin-top:clamp(28px,4vw,48px)">
     <div><b>Studio</b><span>New Delhi, India</span></div>
     <div><b>Making</b><span>Established workshops across India</span></div>
-    <div><b>Finishing &amp; QC</b><span>Reviewed in Delhi against the approved sample</span></div>
+    <div><b>Finishing &amp; QC</b><span>Reviewed in Delhi or Jaipur against the approved sample</span></div>
     <div><b>People</b><span>Ankit Vijaivargia · Payal Samal</span></div>
   </div>` })}
 <section class="sec" id="wider-range">
@@ -406,7 +406,7 @@ const embroidery = page({
   body:`
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">The work</span><h2 class="d2">A single wall,<br>or a whole <span class="it">room.</span></h2></div>
-  <p class="bd">Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi before it leaves. Embroidery is also made for headboards, upholstery and curtains — see <a href="${up}embroidery/headboards/">embroidered headboards</a> and <a href="${up}embroidery/fabrics/">embroidered fabric by the metre</a>.</p></div>
+  <p class="bd">Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi or Jaipur before it leaves. Embroidery is also made for headboards, upholstery and curtains — see <a href="${up}embroidery/headboards/">embroidered headboards</a> and <a href="${up}embroidery/fabrics/">embroidered fabric by the metre</a>.</p></div>
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Techniques</span><h2 class="d2">The stitch the<br>design <span class="it">asks for.</span></h2></div>
@@ -462,7 +462,7 @@ ${gallery(EMB_SLOTS, 'On the frame', 'Stitch by ', 'stitch.', 'Work in progress 
     <div class="pstep"><span class="pn">01</span><span class="pt">Brief</span><span class="pd">Drawing, elevation or reference; wall dimensions; ground preference; viewing distance; fabric-only or board-mounted; delivery country; who will install.</span></div>
     <div class="pstep"><span class="pn">02</span><span class="pt">Development</span><span class="pd">Technique, stitch density, thread and colour are worked out against the artwork in our New Delhi studio.</span></div>
     <div class="pstep"><span class="pn">03</span><span class="pt">Strike-off</span><span class="pd">${TXT.strike}</span></div>
-    <div class="pstep"><span class="pn">04</span><span class="pt">Production</span><span class="pd">${TXT.leadPanel} Each piece is checked in Delhi before it leaves.</span></div>
+    <div class="pstep"><span class="pn">04</span><span class="pt">Production</span><span class="pd">${TXT.leadPanel} Each piece is checked in Delhi or Jaipur before it leaves.</span></div>
     <div class="pstep"><span class="pn">05</span><span class="pt">Dispatch</span><span class="pd">Packed to suit the construction and dispatched as agreed in the quote. ${TXT.supply}</span></div>
   </div>
 </section>

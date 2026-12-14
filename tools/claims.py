@@ -44,9 +44,9 @@ R08_SCOPE = re.compile(r"headboard|tête de lit|têtes de lit", I)
 R09 = re.compile(r"minimum (order|of)\s*\d+|\d+\s*(pieces|units|metres|meters)\s*minimum|\bMOQ\b", I)
 R10 = re.compile(r"\b(bhadohi|mirzapur|sitapura|sanganer|panipat|gurugram|gurgaon)\b", I)
 # Owner decision 14 Dec 2026: Jaipur may be named only as the company's own
-# workshop, its place of registration and an ex-works point. Other towns stay blocked.
+# workshop, its place of registration, an ex-studio point and 'Delhi or Jaipur'. Other towns stay blocked.
 R10_JPR = re.compile(r"\bjaipur\b", I)
-R10_JPR_OK = re.compile(r"own workshop|Jaipur workshop|registered in Jaipur|ex-works New Delhi or Jaipur|ex-works \(EXW\) New Delhi or Jaipur", I)
+R10_JPR_OK = re.compile(r"own workshop|Jaipur workshop|registered in Jaipur|ex-studio \(EXW\) New Delhi or Jaipur|Delhi or Jaipur", I)
 # Owner decisions 10 Dec 2026 (B2B conversion engine, Stage 4):
 R11 = re.compile(r"\bDDP\b|delivered duty paid|rendu droits acquitt", I)            # never promise DDP
 R12 = re.compile(r"within (1|one) working day|within 24 hours|1-working-day|reply (with)?in a day", I)   # reply SLA not approved yet
