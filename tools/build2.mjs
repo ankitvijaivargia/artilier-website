@@ -307,7 +307,7 @@ ${centre('rugs', '03 — Rug weaving', 'Looms across<br>', 'India.',
   <p class="bd" style="margin-top:22px">Which construction a design wants is a technical decision, not a style one. We make the recommendation from the artwork, the detail it carries, the traffic it will take and the budget — and prove it in sampling before production.</p>` })}
 ${centre('new-delhi', '04 — Delhi or Jaipur · Studio, sampling & quality', 'Developed and<br>checked in ', 'Delhi or Jaipur.',
   `Studio, artwork development and coordination sit in New Delhi; sampling, finishing and quality control happen there or at our own workshop in Jaipur, depending on the piece. Leather and wall works are developed here too: pattern, cutting and colour-matching for leather, and form, material and finish for wall works in ceramic, metal, plaster, wood and natural fibre, are worked out against the drawing in our New Delhi studio. Each piece is checked against the specification and the approved sample, then finished and packed in Delhi or Jaipur. <a href="${up}leather/">Leather</a> · <a href="${up}wall-works/">Wall works</a> · <a href="${up}process/">The process</a>.`,
-  [['bs1','Studio — specification drawing'], ['b1','Studio — finished pieces laid out for inspection'], ['wd1','Studio — rugs laid out in New Delhi']],
+  [['bs1','Studio — specification drawing'], ['b1','Studio — finished pieces laid out for inspection'], ['pj-germany-8','Studio — the finished panel, made for a design practice']],
   { dark:true, todo:'Add studio packing / dispatch photography (none in assets/media yet).', inner:`
   <div class="facts" style="margin-top:clamp(28px,4vw,48px)">
     <div><b>Studio</b><span>New Delhi, India</span></div>
@@ -316,7 +316,7 @@ ${centre('new-delhi', '04 — Delhi or Jaipur · Studio, sampling & quality', 'D
     <div><b>People</b><span>Ankit Vijaivargia · Payal Samal</span></div>
   </div>` })}
 <section class="sec" id="wider-range">
-  <div class="sec-hd"><div><span class="lb">Beyond the four crafts</span><h2 class="d2">The wider <span class="it">range.</span></h2></div>
+  <div class="sec-hd"><div><span class="lb">Beyond the four crafts</span><h2 class="d2">The wider range<br>of <span class="it">hand-made work.</span></h2></div>
   <p class="bd">Around embroidery, rugs, leather and stone inlay, these are other hand-made mediums we explore together on enquiry, with the specialist artisans who practise them. Each starts with a conversation and usually a sample.</p></div>
   <ul class="range-g rv">
     <li><b><a href="${up}inlay/">Bone and mother-of-pearl inlay</a></b>Tables, chests, consoles and cabinet doors</li>
