@@ -291,7 +291,7 @@ const craft = page({
   body:`
 ${centre('embroidery', '01 — Embroidery', 'Worked on<br>the ', 'frame.',
   `Zardozi, zari, aari, raffia and hand embroidery. Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi or Jaipur before it leaves — for wall panels, framed art, <a href="${up}embroidery/headboards/">headboards</a>, upholstery panels and drapery. <a href="${up}embroidery/">Embroidery at ARTILIER</a>.`,
-  [['e2','Embroidery — panel on the frame'], ['pj-germany-3','Embroidery — metal thread close-up'], ['e6','Embroidery — embroiderers at the frame']])}
+  [['e2','Embroidery — panel on the frame'], ['pj-germany-3','Embroidery — metal thread close-up'], ['ws2','Embroidery — couched cord on a large panel']])}
 ${centre('stone-inlay', '02 — Stone, inlay & mother-of-pearl', 'The master<br>', 'atelier.',
   `Semi-precious stone, marble and shell are cut piece by piece and inlaid in the atelier, with mother-of-pearl and abalone set alongside stone. Inlay furniture is made in the workshops we work with: mother-of-pearl or bone cut by hand and laid piece by piece into a coloured resin ground over the carcass, then sanded and finished. <a href="${up}stone/">Stone</a> · <a href="${up}inlay/">Inlay furniture</a>.`,
   [['st3','Stone — mother-of-pearl laid beside rose quartz','q'], ['ip3','Inlay — mother-of-pearl geometric detail','q'], ['ip4','Inlay — bone fish-scale detail','q'], ['st1','Stone — malachite set into marble','q']], { dark:true })}
@@ -307,7 +307,7 @@ ${centre('rugs', '03 — Rug weaving', 'Looms across<br>', 'India.',
   <p class="bd" style="margin-top:22px">Which construction a design wants is a technical decision, not a style one. We make the recommendation from the artwork, the detail it carries, the traffic it will take and the budget — and prove it in sampling before production.</p>` })}
 ${centre('new-delhi', '04 — Delhi or Jaipur · Studio, sampling & quality', 'Developed and<br>checked in ', 'Delhi or Jaipur.',
   `Studio, artwork development and coordination sit in New Delhi; sampling, finishing and quality control happen there or at our own workshop in Jaipur, depending on the piece. Leather and wall works are developed here too: pattern, cutting and colour-matching for leather, and form, material and finish for wall works in ceramic, metal, plaster, wood and natural fibre, are worked out against the drawing in our New Delhi studio. Each piece is checked against the specification and the approved sample, then finished and packed in Delhi or Jaipur. <a href="${up}leather/">Leather</a> · <a href="${up}wall-works/">Wall works</a> · <a href="${up}process/">The process</a>.`,
-  [['bs1','Studio — specification drawing'], ['b1','Studio — finished pieces laid out for inspection'], ['wd1','Studio — rugs laid out in New Delhi']],
+  [['bs1','Studio — specification drawing'], ['b1','Studio — finished pieces laid out for inspection'], ['pj-germany-8','Studio — the finished panel, made for a design practice']],
   { dark:true, todo:'Add studio packing / dispatch photography (none in assets/media yet).', inner:`
   <div class="facts" style="margin-top:clamp(28px,4vw,48px)">
     <div><b>Studio</b><span>New Delhi, India</span></div>
@@ -316,7 +316,7 @@ ${centre('new-delhi', '04 — Delhi or Jaipur · Studio, sampling & quality', 'D
     <div><b>People</b><span>Ankit Vijaivargia · Payal Samal</span></div>
   </div>` })}
 <section class="sec" id="wider-range">
-  <div class="sec-hd"><div><span class="lb">Beyond the four crafts</span><h2 class="d2">The wider <span class="it">range.</span></h2></div>
+  <div class="sec-hd"><div><span class="lb">Beyond the four crafts</span><h2 class="d2">The wider range<br>of <span class="it">hand-made work.</span></h2></div>
   <p class="bd">Around embroidery, rugs, leather and stone inlay, these are other hand-made mediums we explore together on enquiry, with the specialist artisans who practise them. Each starts with a conversation and usually a sample.</p></div>
   <ul class="range-g rv">
     <li><b><a href="${up}inlay/">Bone and mother-of-pearl inlay</a></b>Tables, chests, consoles and cabinet doors</li>
@@ -407,6 +407,11 @@ const embroidery = page({
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">The work</span><h2 class="d2">A single wall,<br>or a whole <span class="it">room.</span></h2></div>
   <p class="bd">Each piece is worked on the frame in our New Delhi studio and in the established workshops we work with across India, then checked in Delhi or Jaipur before it leaves. Embroidery is also made for headboards, upholstery and curtains — see <a href="${up}embroidery/headboards/">embroidered headboards</a> and <a href="${up}embroidery/fabrics/">embroidered fabric by the metre</a>.</p></div>
+</section>
+<section class="sec gal-sec">
+  <div class="sec-hd"><div><span class="lb">In our workshop</span><h2 class="d2">From the cartoon<br>to the <span class="it">cord.</span></h2></div>
+  <p class="bd">A wave panel in jute and wool: drawn full size with the stitch direction marked, then laid row by row in cord on a hand-guided chain-stitch machine.</p></div>
+  <div class="gal">${[['ws3','Full-scale cartoon'],['ws2','Couched cord on a large panel'],['ws1','Loop work on a hand-guided machine'],['wsv1','Wool and jute cord, close view']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, up, false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div>
 </section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Techniques</span><h2 class="d2">The stitch the<br>design <span class="it">asks for.</span></h2></div>
