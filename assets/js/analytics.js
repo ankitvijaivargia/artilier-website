@@ -48,7 +48,7 @@
     try { ref = d.referrer ? new URL(d.referrer).hostname : ''; } catch (e) {}
     if (ref === location.hostname) ref = '';
     const t = { landing: u.pathname, referrer: ref || '(direct)' };
-    ['utm_source', 'utm_medium', 'utm_campaign'].forEach(k => { const v = u.searchParams.get(k); if (v) t[k] = v.slice(0, 80); });
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(k => { const v = u.searchParams.get(k); if (v) t[k] = v.slice(0, 80); });
     return t;
   })();
   let storageAllowed = false;

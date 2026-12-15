@@ -10,6 +10,9 @@
  *    on an accepted submission, `enquiry_error` when the service refuses it or
  *    the network fails — each with form id, enquiry type, design reference and
  *    the internal page the visitor came from (`cta_page`);
+ *  - `sample_request` as well as `generate_lead` when the /samples/ sample form is accepted;
+ *  - a `form_type` on every event and every email (quote_drawer, contact_form,
+ *    home_brief, sample_request, spec_request);
  *  - hidden attribution fields (page, landing page, referrer, utm_*) so each
  *    enquiry email shows where the visitor came from;
  *  - ?design=<slug> and ?type=<sector|headboard|fabric> pre-fill the form from CTAs.
@@ -70,7 +73,11 @@
     try { const r = document.referrer ? new URL(document.referrer) : null; if (r && r.host === location.host && r.pathname !== location.pathname) ctaPage = r.pathname.slice(0, 100); } catch (e) {}
     const designRef = () => (form.querySelector('input[type=hidden][name="design_reference"]') || {}).value || '';
     const sectorOf = () => { const r = form.querySelector('input[name=sector]:checked'); return (r && r.value) || (form.querySelector('[name=sector]') || {}).value || 'general'; };
-    const evt = extra => Object.assign({ form_id: form.id || 'enquiry', enquiry_type: sectorOf(), design_reference: designRef() || undefined, cta_page: ctaPage || undefined }, extra);
+    /* form_type tells the forms apart in GA4 and in the Formspree inbox. Forms that do not
+       carry one in their HTML (the /contact/ form, the homepage brief) get one from their id. */
+    const FORM_TYPE_BY_ID = { contactForm: 'contact_form', briefForm: 'home_brief', quoteForm: 'quote_drawer', sampleForm: 'sample_request', specForm: 'spec_request' };
+    const formType = (form.querySelector('input[type=hidden][name="form_type"]') || {}).value || FORM_TYPE_BY_ID[form.id] || 'enquiry';
+    const evt = extra => Object.assign({ form_id: form.id || 'enquiry', form_type: formType, enquiry_type: sectorOf(), design_reference: designRef() || undefined, cta_page: ctaPage || undefined }, extra);
 
     form.addEventListener('input', () => {
       if (started) return; started = true;
@@ -107,11 +114,12 @@
         return;
       }
       const touch = (window.artilierTouch && window.artilierTouch()) || {};
+      hidden('form_type', formType);
       hidden('page', location.pathname);
       if (ctaPage) hidden('cta_page', ctaPage);
       hidden('landing_page', touch.landing || '');
       hidden('referrer', touch.referrer || '');
-      ['utm_source', 'utm_medium', 'utm_campaign'].forEach(k => touch[k] && hidden(k, touch[k]));
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(k => touch[k] && hidden(k, touch[k]));
       const fd = new FormData(form);
       const sector = fd.get('sector') || fd.get('enquiry') || 'General';
       fd.set('_subject', `ARTILIER enquiry — ${sector} — ${fd.get('name') || ''}${fd.get('nda_requested') ? ' — NDA requested' : ''}`.slice(0, 120));
@@ -137,7 +145,11 @@
         status.classList.add('ok');
         status.textContent = 'Received. We read every enquiry ourselves and reply personally.';
         if (form.hasAttribute('data-confirm')) showConfirmation(form, String(sector));
-        if (window.artilierTrack) window.artilierTrack('generate_lead', evt({ enquiry_type: String(sector) }), 'lead|' + Date.now());
+        if (window.artilierTrack) {
+          window.artilierTrack('generate_lead', evt({ enquiry_type: String(sector) }), 'lead|' + Date.now());
+          /* A paid-sample request is its own funnel step, so it also gets its own event. */
+          if (formType === 'sample_request') window.artilierTrack('sample_request', evt({ request_type: String(fd.get('request_type') || '').slice(0, 60) || undefined }), 'sample|' + Date.now());
+        }
       } catch (err) {
         if (window.artilierTrack) window.artilierTrack('enquiry_error', evt({ error_type: String(err && err.message || 'unknown').slice(0, 20) }), 'err|' + Date.now());
         status.classList.add('err');
