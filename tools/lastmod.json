@@ -1,7 +1,7 @@
 {
  "": {
-  "h": "325f3e565d382bec",
-  "d": "2026-12-14"
+  "h": "a02ca9d741c68c45",
+  "d": "2026-12-15"
  },
  "collection/": {
   "h": "c48d27d87ac5a92a",
@@ -20,8 +20,8 @@
   "d": "2026-12-14"
  },
  "collection/flatweave/": {
-  "h": "fa106ec730b42b2b",
-  "d": "2026-12-14"
+  "h": "9119080379bf8528",
+  "d": "2026-12-15"
  },
  "bespoke/": {
   "h": "bc31465ff6d0b7fa",
@@ -36,8 +36,8 @@
   "d": "2026-12-14"
  },
  "collaborations/": {
-  "h": "3e6b93b96b0e0bea",
-  "d": "2026-11-12"
+  "h": "c98ff62b37102bb3",
+  "d": "2026-12-15"
  },
  "contact/": {
   "h": "b884e12a94701b01",
@@ -52,16 +52,16 @@
   "d": "2026-12-14"
  },
  "trade/saudi-arabia/": {
-  "h": "245b119b50949bc8",
-  "d": "2026-12-14"
+  "h": "ec2bbafc0fd1a199",
+  "d": "2026-12-15"
  },
  "trade/uk/": {
-  "h": "4ad0ec0fb9f903b3",
-  "d": "2026-12-14"
+  "h": "77a5d897051f840a",
+  "d": "2026-12-15"
  },
  "trade/us/": {
-  "h": "69ee8de0fb92b74d",
-  "d": "2026-12-14"
+  "h": "6d34e3195e82766f",
+  "d": "2026-12-15"
  },
  "trade/europe/": {
   "h": "e917a1b4f602bf03",
@@ -104,20 +104,20 @@
   "d": "2026-12-14"
  },
  "materials/": {
-  "h": "f2ead62c4fdc8ad4",
-  "d": "2026-12-11"
+  "h": "66357a7875215dd3",
+  "d": "2026-12-15"
  },
  "process/": {
   "h": "bb90d4a1287a897f",
   "d": "2026-12-11"
  },
  "craft/": {
-  "h": "551582aa3d721f08",
-  "d": "2026-12-14"
+  "h": "290253416dc11f5a",
+  "d": "2026-12-15"
  },
  "embroidery/": {
-  "h": "3c5ac6040985063f",
-  "d": "2026-12-14"
+  "h": "e8b8043226848885",
+  "d": "2026-12-15"
  },
  "leather/": {
   "h": "eed412400b176a72",
@@ -136,68 +136,68 @@
   "d": "2026-12-14"
  },
  "embroidery/headboards/": {
-  "h": "0dc03b5827093785",
-  "d": "2026-12-11"
+  "h": "05141417fafcc10e",
+  "d": "2026-12-15"
  },
  "embroidery/fabrics/": {
   "h": "1c9c9e3a94800cb8",
   "d": "2026-12-11"
  },
  "embroidery/uae/": {
-  "h": "dce7c4898a96fb25",
-  "d": "2026-12-14"
+  "h": "c33a6c0c0b46b42a",
+  "d": "2026-12-15"
  },
  "embroidery/saudi-arabia/": {
   "h": "2c501f2f5f7940f8",
   "d": "2026-12-14"
  },
  "embroidery/uk/": {
-  "h": "cd1a2f570ff069f5",
-  "d": "2026-12-14"
+  "h": "beeac1d881565e52",
+  "d": "2026-12-15"
  },
  "embroidery/us/": {
   "h": "914f2bf417c3d945",
   "d": "2026-12-14"
  },
  "fr/broderie/": {
-  "h": "54b955d2614972b4",
-  "d": "2026-12-11"
+  "h": "0bd3298f254da4ef",
+  "d": "2026-12-15"
  },
  "guides/": {
-  "h": "d3fca5cf41158f5e",
-  "d": "2026-12-11"
+  "h": "62247351c606aebc",
+  "d": "2026-12-15"
  },
  "guides/strike-offs-and-sampling/": {
-  "h": "6801c6534980d862",
-  "d": "2026-12-11"
+  "h": "a5d88f067a2bde94",
+  "d": "2026-12-15"
  },
  "guides/briefing-an-embroidery-commission/": {
-  "h": "427141cf0162cd68",
-  "d": "2026-12-02"
+  "h": "3bf788f540acd4f9",
+  "d": "2026-12-15"
  },
  "guides/briefing-a-bespoke-rug/": {
-  "h": "b09278623dc250e3",
-  "d": "2026-12-14"
+  "h": "d1fd5c78090648f6",
+  "d": "2026-12-15"
  },
  "guides/briefing-a-leather-commission/": {
-  "h": "9d8adefb8ccb3a7d",
-  "d": "2026-12-02"
+  "h": "1b09a3e4ca66b77f",
+  "d": "2026-12-15"
  },
  "guides/briefing-a-stone-commission/": {
-  "h": "df91e3df1e5a12cf",
-  "d": "2026-12-02"
+  "h": "709d7abb3cdd7a6e",
+  "d": "2026-12-15"
  },
  "guides/briefing-an-inlay-commission/": {
-  "h": "7d1d89dc7cc9f111",
-  "d": "2026-12-10"
+  "h": "1fecb2f65160647e",
+  "d": "2026-12-15"
  },
  "guides/briefing-a-wall-works-commission/": {
-  "h": "b6917186fedb3dfc",
-  "d": "2026-12-10"
+  "h": "efa6b2f72c75eb1a",
+  "d": "2026-12-15"
  },
  "projects/hotel-suite-germany/": {
-  "h": "956422d7ed4bf8ef",
-  "d": "2026-12-10"
+  "h": "2f3d09308f0c3fc4",
+  "d": "2026-12-15"
  },
  "collection/chhaya/": {
   "h": "f8382edfe66beb69",

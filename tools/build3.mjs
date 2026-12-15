@@ -296,7 +296,7 @@ const projectPage = p => {
   ].filter(([, v]) => v);
   const media = [].concat(p.video ? [p.video] : [], p.images || []);
   const designs = [].concat(p.products || []).map(sl => indexable.find(d => d.slug === sl)).filter(Boolean);
-  const title = `${p.name} — ${p.discipline || 'Project'}${p.location ? ', ' + p.location : ''} | ARTILIER`;
+  const title = p.title ? `${p.title} | ARTILIER` : `${p.name} — ${p.discipline || 'Project'}${p.location ? ', ' + p.location : ''} | ARTILIER`;
   const descRaw = p.summary || `${p.discipline || 'Work'} by ARTILIER for ${p.name}${p.location ? ' in ' + p.location : ''}${p.designer ? ', with ' + p.designer : ''}.`;
   const desc = descRaw.length <= 158 ? descRaw : descRaw.slice(0, 157).replace(/[\s,;:—–-]+\S*$/, '') + '…';   // cut at a word boundary
   const schema = graph([
@@ -583,7 +583,7 @@ ${ctaBlock(UP2, 'contact/?type=residential', 'Discuss a UAE project', [...market
 const ksa = market({
   slug:'saudi-arabia', crumb:'Saudi Arabia',
   title:'Custom Rugs & Carpets in Riyadh and Saudi Arabia | ARTILIER',
-  desc:'Custom rugs and tailor-made carpets for Riyadh, Jeddah and AlUla residences, majlis and hospitality, sampled for approval and made to size. Trade only.',
+  desc:'Custom rugs and carpets for Riyadh, Jeddah and AlUla: majlis, villas and hotels. Hand-knotted, tufted or flatweave, sampled and made to size. Trade only.',
   lb:'Trade · Saudi Arabia', h1:'Custom rugs for<br>', h1it:'Riyadh, Jeddah and AlUla.',
   lead:'For interior designers, architects and hospitality teams working in Riyadh and across Saudi Arabia: custom rugs and tailor-made carpets developed from your scheme or artwork in our New Delhi studio, approved in sample, and made to the dimensions of each room.',
   meta:['Riyadh · Jeddah · AlUla','Residential & hospitality','Sampled for approval'],
@@ -624,7 +624,7 @@ ${ctaBlock(UP2, 'contact/?type=hospitality', 'Discuss a Saudi project', [...mark
 
 const uk = market({
   slug:'uk', crumb:'United Kingdom',
-  title:'Bespoke Rugs & Carpets, Made to Measure — UK Trade | ARTILIER',
+  title:'Bespoke Rugs & Carpets Made to Measure, UK Trade | ARTILIER',
   desc:'Bespoke and made-to-measure rugs and carpets for UK interior designers: hand-knotted, hand-tufted and flatweave, developed from your artwork. Trade only.',
   lb:'Trade · United Kingdom', h1:'Bespoke rugs<br>for ', h1it:'London practices.',
   lead:'For interior designers and architects in London and across the UK: bespoke rugs developed from your artwork or scheme in our New Delhi studio, proved in a strike-off, and made to the size each room needs — to the trade only. For <a href="../../embroidery/uk/">embroidered wall panels and headboard panels for UK projects</a>, see the embroidery page.',
@@ -663,7 +663,7 @@ ${ctaBlock(UP2, 'contact/?type=bespoke', 'Discuss a UK project', [...marketLinks
 const US_DEMIN = 'https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other';
 const us = market({
   slug:'us', crumb:'United States', noExtras:true,
-  title:'Bespoke Interior Surfaces for US Interior Designers | ARTILIER',
+  title:'Bespoke Interior Surfaces for US Designers | ARTILIER',
   desc:'Embroidered wall panels, headboards, relief paper, leather cladding and custom rugs for designers in New York, Los Angeles, Texas and Miami. Trade only.',
   lb:'Trade · United States', h1:'Bespoke interior surfaces<br>', h1it:'for the United States.',
   lead:'For interior designers and architects in New York, Los Angeles and across California, Texas and Miami: hand-embroidered wall panels, headboards, sculpted bas-relief paper and leather cladding, with custom rugs from the same studio. Each piece is developed from your drawing in our New Delhi studio and approved in a sample before it is made.',
@@ -785,8 +785,8 @@ const G = 'guides/briefing-a-bespoke-rug/';
 const UPG = '../../';
 const guide = shell({
   path:G, up:UPG, crumbName:'Briefing a bespoke rug', pageType:'WebPage',
-  title:'How to Brief a Bespoke Rug: Files, Sizes, Sampling | ARTILIER',
-  desc:'A guide for interior designers and architects: what to send for a bespoke rug, how construction and yarn are chosen, how the strike-off works, and timing.',
+  title:'How to Commission a Bespoke Rug: Files & Sampling | ARTILIER',
+  desc:'Commissioning a bespoke rug? What to send (artwork, CAD, sizes), how construction and yarn are chosen, how the woven strike-off works, and timing.',
   lb:'Guide · For designers and architects', h1:'How to brief<br>', h1it:'a bespoke rug.',
   lead:`<p class="bd">What to send, what gets decided and in what order, and how long the studio’s own stages take — written from the way our New Delhi studio runs commissions for interior designers, architects and hospitality teams. Use it as a checklist before you write to any rug maker, including us.</p>
     <div class="wp-meta"><span><b>Specifier guide</b></span><span>Files · sizes · sampling · timing</span></div>`,
@@ -899,7 +899,7 @@ ${ctaBlock(UP2, 'contact/?type=embroidery', m.cta, [[m.rugs, m.rugsLabel], ['emb
 
 const embUae = embMarket({
   slug:'uae', crumb:'UAE & Gulf',
-  title:'Bespoke Embroidery & Wall Panels for Dubai and the UAE | ARTILIER',
+  title:'Embroidery & Wall Panels for Dubai and the UAE | ARTILIER',
   desc:'Hand-embroidered wallcoverings, wall panels and headboards for Dubai, Abu Dhabi and the Gulf — zardozi, zari, aari, raffia. Trade only.',
   lb:'Embroidery · UAE & Gulf', h1:'Hand embroidery for<br>', h1it:'Dubai and the Gulf.',
   lead:'For interior designers, architects and galleries in Dubai, Abu Dhabi and across the Gulf: embroidered wall panels, framed pieces, headboards and upholstery panels, developed from your scheme or artwork in our New Delhi studio, with a strike-off approved in the hand where the project requires one.',
@@ -967,7 +967,7 @@ ${sec('Questions', 'From Saudi', 'practices.', qa([embCommon.min, embCommon.time
 
 const embUk = embMarket({
   slug:'uk', crumb:'United Kingdom',
-  title:'Bespoke Hand Embroidery for London Interior Designers | ARTILIER',
+  title:'Hand Embroidery for London Interior Designers | ARTILIER',
   desc:'Hand-embroidered wallcoverings, wall panels, headboards and upholstery panels for London and UK interiors — zardozi, zari, aari, raffia. Trade only.',
   lb:'Embroidery · United Kingdom', h1:'Hand embroidery for<br>', h1it:'London interiors.',
   lead:'For interior designers, architects and galleries in London and across the UK: embroidered wall panels, headboards, upholstery panels, cushions and framed works, developed from your drawing in our New Delhi studio, with a strike-off approved in the hand where the project requires one.',
@@ -1026,7 +1026,7 @@ ${sec('Questions', 'From US', 'practices.', qa([embCommon.min, embCommon.time, e
 
 const embFr = shell({
   path:'fr/broderie/', up:UP2, lang:'fr', locale:'fr_FR', crumbName:'Broderie',
-  title:'Broderie main sur mesure pour architectes d’intérieur | ARTILIER',
+  title:'Broderie main sur mesure pour l’intérieur | ARTILIER',
   desc:'Panneaux muraux brodés, têtes de lit, panneaux d’ameublement et œuvres encadrées — zardozi, zari, aari, raphia. Sur mesure, échantillon d’abord.',
   lb:'Broderie · Paris & France', h1:'La broderie main,<br>', h1it:'sur mesure.',
   lead:`<p class="bd">Pour les architectes d’intérieur, les architectes et les galeries à Paris et en France : panneaux muraux brodés, œuvres encadrées, têtes de lit, panneaux d’ameublement, coussins et rideaux, développés d’après votre dessin dans notre studio de New Delhi et validés sur échantillon avant production.</p>
@@ -1069,8 +1069,8 @@ ${sec('Travailler ensemble', 'Votre dessin,', 'en fil.', `<div class="prose">
 const SG = 'guides/strike-offs-and-sampling/';
 const sampling = shell({
   path:SG, up:UPG, crumbName:'Strike-offs and sampling', pageType:'WebPage',
-  title:'Rug Strike-Offs and Sampling: What You Approve | ARTILIER',
-  desc:'How a bespoke rug is sampled before production: yarn, colour and a woven strike-off — what each shows, how to judge it, and how long it takes.',
+  title:'Rug Strike-Offs: How a Bespoke Rug Is Sampled | ARTILIER',
+  desc:'What you approve before a bespoke rug is made: yarn, dyed colour and a woven strike-off. What each shows, how to judge it, and 2–3 weeks to a strike-off.',
   lb:'Guide · For designers and architects', h1:'Strike-offs<br>', h1it:'and sampling.',
   lead:`<p class="bd">A bespoke rug is approved twice before it is made: first as yarn and colour, then as a woven piece. The woven piece — the strike-off — is where a drawing becomes a surface you can hold, and it is the reference every finished rug is checked against before it leaves the studio.</p>
     <div class="wp-meta"><span><b>Specifier guide</b></span><span>Yarn · colour · strike-off · timing</span></div>`,
@@ -1743,8 +1743,9 @@ ${urls.map(([u, p]) => { const im = imgXml(u); return im ? `  <url><loc>${HOST}/
 console.log(`sitemap: ${urls.length} URLs`);
 
 /* ── media manifest cache key on hand-maintained pages ───────────── */
-for (const f of ['index.html', 'collection/design.html']) {
-  wr(f, rd(f).replace(/manifest\.json\?v=[0-9a-f]+/g, `manifest.json?v=${MV}`));
+for (const f of ['index.html', 'collection/index.html', 'collection/design.html']) {
+  /* [\w-]+, not hex only: a hand-set key such as "stone1" must be replaced too */
+  wr(f, rd(f).replace(/manifest\.json\?v=[\w-]+/g, `manifest.json?v=${MV}`));
 }
 /* ── homepage: shared nav, shared footer + one Organization graph ── */
 {
@@ -1759,7 +1760,7 @@ for (const f of ['index.html', 'collection/design.html']) {
   const url = `${HOST}/`;
   const g = { '@context':'https://schema.org','@graph':[ORG, WEBSITE,
     { '@type':'WebPage','@id':`${url}#webpage`,'url':url,'name':'Embroidered Wall Panels & Hand-Made Surfaces | ARTILIER',
-      'description':'A master craft studio in New Delhi with its own workshop in Jaipur. Bring a drawing, a concept or an object: embroidery, rugs, stone inlay, leather. Trade only.',
+      'description':'Hand-embroidered wall panels and headboards, rugs, stone inlay and leather, made to your drawing by a master craft studio in New Delhi. Trade only.',
       'isPartOf':{'@id':`${HOST}/#website`},'about':{'@id':`${HOST}/#organization`},'inLanguage':'en',
       'primaryImageOfPage':{ '@type':'ImageObject','url':`${HOST}/assets/media/e7-poster.webp` } } ] };
   s = s.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(g)}</script>`);

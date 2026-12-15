@@ -217,12 +217,12 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
 <footer>
   <div class="f-top">
     <div>
-      <h4 aria-level="2">ARTILIER</h4>
+      <h2>ARTILIER</h2>
       <p>${lang === 'fr'
         ? 'Art. Made Material. Studio d’artisanat d’art à New Delhi. Tapis, broderie à la main, cuir et pierre, réalisés à la commande pour les designers, architectes et galeries — une pièce unique ou une collection entière, sur nos dessins ou les vôtres.'
         : 'Art. Made Material. A master craft studio in New Delhi. Designers, architects and hotels bring us a drawing, a concept or an object, and we work out with them how to make it by hand. Embroidery, rugs, stone inlay and leather, and a wider range of artisanal surfaces and objects. A studio of Art Avenue Pvt. Ltd. Trade only.'}</p>
     </div>
-    <div class="f-col"><h5 aria-level="3">${T('What we make')}</h5><ul>
+    <div class="f-col"><h3>${T('What we make')}</h3><ul>
       <li><a href="${up}embroidery/">${T('Embroidery')}</a></li>
       <li><a href="${up}embroidery/headboards/">${T('Embroidered headboards')}</a></li>
       <li><a href="${up}embroidery/fabrics/">${T('Embroidered fabric')}</a></li>
@@ -236,7 +236,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="${up}collection/designs/">${T('All designs')}</a></li>
       <li><a href="${up}materials/">${T('Rug materials')}</a></li>
     </ul></div>
-    <div class="f-col"><h5 aria-level="3">${T('Studio')}</h5><ul>
+    <div class="f-col"><h3>${T('Studio')}</h3><ul>
       <li><a href="${up}bespoke/">${T('Bespoke development')}</a></li>
       <li><a href="${up}collaborations/">${T('Collaborations')}</a></li>
       <li><a href="${up}hospitality/">${T('Hospitality &amp; contract')}</a></li>
@@ -249,7 +249,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="${up}about/">${T('About the studio')}</a></li>
       <li><a href="${up}guides/"${lang === 'fr' ? ' hreflang="en"' : ''}>${T('Briefing guides')}</a></li>
     </ul></div>
-    <div class="f-col"><h5 aria-level="3">${T('Trade')}</h5><ul>
+    <div class="f-col"><h3>${T('Trade')}</h3><ul>
       <li><a href="${up}trade/">${T('Working with us')}</a></li>
       <li><a href="${up}trade/uae/">${T('UAE')}</a></li>
       <li><a href="${up}trade/saudi-arabia/">${T('Saudi Arabia')}</a></li>
@@ -258,7 +258,7 @@ const footer = (up, { lang = 'en' } = {}) => { const T = k => lang === 'fr' ? (F
       <li><a href="${up}trade/europe/">${T('Europe')}</a></li>
       <li><a href="${up}fr/" hreflang="fr" lang="fr">Français</a></li>
     </ul></div>
-    <div class="f-col"><h5 aria-level="3">${T('Contact')}</h5><ul>
+    <div class="f-col"><h3>${T('Contact')}</h3><ul>
       <li><a href="mailto:studio@artilier.co">studio@artilier.co</a></li>
       <li><a href="https://wa.me/919828030095" target="_blank" rel="noopener">WhatsApp</a></li>
       <li><a href="https://www.instagram.com/artilier.co/" target="_blank" rel="noopener">Instagram</a></li>
@@ -558,8 +558,8 @@ const CAT_COPY = {
   'flatweave': {
     /* H1 states the search the page answers (Search Console, Dec 2026) */
     h1: 'Custom flat', h1it: 'weave rugs',
-    title: 'Custom Flat Weave Rugs — Flatweave, Made to Size | ARTILIER',
-    desc: n => `Custom flat weave rugs: ${n} flatweave designs for graphic work, layering and low-profile rooms, woven to order and sized and coloured to the project. Trade only.`,
+    title: 'Custom Size Flatweave Rugs, Woven to Order | ARTILIER',
+    desc: n => `Custom flat weave rugs in your size: ${n} flatweave designs or your own artwork, struck off first, then woven to order in the project’s colours. Trade only.`,
     when: 'Flatweave — often written flat weave — is woven on the loom with no pile. Specify it for graphic and geometric work, for layering, and for rooms where a pile would sit too high. It is lower and lighter underfoot than a pile rug, and reversible in some constructions.',
     yarn: 'Flatweaves are specified in cotton, jute, allo / hemp and developed blends, chosen for the surface the room needs.',
     /* Making: real workshop photographs only; captions come from manifest.json (facts + origin label). */

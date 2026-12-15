@@ -207,7 +207,7 @@
   .cgi figcaption span[data-mf]{font-size:9.5px;letter-spacing:.1em}
   .why h3{font-size:20px}
   .tech-list li{font-size:17px}
-  .f-top h4{font-size:25px}
+  .f-top h2{font-size:25px}
   .brief-list div{flex-direction:column;gap:3px}
   .brief-list b{min-width:0}
 }

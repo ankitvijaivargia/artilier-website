@@ -376,7 +376,8 @@
       480,
       800
     ],
-    "evidence": "Workshop technique reference"
+    "evidence": "Workshop technique reference",
+    "quality": 60
   },
   "cn2": {
     "src": "cn2.webp?v=2",
@@ -389,7 +390,8 @@
       800,
       1200
     ],
-    "evidence": "Workshop technique reference"
+    "evidence": "Workshop technique reference",
+    "quality": 60
   },
   "cn3": {
     "src": "cn3.webp?v=2",
@@ -401,7 +403,8 @@
       480,
       800
     ],
-    "evidence": "Workshop technique reference"
+    "evidence": "Workshop technique reference",
+    "quality": 60
   },
   "co1": {
     "src": "co1.webp?v=2",
@@ -767,6 +770,7 @@
   },
   "hero-main": {
     "src": "hero-main.mp4?v=2",
+    "srcSmall": "hero-main-m.mp4?v=1",
     "type": "video",
     "alt": "Artisans hand-tufting a green botanical design",
     "poster": "/assets/media/hero-main-poster.webp?v=2",
@@ -847,7 +851,8 @@
       480,
       800
     ],
-    "evidence": "Workshop technique reference"
+    "evidence": "Workshop technique reference",
+    "quality": 60
   },
   "w19": {
     "src": "w19.webp?v=2",
@@ -1010,6 +1015,7 @@
   "e7": {
     "type": "video",
     "src": "e7.mp4?v=1",
+    "srcSmall": "e7-m.mp4?v=1",
     "poster": "/assets/media/e7-poster.webp?v=1",
     "alt": "Slow pass across finished silver zari and zardozi work on a pale ground: wheat sheaves, scrolls and couched metal thread",
     "facts": "Zari and zardozi · finished detail",
@@ -1343,7 +1349,8 @@
       480,
       800
     ],
-    "evidence": "Made by the studio for a design practice · Germany · 2025"
+    "evidence": "Made by the studio for a design practice · Germany · 2025",
+    "quality": 60
   },
   "pj-germany-3": {
     "src": "pj-germany-3.webp?v=1",
