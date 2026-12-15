@@ -231,7 +231,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/e9.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/e10.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/leather/</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://artilier.co/leather/</loc><lastmod>2026-12-15</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/l1.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l3.webp?v=1</image:loc></image:image>
@@ -241,6 +241,9 @@
     <image:image><image:loc>https://artilier.co/assets/media/l6.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l7.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l8.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/l10.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/l11.webp?v=1</image:loc></image:image>
+    <image:image><image:loc>https://artilier.co/assets/media/l12.webp?v=1</image:loc></image:image>
   </url>
   <url><loc>https://artilier.co/stone/</loc><lastmod>2026-12-02</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/st1.webp?v=1</image:loc></image:image>
