@@ -195,7 +195,7 @@ ${relatedBlock([['development/','How we work'],['hospitality/','Hospitality & co
 /* ── /materials/ ───────────────────────────────────────────────────── */
 const materials = page({
   slug:'materials', lb:'Rug materials',
-  title:'Rug materials — wool, silk blends, cotton, jute & hemp | ARTILIER',
+  title:'Rug materials: wool, silk blends, cotton & jute | ARTILIER',
   desc:'New Zealand wool, wool-silk, bamboo silk, cotton, jute and hemp: how ARTILIER selects yarn for each rug design and application, approved before weaving.',
   h1:'Material selection is<br>part of the ', h1it:'design.',
   lead:`<p class="bd">Yarn decides how a rug reads long before the colour does — how light moves across the pile, how the surface wears, how sharply a detail holds. We select and blend for the design and the application, not from a standard menu.</p>
@@ -283,7 +283,7 @@ const centre = (n, lb, h2, h2it, intro, slots, { dark = false, inner = '', todo 
 </section>`;
 const craft = page({
   slug:'craft', lb:'The craft',
-  title:'The craft — six disciplines, made by hand in India | ARTILIER',
+  title:'The craft: six disciplines made by hand in India | ARTILIER',
   desc:'Embroidery, stone inlay, leather, rugs, inlay furniture and wall works, made by hand in our own workshop in Jaipur and established workshops across India.',
   h1:'Made by hand,<br>and it ', h1it:'shows.',
   lead:`<p class="bd">ARTILIER is a master craft studio in New Delhi bringing together interior design thinking, material understanding and hands-on manufacturing experience. Our expertise is embroidery, stone inlay, leather and rugs, with inlay furniture, wall works and a wider range of crafts around them, made with workshops across India.</p>
@@ -396,7 +396,7 @@ const EMB_FAMILY = [['embroidery/','Embroidered wall panels'],['embroidery/headb
 /* ── /embroidery/ — Brief A + C-05 ─────────────────────────────────── */
 const embroidery = page({
   slug:'embroidery', lb:'Embroidery · Drawn in thread', crumbName:'Embroidery',
-  title:'Embroidered Wall Panels, Wallpaper & Wallcoverings | ARTILIER',
+  title:'Embroidered Wall Panels & Wallpaper, Made by Hand | ARTILIER',
   desc:'Hand-embroidered wall panels, on board or for upholstered walls, plus embroidered wallpaper and wallcoverings, made from your drawing or ours. Trade only.',
   h1:'Embroidered wall panels,<br>made for the ', h1it:'room.',
   lead:`<p class="bd">ARTILIER develops, makes and supplies bespoke embroidered wall panels for interior designers and architects working on residential and hospitality interiors — a single framed piece, a run of panels set into joinery, or panels planned across a room from wall to wall. Each design starts from a drawing, ours or yours. ${TXT.supply}</p>
@@ -508,7 +508,7 @@ ${relatedBlock([['embroidery/headboards/','Embroidered headboards'],['embroidery
 const U2 = '../../';
 const headboards = page({
   slug:'embroidery/headboards', lb:'Embroidery · Headboards', crumbName:'Headboards', parents:[['Embroidery','embroidery']],
-  title:'Custom Embroidered Headboards for Hotels & Residences | ARTILIER',
+  title:'Embroidered Headboards for Hotels & Residences | ARTILIER',
   desc:'Embroidered headboards made to your design: complete upholstered headboards, or embroidered panels for your upholsterer. Repeat production for hotels.',
   h1:'Embroidered<br>', h1it:'headboards.',
   lead:`<p class="bd">Bespoke headboards developed from your drawing or from our embroidery, for hotel rooms and private residences. We work with interior designers and hospitality design teams from first drawing to the finished piece.</p>

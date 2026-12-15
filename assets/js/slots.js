@@ -23,6 +23,7 @@
   const MANIFEST = new URL((script && script.dataset.manifest) || 'assets/media/manifest.json', document.baseURI).href;
   const VID = /\.(mp4|webm|mov|m4v)(\?.*)?$/i;
   const reduce = matchMedia('(prefers-reduced-motion:reduce)');
+  const SMALL = matchMedia('(max-width:760px)');
   let mp = null;
   const manifest = () => mp || (mp = fetch(MANIFEST).then(r => (r.ok ? r.json() : {})).catch(() => ({})));
 
@@ -50,7 +51,11 @@
       if (!src) { this.setAttribute('data-empty', ''); return; }
       this.removeAttribute('data-empty');
       const isVideo = entry.type ? entry.type === 'video' : VID.test(src);
-      isVideo ? this._video(src, entry) : this._image(src, entry);
+      /* Phones get the lighter encode of a film when the manifest has one
+         ("srcSmall": same framing, lower bitrate). */
+      const film = isVideo && entry.srcSmall && !this.getAttribute('src') && SMALL.matches
+        ? new URL(entry.srcSmall, MANIFEST).href : src;
+      isVideo ? this._video(film, entry) : this._image(src, entry);
     }
 
     /* Captions: [data-mt] titles are authored in the HTML; only the facts line
@@ -180,6 +185,15 @@
         const idle = () => (window.requestIdleCallback ? requestIdleCallback(fn, { timeout: 2500 }) : setTimeout(fn, 600));
         document.readyState === 'complete' ? idle() : addEventListener('load', idle, { once: true });
       };
+      /* On a phone the hero films wait for the visitor's first scroll or touch:
+         the posters are the first paint, and the films no longer compete with
+         it for bandwidth (mobile LCP, Dec 2026 audit). Desktop is unchanged. */
+      if (SMALL.matches && (inView() || this.hasAttribute('data-eager'))) {
+        const evs = ['scroll', 'touchstart', 'pointerdown', 'keydown'];
+        const first = () => { evs.forEach(e => removeEventListener(e, first)); afterLoad(start); };
+        evs.forEach(e => addEventListener(e, first, { passive: true, once: true }));
+        return;
+      }
       if (inView() || this.hasAttribute('data-eager')) { afterLoad(start); return; }
       if ('IntersectionObserver' in window) {
         const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { start(); io.disconnect(); } }), { rootMargin: '200px' });

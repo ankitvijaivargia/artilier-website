@@ -15,6 +15,11 @@ the image sitemap keeps pointing at them.
 Run after adding or replacing a photograph, before the builds:
   python3 tools/images.py            # writes missing variants, updates manifest
   python3 tools/images.py --check    # exit 1 if a variant is missing or stale
+  python3 tools/images.py --rewrite cn1,cn2   # rewrite these entries' variants
+
+A manifest entry may set "quality" (WebP, default 78). Grainy photographs
+(loom and workshop shots) stay large at 78; a lower value, set per photograph
+and checked by eye, keeps them light without touching the rest (Dec 2026 audit).
 Idempotent: an existing variant is rewritten only if the original is newer.
 """
 import json, os, sys
@@ -27,6 +32,7 @@ MANIFEST = os.path.join(MEDIA, "manifest.json")
 WIDTHS = (480, 800, 1200)
 QUALITY = 78
 check = "--check" in sys.argv
+rewrite = set(sys.argv[sys.argv.index("--rewrite") + 1].split(",")) if "--rewrite" in sys.argv else set()
 
 with open(MANIFEST, encoding="utf-8") as f:
     raw = f.read()
@@ -60,10 +66,12 @@ for key, entry in manifest.items():
                 # still refreshes a variant whose original was edited locally.
                 if not check and os.path.getmtime(out) < os.path.getmtime(src):
                     stale = True
+                if not check and key in rewrite:
+                    stale = True
             if stale:
                 if check:
                     problems.append(f"{key}: variant {x} missing or stale"); continue
-                im.convert("RGB").resize(want_size, Image.LANCZOS).save(out, "WEBP", quality=QUALITY, method=6)
+                im.convert("RGB").resize(want_size, Image.LANCZOS).save(out, "WEBP", quality=entry.get("quality", QUALITY), method=6)
                 written += 1
     want = {"w": w, "h": h, "variants": variants}
     if any(entry.get(k) != v for k, v in want.items()):
