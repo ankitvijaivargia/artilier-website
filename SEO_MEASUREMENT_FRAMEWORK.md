@@ -119,12 +119,15 @@ Nothing in this table is a performance claim; it only records whether each sourc
 | Event | Fires when | Parameters (never names, emails, phones or message text) |
 |---|---|---|
 | page_view | Each page load (gtag config) | GA4 defaults |
-| form_start | First edit of an enquiry form | form_id, enquiry_type, design_reference, cta_page |
-| generate_lead | **Only after Formspree accepts the post** | form_id, enquiry_type, design_reference, cta_page |
+| form_start | First edit of an enquiry form | form_id, form_type, enquiry_type, design_reference, cta_page |
+| generate_lead | **Only after Formspree accepts the post** | form_id, form_type, enquiry_type, design_reference, cta_page |
+| sample_request | /samples/ sample form accepted by Formspree (fires as well as generate_lead) | form_type, request_type, cta_page |
 | enquiry_error | Formspree refuses or the network fails | form_id, enquiry_type, error_type |
 | contact_click | mailto: or tel: link | link_type (email / phone) |
 | whatsapp_click | wa.me / api.whatsapp.com link | link_type |
 | cta_click | Internal link to /contact/ or #enquire | cta_label (≤40-char slug), cta_zone (nav/body/footer) |
+
+`form_type` is one of quote_drawer, contact_form, home_brief, sample_request, spec_request (added 15 Dec 2026); it is also sent with every enquiry email, with utm_source, utm_medium, utm_campaign and utm_content.
 
 All events are pushed through `artilierTrack`. It drops repeats within 4 seconds and discards any value that looks like an email address or phone number.
 
