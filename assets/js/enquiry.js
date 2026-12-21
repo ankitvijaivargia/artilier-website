@@ -121,6 +121,8 @@
       hidden('referrer', touch.referrer || '');
       ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(k => touch[k] && hidden(k, touch[k]));
       const fd = new FormData(form);
+      // No project type chosen: send an empty sector rather than a default (21 Dec 2026 test enquiry).
+      if (!fd.has('sector')) fd.set('sector', '');
       const sector = fd.get('sector') || fd.get('enquiry') || 'General';
       fd.set('_subject', `ARTILIER enquiry — ${sector} — ${fd.get('name') || ''}${fd.get('nda_requested') ? ' — NDA requested' : ''}`.slice(0, 120));
       fd.set('_replyto', fd.get('email') || '');

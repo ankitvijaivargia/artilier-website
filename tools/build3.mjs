@@ -99,7 +99,7 @@ const enquiryForm = (id = 'contactForm') => `
   <fieldset>
     <legend>What is the project?</legend>
     <div class="chips">
-      <label><input type="radio" name="sector" value="residential" checked> Residential interior</label>
+      <label><input type="radio" name="sector" value="residential"> Residential interior</label>
       <label><input type="radio" name="sector" value="hospitality"> Hospitality / contract</label>
       <label><input type="radio" name="sector" value="embroidery"> Embroidery</label>
       <label><input type="radio" name="sector" value="stone"> Stone inlay</label>
