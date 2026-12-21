@@ -1135,7 +1135,7 @@ const guidesHub = shell({
 ${sec('Six disciplines', 'What to send,', 'and when.', qa(GUIDES.map(([slug, , , t]) => [`<a href="../guides/${slug}/">${esc(t)}</a>`, `${esc(guideDesc(slug).replace(/^A guide for [^:]+: /, '').replace(/^./, c => c.toUpperCase()))}`])))}
 ${sec('Rug sampling', 'Before', 'production.', qa([[`<a href="../guides/strike-offs-and-sampling/">Strike-offs and sampling</a>`, 'How a bespoke rug is sampled before production: yarn, colour and a woven strike-off — what each shows, how to judge it, and how long it takes.']]), { dark:true })}
 ${sec('Terms', 'Craft', 'glossary.', qa([[`<a href="../guides/craft-glossary/">Craft glossary</a>`, 'Plain definitions of the craft and trade terms used in a brief: zardozi, aari, hand-tufted, strike-off, stone inlay, shagreen, EXW and more.']]))}
-${ctaBlock('../', 'contact/', 'Discuss a project', [['development/','How we work'],['process/','Process'],['trade/','Working with us']])}`
+${ctaBlock('../', 'contact/', 'Discuss a project', [['development/','How we work'],['process/','Process'],['trade/','Working with us'],['samples/#capabilities','Capabilities PDF']])}`
 });
 
 /* ── /guides/craft-glossary/ (21 Dec 2026, Phase 1 of the 90-day plan) ──
@@ -1204,7 +1204,7 @@ const glossary = shell({
     'url':`${HOST}/${GL}`,'publisher':{'@id':`${HOST}/#organization`},
     'hasDefinedTerm':GLOSSARY.flatMap(([, , terms]) => terms.map(([t, d]) => ({ '@type':'DefinedTerm','@id':`${HOST}/${GL}#${slugT(t)}`,'name':t,'description':d,'inDefinedTermSet':{'@id':`${HOST}/${GL}#glossary`} }))) }],
   body:GLOSSARY.map(([group, href, terms], i) => sec(group, esc(group) + '.', '', `<dl class="qa">${terms.map(([t, d]) => `<div id="${slugT(t)}"><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl><p class="bd" style="margin-top:22px"><a href="${UPG}${href}">${group === 'Samples and trade terms' ? 'Samples and the finished work' : 'More on ' + esc(group.toLowerCase())} →</a></p>`, { dark:i % 2 === 1 })).join('') + `
-${ctaBlock(UPG, 'contact/', 'Discuss a project', [['guides/','Briefing guides'],['craft/','The craft'],['development/','How we work'],['samples/','Samples']])}`
+${ctaBlock(UPG, 'contact/', 'Discuss a project', [['guides/','Briefing guides'],['craft/','The craft'],['development/','How we work'],['samples/#capabilities','Capabilities PDF']])}`
 });
 
 /* ── application hubs and Europe (lead-generation push, 8 Dec 2026) ──
@@ -1483,6 +1483,27 @@ const specForm = `
   <button type="submit" class="cta" style="justify-content:center">Request the documents <span>→</span></button>
   <p class="f-status" id="specFormStatus" role="status" aria-live="polite"></p>
 </form>`;
+/* Trade capabilities PDF, released for an email (Phase 2 of the 90-day plan,
+   21 Dec 2026). For designers at concept stage who are not ready to brief a
+   project. enquiry.js sends it to Formspree as form_type capabilities_download,
+   fires a capabilities_download event (not generate_lead) and then shows the
+   link. Source and build: tools/capabilities/. */
+const CAPS_PDF = '/assets/downloads/artilier-trade-capabilities.pdf';
+const capsForm = `
+<form class="fx" id="capsForm" action="${FORM_ENDPOINT}" method="post" data-enquiry data-endpoint="${FORM_ENDPOINT}" data-download="${CAPS_PDF}" novalidate>
+  <input type="hidden" name="form_type" value="capabilities_download"><input type="hidden" name="sector" value="capabilities">
+  <div class="row">
+    <div class="f"><label for="k-n">Name *</label><input id="k-n" name="name" type="text" required autocomplete="name" maxlength="120"></div>
+    <div class="f"><label for="k-em">Email *</label><input id="k-em" name="email" type="email" required autocomplete="email" maxlength="160"></div>
+  </div>
+  <div class="row">
+    <div class="f"><label for="k-st">Studio or company</label><input id="k-st" name="studio" type="text" autocomplete="organization" maxlength="160"></div>
+    <div class="f"><label for="k-ro">Your role</label><select id="k-ro" name="role"><option value="">Select</option><option>Interior designer</option><option>Architect</option><option>FF&amp;E or procurement</option><option>Art consultant</option><option>Other</option></select></div>
+  </div>
+  <button type="submit" class="cta" style="justify-content:center">Get the PDF <span>→</span></button>
+  <p class="f-note" style="text-align:center;margin-top:-4px">Ten pages, about 3 MB. We may write once to ask about your project; no mailing list.</p>
+  <p class="f-status" id="capsFormStatus" role="status" aria-live="polite"></p>
+</form>`;
 const samples = shell({
   path:'samples/', up:'../', crumbName:'Samples and specification',
   title:'Trade Samples & Specification Requests | ARTILIER',
@@ -1493,6 +1514,14 @@ const samples = shell({
   nodes:[],
   scripts:`\n<script defer src="../assets/js/enquiry.js?v=9"></script>`,
   body:`
+<div id="capabilities"></div>
+${sec('Capabilities', 'The studio', 'in ten pages.', `<div class="cols2">
+    <div class="prose">
+      <p>Not ready to brief a project yet? The trade capabilities PDF sets out the crafts, where the work goes, how a project runs, our terms and one finished project, in ten pages you can keep on file or pass to a colleague.</p>
+      <p>Leave your name and email and the download opens here.</p>
+    </div>
+    <div>${capsForm}</div>
+  </div>`)}
 ${sec('Samples', 'See it', 'in the hand.', `<div class="cols2">
     <div class="prose">
       <p>Tell us the project and what you want to see. We confirm which samples we can send for it, the sample fee and the timing before anything is dispatched. Samples are charged, and the quoted fee includes courier.</p>

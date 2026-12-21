@@ -75,7 +75,7 @@
     const sectorOf = () => { const r = form.querySelector('input[name=sector]:checked'); return (r && r.value) || (form.querySelector('[name=sector]') || {}).value || 'general'; };
     /* form_type tells the forms apart in GA4 and in the Formspree inbox. Forms that do not
        carry one in their HTML (the /contact/ form, the homepage brief) get one from their id. */
-    const FORM_TYPE_BY_ID = { contactForm: 'contact_form', briefForm: 'home_brief', quoteForm: 'quote_drawer', sampleForm: 'sample_request', specForm: 'spec_request' };
+    const FORM_TYPE_BY_ID = { contactForm: 'contact_form', briefForm: 'home_brief', quoteForm: 'quote_drawer', sampleForm: 'sample_request', specForm: 'spec_request', capsForm: 'capabilities_download' };
     const formType = (form.querySelector('input[type=hidden][name="form_type"]') || {}).value || FORM_TYPE_BY_ID[form.id] || 'enquiry';
     const evt = extra => Object.assign({ form_id: form.id || 'enquiry', form_type: formType, enquiry_type: sectorOf(), design_reference: designRef() || undefined, cta_page: ctaPage || undefined }, extra);
 
@@ -124,7 +124,9 @@
       // No project type chosen: send an empty sector rather than a default (21 Dec 2026 test enquiry).
       if (!fd.has('sector')) fd.set('sector', '');
       const sector = fd.get('sector') || fd.get('enquiry') || 'General';
-      fd.set('_subject', `ARTILIER enquiry — ${sector} — ${fd.get('name') || ''}${fd.get('nda_requested') ? ' — NDA requested' : ''}`.slice(0, 120));
+      const download = form.getAttribute('data-download') || '';
+      if (download) fd.set('_subject', `ARTILIER capabilities PDF — ${fd.get('name') || ''}${fd.get('studio') ? ' — ' + fd.get('studio') : ''}`.slice(0, 120));
+      else fd.set('_subject', `ARTILIER enquiry — ${sector} — ${fd.get('name') || ''}${fd.get('nda_requested') ? ' — NDA requested' : ''}`.slice(0, 120));
       fd.set('_replyto', fd.get('email') || '');
 
       if (!endpoint) {                       // honest fallback: compose an email
@@ -146,6 +148,13 @@
         form.reset(); sentAt = Date.now();
         status.classList.add('ok');
         status.textContent = 'Received. We read every enquiry ourselves and reply personally.';
+        if (download) {
+          /* Capabilities PDF: show the link; a download is its own funnel step, not a lead. */
+          status.innerHTML = `Thank you. <a href="${download}" target="_blank" rel="noopener" download>Download the trade capabilities PDF →</a>`;
+          const a = status.querySelector('a'); if (a) a.focus();
+          if (window.artilierTrack) window.artilierTrack('capabilities_download', evt(), 'caps|' + Date.now());
+          return;
+        }
         if (form.hasAttribute('data-confirm')) showConfirmation(form, String(sector));
         if (window.artilierTrack) {
           window.artilierTrack('generate_lead', evt({ enquiry_type: String(sector) }), 'lead|' + Date.now());
