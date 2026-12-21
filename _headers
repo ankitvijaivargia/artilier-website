@@ -34,3 +34,8 @@
 
 /
   Cache-Control: public, max-age=0, must-revalidate
+
+# Trade capabilities PDF: released after the form on /samples/, so kept out of search.
+/assets/downloads/*
+  Cache-Control: public, max-age=86400
+  X-Robots-Tag: noindex

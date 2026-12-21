@@ -34,7 +34,7 @@ def resolves(path):
     if path.endswith('/'): return os.path.exists('.' + path + 'index.html')
     return os.path.exists('.' + path)
 
-pages = sorted(f for f in glob.glob('**/*.html', recursive=True) if f not in SKIP)
+pages = sorted(f for f in glob.glob('**/*.html', recursive=True) if f not in SKIP and not f.startswith('tools/'))
 titles, descs, indexable = {}, {}, set()
 inbound = {}   # url -> set of pages linking to it (orphan check)
 for f in pages:
