@@ -413,6 +413,16 @@ const embroidery = page({
   <p class="bd">A wave panel in jute and wool: drawn full size with the stitch direction marked, then laid row by row in cord on a hand-guided chain-stitch machine. More on <a href="${up}workshops/">our own workshop in Jaipur and the workshops we work with</a>.</p></div>
   <div class="gal">${[['ws3','Full-scale cartoon'],['ws2','Couched cord on a large panel'],['ws1','Loop work on a hand-guided machine'],['wsv1','Wool and jute cord, close view']].map(([id, ph]) => `<figure class="q">${slotImg(id, ph, up, false, 'quarter')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}</div>
 </section>
+<section class="sec gal-sec" id="studio-sample">
+  <div class="sec-hd"><div><span class="lb">Studio sample</span><h2 class="d2">Four textures<br>on one <span class="it">ground.</span></h2></div>
+  <p class="bd">A sample panel made in our workshop to show what one ground can carry: loop pile, cut pile, couched cord and velvet appliqué. The loops and cut pile are worked on a hand-guided chain-stitch machine. One hand holds the ground flat and steers it under the needle; the other guides the cord, so the line follows the drawing rather than the machine.</p></div>
+  <div class="gal">${[['wsv2','Loop and cut pile on the machine'],['ws4','Cord guided by hand'],['ws5','Loop pile beside cut pile']].map(([id, ph]) => `<figure>${slotImg(id, ph, up, false, 'gal')}<figcaption data-mf="${id}"></figcaption></figure>`).join('')}<figure class="w">${slotImg('ws6', 'Studio sample panel', up, false, 'wide')}<figcaption data-mf="ws6"></figcaption></figure><figure>${slotImg('ws7', 'Cut pile against velvet', up, false, 'gal')}<figcaption data-mf="ws7"></figcaption></figure></div>
+</section>
+<section class="sec gal-sec" id="bead-work">
+  <div class="sec-hd"><div><span class="lb">Bead work</span><h2 class="d2">Bugle beads,<br>leaf by <span class="it">leaf.</span></h2></div>
+  <p class="bd">Ginkgo leaves in gold and silver bugle beads, each bead set to follow the vein of the leaf, on a woven ground striped with metallic yarn.</p></div>
+  <div class="gal"><figure>${slotImg('ws8', 'Beaded ginkgo leaves', up, false, 'gal')}<figcaption data-mf="ws8"></figcaption></figure><figure class="w">${slotImg('ws9', 'Bugle beads, close view', up, false, 'wide')}<figcaption data-mf="ws9"></figcaption></figure></div>
+</section>
 <section class="sec">
   <div class="sec-hd"><div><span class="lb">Techniques</span><h2 class="d2">The stitch the<br>design <span class="it">asks for.</span></h2></div>
   <p class="bd">These are the techniques our embroiderers work in most, often combined on one ground. We recommend the technique once we have seen the design, the scale and how close the work will be viewed. Other techniques on request.</p></div>
@@ -423,6 +433,7 @@ const embroidery = page({
     <div class="pstep"><span class="pn">04</span><span class="pt">Raffia</span><span class="pd">Raffia and natural cord coiled, couched and stitched onto the ground. Heavy, graphic texture for wall panels and headboards.</span></div>
     <div class="pstep"><span class="pn">05</span><span class="pt">Hand embroidery</span><span class="pd">Satin, long-and-short, couching and knot stitches in silk, cotton or wool, for shading, fine detail and large worked grounds.</span></div>
     <div class="pstep"><span class="pn">06</span><span class="pt">Appliqué and loop work</span><span class="pd">Cut fabric laid onto the ground and stitched down, combined with raised loops and couched line — sculptural, tonal surfaces for wall panels.</span></div>
+    <div class="pstep"><span class="pn">07</span><span class="pt">Bead work</span><span class="pd">Beads stitched in close fills and lines that follow the shape — on their own, or with zari and zardozi on the same ground.</span></div>
   </div>
 </section>
 ${gallery(EMB_SLOTS, 'On the frame', 'Stitch by ', 'stitch.', 'Work in progress from our embroidery tables.')}
