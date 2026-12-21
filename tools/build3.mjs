@@ -467,7 +467,7 @@ ${sec('What to send', 'A useful', 'first brief.', list([
   '<b>Programme</b> — mock-up room date, target delivery date and project location'
 ]), { dark:true })}
 ${sec('Contracting', 'One supplier,', 'one point of contact.', `<div class="prose"><p>ARTILIER is the trade studio of Art Avenue Pvt. Ltd., our registered manufacturing and export company in India. Orders are contracted, invoiced and exported through that entity, with established export documentation, and you have one point of contact from brief to dispatch. Costing and lead times are given per project once the craft, materials, sizes and sampling are understood.</p></div>`)}
-${ctaBlock('../', 'contact/?type=hospitality', 'Send a hospitality brief', [['wall-panels/','Wall panels'],['headboards/','Headboards'],['embroidery/headboards/','Embroidered headboards'],['embroidery/','Embroidered wall panels'],['leather/','Leather and hide'],['embroidery/fabrics/','Embroidered fabric'],['wall-works/','Wall works'],['art-programmes/','Art programmes'],['inlay/','Inlay furniture'],['bespoke/','Bespoke rugs'],['materials/','Materials'],['process/','The process'],['trade/','Trade']])}`
+${ctaBlock('../', 'contact/?type=hospitality', 'Send a hospitality brief', [['projects/hotel-suite-germany/','Project: hotel suite, Germany'],['wall-panels/','Wall panels'],['headboards/','Headboards'],['embroidery/headboards/','Embroidered headboards'],['embroidery/','Embroidered wall panels'],['leather/','Leather and hide'],['embroidery/fabrics/','Embroidered fabric'],['wall-works/','Wall works'],['art-programmes/','Art programmes'],['inlay/','Inlay furniture'],['bespoke/','Bespoke rugs'],['materials/','Materials'],['process/','The process'],['trade/','Trade']])}`
 });
 
 /* ── market pages ──────────────────────────────────────────────────── */
@@ -1134,7 +1134,77 @@ const guidesHub = shell({
   body:`
 ${sec('Six disciplines', 'What to send,', 'and when.', qa(GUIDES.map(([slug, , , t]) => [`<a href="../guides/${slug}/">${esc(t)}</a>`, `${esc(guideDesc(slug).replace(/^A guide for [^:]+: /, '').replace(/^./, c => c.toUpperCase()))}`])))}
 ${sec('Rug sampling', 'Before', 'production.', qa([[`<a href="../guides/strike-offs-and-sampling/">Strike-offs and sampling</a>`, 'How a bespoke rug is sampled before production: yarn, colour and a woven strike-off — what each shows, how to judge it, and how long it takes.']]), { dark:true })}
+${sec('Terms', 'Craft', 'glossary.', qa([[`<a href="../guides/craft-glossary/">Craft glossary</a>`, 'Plain definitions of the craft and trade terms used in a brief: zardozi, aari, hand-tufted, strike-off, stone inlay, shagreen, EXW and more.']]))}
 ${ctaBlock('../', 'contact/', 'Discuss a project', [['development/','How we work'],['process/','Process'],['trade/','Working with us']])}`
+});
+
+/* ── /guides/craft-glossary/ (21 Dec 2026, Phase 1 of the 90-day plan) ──
+   Plain definitions of the craft and trade terms used across the site, so
+   designers (and AI answer engines) can find one clear meaning per term.
+   Each studio-specific line restates an existing page (/craft/, /embroidery/,
+   /stone/, /inlay/, /leather/, /quality/, the Germany project, the tufted
+   wall-rug FAQ); the rest are general definitions of the craft. No lead
+   times, certifications or new claims. Marked up as a DefinedTermSet. */
+const GL = 'guides/craft-glossary/';
+const GLOSSARY = [
+  ['Embroidery', 'embroidery/', [
+    ['Zardozi', 'Hand embroidery in metallic thread, worked on a frame. The motif is often padded underneath with cotton cord so it stands in relief, and the metal is couched over the padding by hand.'],
+    ['Zari', 'Metallic thread: a fine strip of metal, or metallised film, wound around a core thread of silk or cotton. It is the material zardozi is worked in.'],
+    ['Dabka', 'A fine coiled metal wire, cut to short lengths and stitched down piece by piece. Used with zardozi to add texture and catch the light.'],
+    ['Aari', 'Embroidery worked with a hooked needle, the aari, on fabric stretched over a frame. It forms a fine chain stitch and suits long lines and dense fills.'],
+    ['Couching', 'Laying a thread, cord or wire on the surface of the fabric and stitching it down with a second, finer thread. Zardozi, cord work and most metal-thread embroidery are couched.'],
+    ['Appliqué', 'Cut fabric laid onto the ground and stitched down. Combined with raised loops and couched line, it gives sculptural, tonal surfaces for wall panels.'],
+    ['Loop and cord work', 'Raised loops of yarn or cord stitched into the ground, often alongside couched cord, to build texture and depth across a panel.'],
+    ['Raffia embroidery', 'Palm-fibre raffia used as the thread, stitched or couched onto the ground. It gives a matt, natural surface.'],
+    ['Hand-guided chain-stitch machine', 'A machine that forms a chain stitch while the embroiderer steers the fabric by hand along the drawn line. The line and its direction follow the hand, not a stored programme.'],
+    ['Ground fabric', 'The fabric the embroidery is worked on. Its weight and weave decide how much stitch it can carry and how the finished piece is backed, stretched and mounted.']
+  ]],
+  ['Rugs', 'collection/', [
+    ['Hand-knotted', 'A rug made knot by knot on the loom: each knot is tied by hand around the warp threads, and each row is beaten down with weft. Density is usually given in knots per square inch.'],
+    ['Hand-tufted', 'Yarn pushed through a backing cloth stretched on a frame, with a hand-held tufting tool, following the drawing. The back is then sealed and covered with a second backing. The pile can be cut, looped or both.'],
+    ['Flatweave', 'A rug woven flat on the loom with no pile: the weft passes over and under the warp to make the pattern. It has a low profile and a lighter weight than a pile rug.'],
+    ['Pile', 'The raised surface of yarn on a knotted or tufted rug. Cut pile shows the cut ends of the yarn; loop pile leaves the yarn in loops. Pile height changes how a colour and a line read.'],
+    ['Strike-off', 'A woven section of the actual design, in the approved yarns and colours, on the construction the full rug will use. Once approved, it is the standard the finished rug is checked against.'],
+    ['Wall rug', 'A rug made to hang on the wall, often hand-tufted. It is hung on a wooden frame or with a hook-and-loop strip, depending on the piece and the wall.']
+  ]],
+  ['Stone, shell and inlay', 'stone/', [
+    ['Stone inlay', 'Pieces of semi-precious stone, marble or shell cut to shape by hand and set into a recessed ground so the surface finishes flush. The same principle as Italian pietra dura.'],
+    ['Mother-of-pearl inlay', 'Mother-of-pearl cut by hand and laid piece by piece into a coloured resin ground over the carcass, then sanded and finished smooth.'],
+    ['Bone inlay', 'The same method as mother-of-pearl inlay, with pieces of bone. Bone reads warmer and more matt than shell.'],
+    ['Abalone', 'A shell with blue-green iridescence, set alongside mother-of-pearl and stone where a deeper colour is wanted.'],
+    ['Selenite', 'A soft, translucent crystalline form of gypsum. Light passes through it, so it is used in panels and objects that are lit from behind.']
+  ]],
+  ['Leather and hide', 'leather/', [
+    ['Hair-on hide', 'Cowhide with the hair left on. Pieces are cut by CNC and by hand, colour-matched, laid and stitched into panels or headboards.'],
+    ['Shagreen', 'Stingray skin, with a hard, pebbled surface of small rounded grains. Used to clad furniture, boxes and small objects.'],
+    ['Parchment', 'Animal skin that has been stretched, scraped and dried rather than tanned. Used as a pale, translucent cladding on furniture and walls.']
+  ]],
+  ['Other surfaces', 'craft/#wider-range', [
+    ['Straw marquetry', 'Split and flattened straw laid in rows on a ground to make a pattern. The direction of the straw catches the light like a fine grain.'],
+    ['Papier-mâché', 'Paper pulp or layered paper built over a form, dried hard, then painted or lacquered.'],
+    ['Mica', 'A mineral that splits into thin, translucent sheets. Used for lamp shades and panels where a soft, warm light comes through.'],
+    ['Eggshell', 'Fragments of eggshell set one by one into lacquer, giving a fine crackled surface.'],
+    ['Tobacco leaf', 'Dried tobacco leaves pressed and laminated as a veneer, with the veins of the leaf left visible.']
+  ]],
+  ['Samples and trade terms', 'quality/', [
+    ['Reference sample', 'The sample the designer approves before production. Both sides keep one, and colour and figure in the finished work are judged against it.'],
+    ['EXW (ex-works)', 'The buyer collects the goods from the seller’s premises and arranges freight, insurance and import from there. ARTILIER quotes ex-studio (EXW) New Delhi or Jaipur.'],
+    ['FOB (free on board)', 'The seller clears the goods for export and loads them at the port of shipment. Freight, insurance and import duty from that point are the buyer’s.']
+  ]]
+];
+const slugT = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const glossary = shell({
+  path:GL, up:UPG, crumbName:'Craft glossary', pageType:'WebPage',
+  title:'Craft Glossary: Embroidery, Rug & Inlay Terms | ARTILIER',
+  desc:'Plain definitions of the craft terms designers meet when they brief hand-made work: zardozi, aari, hand-tufted, strike-off, stone inlay, shagreen and more.',
+  lb:'Guide · For designers and architects', h1:'Craft<br>', h1it:'glossary.',
+  lead:`<p class="bd">The words used in a brief, a quotation and on the workshop floor, with one plain meaning each. Where a term describes how we work, it links to the page that says more.</p>
+    <div class="wp-meta"><span><b>${GLOSSARY.reduce((n, [, , t]) => n + t.length, 0)} terms</b></span><span>${GLOSSARY.map(([g]) => g).join(' · ')}</span></div>`,
+  nodes:[{ '@type':'DefinedTermSet','@id':`${HOST}/${GL}#glossary`,'name':'ARTILIER craft glossary','inLanguage':'en',
+    'url':`${HOST}/${GL}`,'publisher':{'@id':`${HOST}/#organization`},
+    'hasDefinedTerm':GLOSSARY.flatMap(([, , terms]) => terms.map(([t, d]) => ({ '@type':'DefinedTerm','@id':`${HOST}/${GL}#${slugT(t)}`,'name':t,'description':d,'inDefinedTermSet':{'@id':`${HOST}/${GL}#glossary`} }))) }],
+  body:GLOSSARY.map(([group, href, terms], i) => sec(group, esc(group) + '.', '', `<dl class="qa">${terms.map(([t, d]) => `<div id="${slugT(t)}"><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl><p class="bd" style="margin-top:22px"><a href="${UPG}${href}">${group === 'Samples and trade terms' ? 'Samples and the finished work' : 'More on ' + esc(group.toLowerCase())} →</a></p>`, { dark:i % 2 === 1 })).join('') + `
+${ctaBlock(UPG, 'contact/', 'Discuss a project', [['guides/','Briefing guides'],['craft/','The craft'],['development/','How we work'],['samples/','Samples']])}`
 });
 
 /* ── application hubs and Europe (lead-generation push, 8 Dec 2026) ──
@@ -1177,6 +1247,7 @@ ${sec('At a glance', 'Six ways', 'to dress a wall.', `<div class="cols2">
     <div class="prose">
       <h3><a href="../embroidery/">Hand embroidery</a></h3>
       ${facts([['Forms','Framed panels, panels in joinery, wall-to-wall wallcoverings, embroidered wallpaper'],['Techniques','Zardozi, zari, aari, raffia, hand embroidery, appliqué'],['Construction','Fabric-only or on board, set per project'],['Timing','Typically 3–4 months; complex projects up to 6']])}
+      <p class="bd">Project: <a href="../projects/hotel-suite-germany/">zardozi wall panels for a hotel suite in Germany</a>, 2025.</p>
     </div>
     <div class="prose">
       <h3><a href="../leather/">Hide and leather</a></h3>
@@ -1220,7 +1291,7 @@ ${sec('Questions', 'Before you', 'brief us.', qa([
   ['Do the panels carry fire or acoustic ratings?', 'We do not hold product certifications. If the project needs testing or documentation, put it in the brief; we will confirm before the order is accepted whether it can be arranged for that construction and within the programme.'],
   ['Who contracts and invoices?', 'Art Avenue Pvt. Ltd. ARTILIER is its trade studio; orders are contracted, invoiced and exported through that company.']
 ]), { dark:true })}
-${ctaBlock('../', 'contact/?type=wall-panels', 'Send a wall-panel brief', [['embroidery/','Embroidered wall panels'],['leather/','Hide and leather'],['stone/','Stone inlay'],['wall-works/','Wall works'],['headboards/','Headboards'],['hospitality/','Hospitality'],['guides/strike-offs-and-sampling/','Sampling']])}`
+${ctaBlock('../', 'contact/?type=wall-panels', 'Send a wall-panel brief', [['projects/hotel-suite-germany/','Project: hotel suite, Germany'],['embroidery/','Embroidered wall panels'],['leather/','Hide and leather'],['stone/','Stone inlay'],['wall-works/','Wall works'],['headboards/','Headboards'],['hospitality/','Hospitality'],['guides/strike-offs-and-sampling/','Sampling']])}`
 });
 
 const HB_ITEMS = [
@@ -1348,7 +1419,7 @@ ${sec('What we make', 'Every surface', 'in the room.', list([
   '<b><a href="../../embroidery/fabrics/">Embroidered fabric</a></b> by the metre, for upholstery and curtains',
   '<b><a href="../../inlay/">Inlay furniture</a></b>: mother-of-pearl and bone tables, consoles and chests',
   '<b><a href="../../stone/">Stone</a></b>: inlaid table tops, panels and joinery'
-]))}
+]) + `<p class="bd" style="margin-top:22px">Work already in Europe: <a href="../../projects/hotel-suite-germany/">hand-embroidered wall panels in zardozi and dabka for a hotel suite in Germany</a>, completed in 2025.</p>`)}
 ${sec('Working together', 'Hours apart,', 'not days.', `<div class="prose">
     <p>New Delhi (IST, UTC+5:30) is four and a half hours ahead of Central European Time in winter and three and a half hours ahead in summer, so a European morning overlaps with our afternoon. Briefs, drawings and approvals move by email, and for a quick question you can also <a href="https://wa.me/919828030095" target="_blank" rel="noopener">WhatsApp the studio</a>. Samples and strike-offs are approved in the hand before production. For French-speaking studios: <a href="../../fr/">ARTILIER en français</a>.</p>
   </div>`, { dark:true })}
@@ -1613,7 +1684,7 @@ ${ctaBlock('../', 'contact/', 'Discuss a programme', [['development/','How we wo
 });
 
 const built = { 'workshops/index.html':workshops, 'privacy/index.html':privacy, 'contact/index.html':contactPage, 'about/index.html':about, 'projects/index.html':projects, 'hospitality/index.html':hospitality, 'wall-panels/index.html':wallPanels, 'headboards/index.html':headboards, 'headboards/uae-gulf/index.html':headboardsGulf, 'trade/europe/index.html':europe, 'samples/index.html':samples, 'trade/india/index.html':india, 'development/index.html':development, 'quality/index.html':quality, 'art-programmes/index.html':artProgrammes,
-  'trade/uae/index.html':uae, 'trade/saudi-arabia/index.html':ksa, 'trade/uk/index.html':uk, 'trade/us/index.html':us, 'fr/index.html':fr, 'embroidery/uae/index.html':embUae, 'embroidery/saudi-arabia/index.html':embKsa, 'embroidery/uk/index.html':embUk, 'embroidery/us/index.html':embUs, 'fr/broderie/index.html':embFr, [G + 'index.html']:guide, '404.html':notFound, 'guides/index.html':guidesHub, [SG + 'index.html']:sampling };
+  'trade/uae/index.html':uae, 'trade/saudi-arabia/index.html':ksa, 'trade/uk/index.html':uk, 'trade/us/index.html':us, 'fr/index.html':fr, 'embroidery/uae/index.html':embUae, 'embroidery/saudi-arabia/index.html':embKsa, 'embroidery/uk/index.html':embUk, 'embroidery/us/index.html':embUs, 'fr/broderie/index.html':embFr, [G + 'index.html']:guide, '404.html':notFound, 'guides/index.html':guidesHub, [SG + 'index.html']:sampling, [GL + 'index.html']:glossary };
 for (const p of projectsData) built[`projects/${p.slug}/index.html`] = projectPage(p);
 for (const [f, html] of Object.entries(built)) write(f, html);
 console.log(`built ${Object.keys(built).length} phase-3 pages`);
@@ -1714,7 +1785,7 @@ const urls = [
   ['', '1.0'], ['collection/', '0.9'], ['collection/designs/', '0.9'], ...CATS.map(c => [`collection/${c.slug}/`, '0.8']),
   ['bespoke/', '0.9'], ['hospitality/', '0.9'], ['trade/', '0.8'], ['collaborations/', '0.8'], ['contact/', '0.8'], ['about/', '0.7'],
   ['trade/uae/', '0.8'], ['trade/saudi-arabia/', '0.8'], ['trade/uk/', '0.7'], ['trade/us/', '0.7'], ['trade/europe/', '0.7'], ['fr/', '0.8'], ['wall-panels/', '0.9'], ['headboards/', '0.9'], ['headboards/uae-gulf/', '0.8'], ['samples/', '0.7'], ['development/', '0.8'], ['quality/', '0.8'], ['workshops/', '0.7'], ['art-programmes/', '0.7'],
-  ['materials/', '0.7'], ['process/', '0.7'], ['craft/', '0.7'], ['embroidery/', '0.9'], ['leather/', '0.8'], ['stone/', '0.8'], ['inlay/', '0.8'], ['wall-works/', '0.8'], ['embroidery/headboards/', '0.8'], ['embroidery/fabrics/', '0.8'], ['embroidery/uae/', '0.8'], ['embroidery/saudi-arabia/', '0.8'], ['embroidery/uk/', '0.8'], ['embroidery/us/', '0.8'], ['fr/broderie/', '0.8'], ['guides/', '0.6'], ['guides/strike-offs-and-sampling/', '0.7'], ...GUIDES.map(([slug]) => [`guides/${slug}/`, '0.7']),
+  ['materials/', '0.7'], ['process/', '0.7'], ['craft/', '0.7'], ['embroidery/', '0.9'], ['leather/', '0.8'], ['stone/', '0.8'], ['inlay/', '0.8'], ['wall-works/', '0.8'], ['embroidery/headboards/', '0.8'], ['embroidery/fabrics/', '0.8'], ['embroidery/uae/', '0.8'], ['embroidery/saudi-arabia/', '0.8'], ['embroidery/uk/', '0.8'], ['embroidery/us/', '0.8'], ['fr/broderie/', '0.8'], ['guides/', '0.6'], ['guides/strike-offs-and-sampling/', '0.7'], ['guides/craft-glossary/', '0.6'], ...GUIDES.map(([slug]) => [`guides/${slug}/`, '0.7']),
   ...(indexProjects ? [['projects/', '0.8']] : []), ...projectsData.map(p => [`projects/${p.slug}/`, '0.7']),
   ...indexable.slice().sort(by).map(d => [`collection/${d.slug}/`, '0.6'])
 ];

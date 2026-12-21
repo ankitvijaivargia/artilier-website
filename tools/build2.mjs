@@ -345,7 +345,7 @@ ${centre('new-delhi', '04 — Delhi or Jaipur · Studio, sampling & quality', 'D
   <div class="sec-hd"><div><span class="lb">Beyond</span><h2 class="d2">Built around making,<br>not one <span class="it">product.</span></h2></div>
   <p class="bd">ARTILIER is built around art, material and making rather than around a single product. Embroidery, stone inlay, leather and rugs are at the centre, with inlay furniture, wall works, marquetry, cladding and other artisanal design objects around them. The constant is the model: made to order by hand, developed from Delhi, sold trade only. <a href="${up}trade/">How we work with practices</a>.</p></div>
 </section>
-${relatedBlock([['collection/designs/','The collection'],['embroidery/','Embroidery'],['leather/','Leather'],['stone/','Stone'],['inlay/','Inlay furniture'],['wall-works/','Wall works'],['process/','The process'],['materials/','Materials'],['bespoke/','Bespoke development']])}`
+${relatedBlock([['collection/designs/','The collection'],['embroidery/','Embroidery'],['leather/','Leather'],['stone/','Stone'],['inlay/','Inlay furniture'],['wall-works/','Wall works'],['process/','The process'],['materials/','Materials'],['guides/craft-glossary/','Craft glossary'],['bespoke/','Bespoke development']])}`
 });
 
 /* ── embroidery pages ──────────────────────────────────────────────── */
@@ -501,7 +501,7 @@ ${qaBlock([
   ['Can embroidery be paired with a rug?', 'Yes. Rugs and embroidery are developed in the same studio, so colour and motif can be carried across both for one room.'],
   ['Who contracts and invoices?', 'Art Avenue Pvt. Ltd. — the same company that contracts our rugs.']
 ])}
-${relatedBlock([['embroidery/headboards/','Embroidered headboards'],['embroidery/fabrics/','Embroidered fabric'],['hospitality/','Hospitality'],['bespoke/','Bespoke development'],['craft/','The craft'],['guides/briefing-an-embroidery-commission/','How to brief embroidery']], { href:'contact/?type=embroidery', label:'Send an embroidery brief' })}`
+${relatedBlock([['embroidery/headboards/','Embroidered headboards'],['embroidery/fabrics/','Embroidered fabric'],['hospitality/','Hospitality'],['bespoke/','Bespoke development'],['craft/','The craft'],['guides/briefing-an-embroidery-commission/','How to brief embroidery'],['guides/craft-glossary/','Craft glossary']], { href:'contact/?type=embroidery', label:'Send an embroidery brief' })}`
 });
 
 /* ── /embroidery/headboards/ — Brief B with the C-09 restrictions ──── */

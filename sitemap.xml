@@ -159,7 +159,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/hero-2.webp?v=2</image:loc></image:image>
   </url>
   <url><loc>https://artilier.co/bespoke/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://artilier.co/hospitality/</loc><lastmod>2026-12-14</lastmod>
+  <url><loc>https://artilier.co/hospitality/</loc><lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
   </url>
   <url><loc>https://artilier.co/trade/</loc><lastmod>2026-12-14</lastmod></url>
@@ -173,9 +173,9 @@
   </url>
   <url><loc>https://artilier.co/trade/uk/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://artilier.co/trade/us/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://artilier.co/trade/europe/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://artilier.co/trade/europe/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://artilier.co/fr/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://artilier.co/wall-panels/</loc><lastmod>2026-12-14</lastmod>
+  <url><loc>https://artilier.co/wall-panels/</loc><lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e10.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l1.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/l2.webp?v=1</image:loc></image:image>
@@ -208,7 +208,7 @@
   <url><loc>https://artilier.co/art-programmes/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://artilier.co/materials/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://artilier.co/process/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://artilier.co/craft/</loc><lastmod>2026-12-15</lastmod>
+  <url><loc>https://artilier.co/craft/</loc><lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-3.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ws2.webp?v=1</image:loc></image:image>
@@ -223,7 +223,7 @@
     <image:image><image:loc>https://artilier.co/assets/media/bs1.webp?v=2</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/pj-germany-8.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/embroidery/</loc><lastmod>2026-12-15</lastmod>
+  <url><loc>https://artilier.co/embroidery/</loc><lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/ws3.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ws2.webp?v=1</image:loc></image:image>
     <image:image><image:loc>https://artilier.co/assets/media/ws1.webp?v=1</image:loc></image:image>
@@ -312,8 +312,9 @@
   <url><loc>https://artilier.co/fr/broderie/</loc><lastmod>2026-12-15</lastmod>
     <image:image><image:loc>https://artilier.co/assets/media/e2.webp?v=1</image:loc></image:image>
   </url>
-  <url><loc>https://artilier.co/guides/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://artilier.co/guides/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://artilier.co/guides/strike-offs-and-sampling/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://artilier.co/guides/craft-glossary/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://artilier.co/guides/briefing-an-embroidery-commission/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://artilier.co/guides/briefing-a-bespoke-rug/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://artilier.co/guides/briefing-a-leather-commission/</loc><lastmod>2026-12-15</lastmod></url>
