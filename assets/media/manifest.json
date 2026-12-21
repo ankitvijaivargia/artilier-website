@@ -2005,6 +2005,92 @@
     "evidence": "Made in our own workshop",
     "date": "2026-12-14"
   },
+  "wsv2": {
+    "type": "video",
+    "src": "wsv2.mp4?v=1",
+    "poster": "/assets/media/wsv2-poster.webp?v=1",
+    "alt": "An embroiderer steers the ground under the needle of a hand-guided chain-stitch machine, one hand guiding the cord, beside mustard loop pile and white and green cut pile",
+    "facts": "Loop and cut pile · hand-guided chain-stitch machine",
+    "evidence": "Made in our own workshop",
+    "date": "2026-12-21"
+  },
+  "ws4": {
+    "type": "image",
+    "src": "ws4.webp?v=1",
+    "alt": "An embroiderer's hand holds the ground flat beside mustard loop pile while the other hand guides a jute cord under the needle of a chain-stitch machine",
+    "facts": "Cord guided by hand under the needle",
+    "evidence": "Made in our own workshop",
+    "w": 900,
+    "h": 960,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "ws5": {
+    "type": "image",
+    "src": "ws5.webp?v=1",
+    "alt": "The needle of a hand-guided chain-stitch machine working mustard loops at the edge of a panel, with green and white cut pile and orange loop work already laid",
+    "facts": "Loop pile beside cut pile · worked on the machine",
+    "evidence": "Made in our own workshop",
+    "w": 900,
+    "h": 1190,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "ws6": {
+    "type": "image",
+    "src": "ws6.webp?v=1",
+    "alt": "Studio sample panel of a tree and rolling hills: green and white cut pile, mustard and orange loop pile, couched cord in green and taupe, and velvet appliqué on a cream ground",
+    "facts": "Studio sample · loop pile, cut pile, couched cord and velvet appliqué",
+    "evidence": "Made in our own workshop",
+    "w": 1470,
+    "h": 815,
+    "variants": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "ws7": {
+    "type": "image",
+    "src": "ws7.webp?v=1",
+    "alt": "Close view of the same sample: tufts of green and white cut pile against a gold velvet sun, mustard loops and bands of couched cord",
+    "facts": "Detail · cut pile against velvet appliqué",
+    "evidence": "Made in our own workshop",
+    "w": 740,
+    "h": 500,
+    "variants": [
+      480
+    ]
+  },
+  "ws8": {
+    "type": "image",
+    "src": "ws8.webp?v=1",
+    "alt": "Six ginkgo leaves in gold and silver bugle beads on a cream woven ground striped with metallic yarn",
+    "facts": "Bugle bead ginkgo leaves · ground striped with metallic yarn",
+    "evidence": "Made in our own workshop",
+    "w": 900,
+    "h": 1285,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "ws9": {
+    "type": "image",
+    "src": "ws9.webp?v=1",
+    "alt": "Close view of two beaded ginkgo leaves: bugle beads laid in fans that follow the veins of each leaf",
+    "facts": "Detail · bugle beads set to follow the vein",
+    "evidence": "Made in our own workshop",
+    "w": 560,
+    "h": 310,
+    "variants": [
+      480
+    ]
+  },
   "fw1": {
     "type": "image",
     "src": "fw1.webp?v=1",
